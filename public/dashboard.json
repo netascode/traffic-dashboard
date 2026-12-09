@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T13:25:51.738Z",
+  "generatedAt": "2026-12-09T15:03:56.594Z",
   "repos": [
     {
       "repo": "netascode/nac-branch",
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-08T13:24:38.415Z",
+      "lastUpdated": "2026-12-09T15:03:28.978Z",
       "clones": [
         {
           "timestamp": "2026-07-15T00:00:00Z",
@@ -292,6 +292,11 @@
           "timestamp": "2026-12-07T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-08T00:00:00Z",
+          "count": 3,
+          "uniques": 3
         }
       ],
       "views": [
@@ -579,20 +584,25 @@
           "timestamp": "2026-12-07T00:00:00Z",
           "count": 1,
           "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-08T00:00:00Z",
+          "count": 3,
+          "uniques": 2
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/nac-branch",
           "title": "Overview",
-          "count": 28,
+          "count": 29,
           "uniques": 17
         },
         {
           "path": "/netascode/nac-branch/tree/main/data",
           "title": "/tree/main/data",
-          "count": 6,
-          "uniques": 5
+          "count": 5,
+          "uniques": 4
         },
         {
           "path": "/netascode/nac-branch/blob/main/main.tf",
@@ -611,12 +621,6 @@
           "title": "/blob/main/docs/Readme.md",
           "count": 3,
           "uniques": 3
-        },
-        {
-          "path": "/netascode/nac-branch/blob/main/data/pods_variables.nac.yaml",
-          "title": "/blob/main/data/pods_variables.nac.yaml",
-          "count": 2,
-          "uniques": 2
         },
         {
           "path": "/netascode/nac-branch/tree/main",
@@ -641,12 +645,18 @@
           "title": "/blob/main/data/fixed_ip_assignments.yaml.tftpl",
           "count": 1,
           "uniques": 1
+        },
+        {
+          "path": "/netascode/nac-branch/blob/main/data/org_global.nac.yaml",
+          "title": "/blob/main/data/org_global.nac.yaml",
+          "count": 1,
+          "uniques": 1
         }
       ],
       "referrers": [
         {
           "referrer": "Google",
-          "count": 9,
+          "count": 10,
           "uniques": 7
         },
         {
@@ -666,26 +676,26 @@
         }
       ],
       "totals": {
-        "clones": 80,
-        "uniqueClonerDays": 60,
+        "clones": 83,
+        "uniqueClonerDays": 63,
         "peakDailyClones": 14,
         "peakDailyUniqueCloners": 6,
-        "views": 315,
-        "uniqueVisitorDays": 120,
+        "views": 318,
+        "uniqueVisitorDays": 122,
         "peakDailyViews": 43,
         "peakDailyUniqueVisitors": 6,
-        "daysTracked": 57,
+        "daysTracked": 58,
         "firstDay": "2026-07-15T00:00:00Z",
-        "lastDay": "2026-12-07T00:00:00Z"
+        "lastDay": "2026-12-08T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-08T13:24:38.414Z",
+        "polled_at": "2026-12-09T15:03:28.977Z",
         "views": {
-          "count": 68,
+          "count": 66,
           "uniques": 20
         },
         "clones": {
-          "count": 37,
+          "count": 36,
           "uniques": 24
         }
       }
@@ -1813,7 +1823,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-08T13:24:39.048Z",
+      "lastUpdated": "2026-12-09T15:03:29.607Z",
       "clones": [
         {
           "timestamp": "2026-07-15T00:00:00Z",
@@ -2099,6 +2109,11 @@
           "timestamp": "2026-12-07T00:00:00Z",
           "count": 140,
           "uniques": 102
+        },
+        {
+          "timestamp": "2026-12-08T00:00:00Z",
+          "count": 289,
+          "uniques": 188
         }
       ],
       "views": [
@@ -2386,6 +2401,11 @@
           "timestamp": "2026-12-07T00:00:00Z",
           "count": 3,
           "uniques": 3
+        },
+        {
+          "timestamp": "2026-12-08T00:00:00Z",
+          "count": 16,
+          "uniques": 5
         }
       ],
       "popularPaths": [
@@ -2398,32 +2418,20 @@
         {
           "path": "/netascode/terraform-meraki-nac-meraki",
           "title": "Overview",
-          "count": 43,
-          "uniques": 11
+          "count": 40,
+          "uniques": 9
         },
         {
           "path": "/netascode/terraform-meraki-nac-meraki/issues",
           "title": "/issues",
-          "count": 21,
-          "uniques": 7
-        },
-        {
-          "path": "/netascode/terraform-meraki-nac-meraki/tree/main/nac",
-          "title": "/tree/main/nac",
-          "count": 10,
-          "uniques": 4
+          "count": 22,
+          "uniques": 6
         },
         {
           "path": "/netascode/terraform-meraki-nac-meraki/pull/242",
           "title": "/pull/242",
           "count": 10,
           "uniques": 1
-        },
-        {
-          "path": "/netascode/terraform-meraki-nac-meraki/blob/main/CHANGELOG.md",
-          "title": "/blob/main/CHANGELOG.md",
-          "count": 7,
-          "uniques": 2
         },
         {
           "path": "/netascode/terraform-meraki-nac-meraki/pull/235",
@@ -2438,6 +2446,12 @@
           "uniques": 1
         },
         {
+          "path": "/netascode/terraform-meraki-nac-meraki/blob/main/CHANGELOG.md",
+          "title": "/blob/main/CHANGELOG.md",
+          "count": 6,
+          "uniques": 2
+        },
+        {
           "path": "/netascode/terraform-meraki-nac-meraki/pull/234",
           "title": "/pull/234",
           "count": 6,
@@ -2448,13 +2462,24 @@
           "title": "/actions",
           "count": 5,
           "uniques": 4
+        },
+        {
+          "path": "/netascode/terraform-meraki-nac-meraki/pull/218",
+          "title": "/pull/218",
+          "count": 5,
+          "uniques": 3
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 2,
+          "count": 5,
           "uniques": 2
+        },
+        {
+          "referrer": "Google",
+          "count": 1,
+          "uniques": 1
         },
         {
           "referrer": "search.brave.com",
@@ -2468,27 +2493,27 @@
         }
       ],
       "totals": {
-        "clones": 10444,
-        "uniqueClonerDays": 3148,
+        "clones": 10733,
+        "uniqueClonerDays": 3336,
         "peakDailyClones": 1851,
         "peakDailyUniqueCloners": 441,
-        "views": 849,
-        "uniqueVisitorDays": 195,
+        "views": 865,
+        "uniqueVisitorDays": 200,
         "peakDailyViews": 109,
         "peakDailyUniqueVisitors": 9,
-        "daysTracked": 57,
+        "daysTracked": 58,
         "firstDay": "2026-07-15T00:00:00Z",
-        "lastDay": "2026-12-07T00:00:00Z"
+        "lastDay": "2026-12-08T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-08T13:24:39.048Z",
+        "polled_at": "2026-12-09T15:03:29.607Z",
         "views": {
-          "count": 309,
-          "uniques": 36
+          "count": 303,
+          "uniques": 38
         },
         "clones": {
-          "count": 4385,
-          "uniques": 1547
+          "count": 4171,
+          "uniques": 1580
         }
       }
     },
@@ -8538,7 +8563,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-08T13:24:41.729Z",
+      "lastUpdated": "2026-12-09T15:03:32.302Z",
       "clones": [
         {
           "timestamp": "2026-07-29T00:00:00Z",
@@ -8752,6 +8777,11 @@
         },
         {
           "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-08T00:00:00Z",
           "count": 0,
           "uniques": 0
         }
@@ -8971,6 +9001,11 @@
           "timestamp": "2026-12-07T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-08T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
       "popularPaths": [
@@ -9009,19 +9044,19 @@
         "uniqueVisitorDays": 25,
         "peakDailyViews": 15,
         "peakDailyUniqueVisitors": 3,
-        "daysTracked": 43,
+        "daysTracked": 44,
         "firstDay": "2026-07-29T00:00:00Z",
-        "lastDay": "2026-12-07T00:00:00Z"
+        "lastDay": "2026-12-08T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-08T13:24:41.729Z",
+        "polled_at": "2026-12-09T15:03:32.302Z",
         "views": {
           "count": 5,
           "uniques": 5
         },
         "clones": {
-          "count": 19,
-          "uniques": 15
+          "count": 14,
+          "uniques": 10
         }
       }
     },
@@ -13264,6 +13299,10 @@
             {
               "polled_at": "2026-12-08T13:24:44.380Z",
               "total": 7
+            },
+            {
+              "polled_at": "2026-12-09T15:03:35.027Z",
+              "total": 7
             }
           ],
           "totals": {
@@ -13272,7 +13311,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:44.380Z"
+          "lastUpdated": "2026-12-09T15:03:35.027Z"
         },
         "issues": {
           "totals": {
@@ -13786,6 +13825,10 @@
             {
               "polled_at": "2026-12-08T13:24:44.701Z",
               "total": 52
+            },
+            {
+              "polled_at": "2026-12-09T15:03:35.483Z",
+              "total": 52
             }
           ],
           "totals": {
@@ -13794,7 +13837,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-08T13:24:44.701Z"
+          "lastUpdated": "2026-12-09T15:03:35.483Z"
         },
         "issues": {
           "totals": {
@@ -14148,6 +14191,10 @@
             {
               "polled_at": "2026-12-08T13:24:45.019Z",
               "total": 4
+            },
+            {
+              "polled_at": "2026-12-09T15:03:35.803Z",
+              "total": 4
             }
           ],
           "totals": {
@@ -14156,7 +14203,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:45.019Z"
+          "lastUpdated": "2026-12-09T15:03:35.803Z"
         },
         "issues": {
           "totals": {
@@ -14453,6 +14500,10 @@
             {
               "polled_at": "2026-12-08T13:24:45.317Z",
               "total": 9
+            },
+            {
+              "polled_at": "2026-12-09T15:03:36.213Z",
+              "total": 9
             }
           ],
           "totals": {
@@ -14461,7 +14512,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-08T13:24:45.317Z"
+          "lastUpdated": "2026-12-09T15:03:36.213Z"
         },
         "issues": {
           "totals": {
@@ -14826,6 +14877,10 @@
             {
               "polled_at": "2026-12-08T13:24:45.631Z",
               "total": 12
+            },
+            {
+              "polled_at": "2026-12-09T15:03:36.593Z",
+              "total": 12
             }
           ],
           "totals": {
@@ -14834,7 +14889,7 @@
             "last90d": 3,
             "velocity30d": 0.1
           },
-          "lastUpdated": "2026-12-08T13:24:45.631Z"
+          "lastUpdated": "2026-12-09T15:03:36.593Z"
         },
         "issues": {
           "totals": {
@@ -15157,6 +15212,10 @@
             {
               "polled_at": "2026-12-08T13:24:45.964Z",
               "total": 10
+            },
+            {
+              "polled_at": "2026-12-09T15:03:36.936Z",
+              "total": 10
             }
           ],
           "totals": {
@@ -15165,7 +15224,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-08T13:24:45.964Z"
+          "lastUpdated": "2026-12-09T15:03:36.936Z"
         },
         "issues": {
           "totals": {
@@ -15385,6 +15444,10 @@
             {
               "polled_at": "2026-12-08T13:24:46.285Z",
               "total": 10
+            },
+            {
+              "polled_at": "2026-12-09T15:03:37.322Z",
+              "total": 10
             }
           ],
           "totals": {
@@ -15393,7 +15456,7 @@
             "last90d": 3,
             "velocity30d": 0.1
           },
-          "lastUpdated": "2026-12-08T13:24:46.285Z"
+          "lastUpdated": "2026-12-09T15:03:37.322Z"
         },
         "issues": {
           "totals": {
@@ -15606,6 +15669,10 @@
             {
               "polled_at": "2026-12-08T13:24:46.630Z",
               "total": 3
+            },
+            {
+              "polled_at": "2026-12-09T15:03:37.670Z",
+              "total": 3
             }
           ],
           "totals": {
@@ -15614,7 +15681,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:46.630Z"
+          "lastUpdated": "2026-12-09T15:03:37.670Z"
         },
         "issues": {
           "totals": {
@@ -15834,6 +15901,10 @@
             {
               "polled_at": "2026-12-08T13:24:46.930Z",
               "total": 9
+            },
+            {
+              "polled_at": "2026-12-09T15:03:38.015Z",
+              "total": 9
             }
           ],
           "totals": {
@@ -15842,7 +15913,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:46.930Z"
+          "lastUpdated": "2026-12-09T15:03:38.015Z"
         },
         "issues": {
           "totals": {
@@ -16132,6 +16203,10 @@
             {
               "polled_at": "2026-12-08T13:24:47.257Z",
               "total": 6
+            },
+            {
+              "polled_at": "2026-12-09T15:03:38.319Z",
+              "total": 6
             }
           ],
           "totals": {
@@ -16140,7 +16215,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-08T13:24:47.257Z"
+          "lastUpdated": "2026-12-09T15:03:38.319Z"
         },
         "issues": {
           "totals": {
@@ -16388,6 +16463,10 @@
             {
               "polled_at": "2026-12-08T13:24:47.541Z",
               "total": 2
+            },
+            {
+              "polled_at": "2026-12-09T15:03:38.681Z",
+              "total": 2
             }
           ],
           "totals": {
@@ -16396,7 +16475,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-08T13:24:47.541Z"
+          "lastUpdated": "2026-12-09T15:03:38.681Z"
         },
         "issues": {
           "totals": {
@@ -16414,7 +16493,7 @@
               "closed_at": "2026-11-19T11:08:21Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:24:55.616Z"
+          "lastPolledAt": "2026-12-09T15:03:47.060Z"
         }
       },
       {
@@ -16545,6 +16624,10 @@
             {
               "polled_at": "2026-12-08T13:24:47.827Z",
               "total": 10
+            },
+            {
+              "polled_at": "2026-12-09T15:03:39.043Z",
+              "total": 10
             }
           ],
           "totals": {
@@ -16553,13 +16636,13 @@
             "last90d": 2,
             "velocity30d": 0.067
           },
-          "lastUpdated": "2026-12-08T13:24:47.827Z"
+          "lastUpdated": "2026-12-09T15:03:39.043Z"
         },
         "issues": {
           "totals": {
             "external_open": 17,
             "external_new_30d": 1,
-            "external_closed_30d": 2,
+            "external_closed_30d": 1,
             "external_authors_all_time": 20
           },
           "recentExternal": [
@@ -16704,7 +16787,7 @@
               "closed_at": null
             }
           ],
-          "lastPolledAt": "2026-12-08T13:24:55.819Z"
+          "lastPolledAt": "2026-12-09T15:03:47.576Z"
         }
       },
       {
@@ -16835,6 +16918,10 @@
             {
               "polled_at": "2026-12-08T13:24:48.140Z",
               "total": 23
+            },
+            {
+              "polled_at": "2026-12-09T15:03:39.339Z",
+              "total": 23
             }
           ],
           "totals": {
@@ -16843,7 +16930,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-08T13:24:48.140Z"
+          "lastUpdated": "2026-12-09T15:03:39.339Z"
         },
         "issues": {
           "totals": {
@@ -16994,7 +17081,7 @@
               "closed_at": "2026-08-31T15:11:16Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:24:56.887Z"
+          "lastPolledAt": "2026-12-09T15:03:48.135Z"
         }
       },
       {
@@ -17125,6 +17212,10 @@
             {
               "polled_at": "2026-12-08T13:24:48.453Z",
               "total": 2
+            },
+            {
+              "polled_at": "2026-12-09T15:03:39.713Z",
+              "total": 2
             }
           ],
           "totals": {
@@ -17133,7 +17224,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:48.453Z"
+          "lastUpdated": "2026-12-09T15:03:39.713Z"
         },
         "issues": {
           "totals": {
@@ -17193,7 +17284,7 @@
               "closed_at": "2026-03-07T16:32:05Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:24:57.073Z"
+          "lastPolledAt": "2026-12-09T15:03:48.338Z"
         }
       },
       {
@@ -17324,6 +17415,10 @@
             {
               "polled_at": "2026-12-08T13:24:48.763Z",
               "total": 10
+            },
+            {
+              "polled_at": "2026-12-09T15:03:40.029Z",
+              "total": 10
             }
           ],
           "totals": {
@@ -17332,7 +17427,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-08T13:24:48.763Z"
+          "lastUpdated": "2026-12-09T15:03:40.029Z"
         },
         "issues": {
           "totals": {
@@ -17483,7 +17578,7 @@
               "closed_at": null
             }
           ],
-          "lastPolledAt": "2026-12-08T13:24:57.572Z"
+          "lastPolledAt": "2026-12-09T15:03:48.556Z"
         }
       },
       {
@@ -17614,6 +17709,10 @@
             {
               "polled_at": "2026-12-08T13:24:49.067Z",
               "total": 21
+            },
+            {
+              "polled_at": "2026-12-09T15:03:40.411Z",
+              "total": 21
             }
           ],
           "totals": {
@@ -17622,7 +17721,7 @@
             "last90d": 2,
             "velocity30d": 0.067
           },
-          "lastUpdated": "2026-12-08T13:24:49.067Z"
+          "lastUpdated": "2026-12-09T15:03:40.411Z"
         },
         "issues": {
           "totals": {
@@ -17710,7 +17809,7 @@
               "closed_at": "2022-09-13T11:30:53Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:24:57.973Z"
+          "lastPolledAt": "2026-12-09T15:03:48.777Z"
         }
       },
       {
@@ -17841,6 +17940,10 @@
             {
               "polled_at": "2026-12-08T13:24:49.368Z",
               "total": 1
+            },
+            {
+              "polled_at": "2026-12-09T15:03:40.750Z",
+              "total": 1
             }
           ],
           "totals": {
@@ -17849,7 +17952,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:49.368Z"
+          "lastUpdated": "2026-12-09T15:03:40.750Z"
         },
         "issues": {
           "totals": {
@@ -17867,7 +17970,7 @@
               "closed_at": null
             }
           ],
-          "lastPolledAt": "2026-12-08T13:24:58.218Z"
+          "lastPolledAt": "2026-12-09T15:03:48.980Z"
         }
       },
       {
@@ -17998,6 +18101,10 @@
             {
               "polled_at": "2026-12-08T13:24:49.758Z",
               "total": 1
+            },
+            {
+              "polled_at": "2026-12-09T15:03:41.143Z",
+              "total": 1
             }
           ],
           "totals": {
@@ -18006,7 +18113,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:49.758Z"
+          "lastUpdated": "2026-12-09T15:03:41.143Z"
         },
         "issues": {
           "totals": {
@@ -18016,7 +18123,7 @@
             "external_authors_all_time": 0
           },
           "recentExternal": [],
-          "lastPolledAt": "2026-12-08T13:24:58.409Z"
+          "lastPolledAt": "2026-12-09T15:03:49.175Z"
         }
       },
       {
@@ -18147,6 +18254,10 @@
             {
               "polled_at": "2026-12-08T13:24:50.054Z",
               "total": 2
+            },
+            {
+              "polled_at": "2026-12-09T15:03:41.515Z",
+              "total": 2
             }
           ],
           "totals": {
@@ -18155,7 +18266,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:50.054Z"
+          "lastUpdated": "2026-12-09T15:03:41.515Z"
         },
         "issues": {
           "totals": {
@@ -18180,7 +18291,7 @@
               "closed_at": null
             }
           ],
-          "lastPolledAt": "2026-12-08T13:24:58.656Z"
+          "lastPolledAt": "2026-12-09T15:03:49.544Z"
         }
       },
       {
@@ -18303,6 +18414,10 @@
             {
               "polled_at": "2026-12-08T13:24:50.468Z",
               "total": 112
+            },
+            {
+              "polled_at": "2026-12-09T15:03:41.867Z",
+              "total": 112
             }
           ],
           "totals": {
@@ -18311,7 +18426,7 @@
             "last90d": -1,
             "velocity30d": -0.033
           },
-          "lastUpdated": "2026-12-08T13:24:50.468Z"
+          "lastUpdated": "2026-12-09T15:03:41.867Z"
         },
         "issues": {
           "totals": {
@@ -18462,7 +18577,7 @@
               "closed_at": "2025-10-28T10:24:48Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:05.531Z"
+          "lastPolledAt": "2026-12-09T15:03:49.934Z"
         }
       },
       {
@@ -18585,6 +18700,10 @@
             {
               "polled_at": "2026-12-08T13:24:50.816Z",
               "total": 22
+            },
+            {
+              "polled_at": "2026-12-09T15:03:42.238Z",
+              "total": 22
             }
           ],
           "totals": {
@@ -18593,7 +18712,7 @@
             "last90d": -1,
             "velocity30d": -0.033
           },
-          "lastUpdated": "2026-12-08T13:24:50.816Z"
+          "lastUpdated": "2026-12-09T15:03:42.238Z"
         },
         "issues": {
           "totals": {
@@ -18744,7 +18863,7 @@
               "closed_at": "2026-01-23T11:03:53Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:07.914Z"
+          "lastPolledAt": "2026-12-09T15:03:50.327Z"
         }
       },
       {
@@ -18867,6 +18986,10 @@
             {
               "polled_at": "2026-12-08T13:24:51.160Z",
               "total": 12
+            },
+            {
+              "polled_at": "2026-12-09T15:03:42.609Z",
+              "total": 12
             }
           ],
           "totals": {
@@ -18875,7 +18998,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:51.160Z"
+          "lastUpdated": "2026-12-09T15:03:42.609Z"
         },
         "issues": {
           "totals": {
@@ -19026,7 +19149,7 @@
               "closed_at": "2026-07-07T06:58:27Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:16.534Z"
+          "lastPolledAt": "2026-12-09T15:03:50.723Z"
         }
       },
       {
@@ -19149,6 +19272,10 @@
             {
               "polled_at": "2026-12-08T13:24:51.482Z",
               "total": 92
+            },
+            {
+              "polled_at": "2026-12-09T15:03:43.120Z",
+              "total": 92
             }
           ],
           "totals": {
@@ -19157,16 +19284,23 @@
             "last90d": 2,
             "velocity30d": 0.067
           },
-          "lastUpdated": "2026-12-08T13:24:51.482Z"
+          "lastUpdated": "2026-12-09T15:03:43.120Z"
         },
         "issues": {
           "totals": {
             "external_open": 34,
-            "external_new_30d": 5,
-            "external_closed_30d": 5,
-            "external_authors_all_time": 64
+            "external_new_30d": 6,
+            "external_closed_30d": 6,
+            "external_authors_all_time": 65
           },
           "recentExternal": [
+            {
+              "number": 755,
+              "state": "open",
+              "author": "odylle",
+              "created_at": "2026-12-09T11:27:02Z",
+              "closed_at": null
+            },
             {
               "number": 725,
               "state": "open",
@@ -19299,16 +19433,9 @@
               "author": "aitestino",
               "created_at": "2026-08-20T13:02:58Z",
               "closed_at": "2026-11-28T13:54:23Z"
-            },
-            {
-              "number": 630,
-              "state": "open",
-              "author": "durd",
-              "created_at": "2026-08-14T14:16:14Z",
-              "closed_at": null
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:23.567Z"
+          "lastPolledAt": "2026-12-09T15:03:51.625Z"
         }
       },
       {
@@ -19431,6 +19558,10 @@
             {
               "polled_at": "2026-12-08T13:24:51.817Z",
               "total": 14
+            },
+            {
+              "polled_at": "2026-12-09T15:03:43.441Z",
+              "total": 14
             }
           ],
           "totals": {
@@ -19439,7 +19570,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:51.817Z"
+          "lastUpdated": "2026-12-09T15:03:43.441Z"
         },
         "issues": {
           "totals": {
@@ -19590,7 +19721,7 @@
               "closed_at": "2025-06-23T19:39:33Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:28.357Z"
+          "lastPolledAt": "2026-12-09T15:03:52.390Z"
         }
       },
       {
@@ -19669,6 +19800,10 @@
             {
               "polled_at": "2026-12-08T13:24:52.146Z",
               "total": 19
+            },
+            {
+              "polled_at": "2026-12-09T15:03:43.835Z",
+              "total": 19
             }
           ],
           "totals": {
@@ -19677,7 +19812,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-08T13:24:52.146Z"
+          "lastUpdated": "2026-12-09T15:03:43.835Z"
         },
         "issues": {
           "totals": {
@@ -19828,7 +19963,7 @@
               "closed_at": "2026-04-19T12:37:25Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:30.848Z"
+          "lastPolledAt": "2026-12-09T15:03:52.774Z"
         }
       },
       {
@@ -19907,6 +20042,10 @@
             {
               "polled_at": "2026-12-08T13:24:52.529Z",
               "total": 12
+            },
+            {
+              "polled_at": "2026-12-09T15:03:44.266Z",
+              "total": 12
             }
           ],
           "totals": {
@@ -19915,16 +20054,23 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:52.529Z"
+          "lastUpdated": "2026-12-09T15:03:44.266Z"
         },
         "issues": {
           "totals": {
-            "external_open": 36,
-            "external_new_30d": 8,
+            "external_open": 37,
+            "external_new_30d": 9,
             "external_closed_30d": 8,
-            "external_authors_all_time": 55
+            "external_authors_all_time": 56
           },
           "recentExternal": [
+            {
+              "number": 597,
+              "state": "open",
+              "author": "suhas1git",
+              "created_at": "2026-12-09T14:15:44Z",
+              "closed_at": null
+            },
             {
               "number": 592,
               "state": "closed",
@@ -20057,16 +20203,9 @@
               "author": "hdhdn",
               "created_at": "2026-03-14T02:28:12Z",
               "closed_at": "2026-03-14T10:13:42Z"
-            },
-            {
-              "number": 453,
-              "state": "closed",
-              "author": "ogorczow",
-              "created_at": "2026-03-03T15:19:35Z",
-              "closed_at": "2026-03-30T12:57:12Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:33.315Z"
+          "lastPolledAt": "2026-12-09T15:03:53.545Z"
         }
       },
       {
@@ -20145,6 +20284,10 @@
             {
               "polled_at": "2026-12-08T13:24:52.866Z",
               "total": 30
+            },
+            {
+              "polled_at": "2026-12-09T15:03:44.735Z",
+              "total": 30
             }
           ],
           "totals": {
@@ -20153,7 +20296,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:52.866Z"
+          "lastUpdated": "2026-12-09T15:03:44.735Z"
         },
         "issues": {
           "totals": {
@@ -20304,7 +20447,7 @@
               "closed_at": "2026-09-03T12:46:21Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:40.809Z"
+          "lastPolledAt": "2026-12-09T15:03:54.029Z"
         }
       },
       {
@@ -20383,6 +20526,10 @@
             {
               "polled_at": "2026-12-08T13:24:53.280Z",
               "total": 10
+            },
+            {
+              "polled_at": "2026-12-09T15:03:45.119Z",
+              "total": 10
             }
           ],
           "totals": {
@@ -20391,7 +20538,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:53.280Z"
+          "lastUpdated": "2026-12-09T15:03:45.119Z"
         },
         "issues": {
           "totals": {
@@ -20542,7 +20689,7 @@
               "closed_at": "2026-08-10T14:00:19Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:43.627Z"
+          "lastPolledAt": "2026-12-09T15:03:54.525Z"
         }
       },
       {
@@ -20613,6 +20760,10 @@
             {
               "polled_at": "2026-12-08T13:24:53.619Z",
               "total": 14
+            },
+            {
+              "polled_at": "2026-12-09T15:03:45.509Z",
+              "total": 14
             }
           ],
           "totals": {
@@ -20621,7 +20772,7 @@
             "last90d": 2,
             "velocity30d": 0.067
           },
-          "lastUpdated": "2026-12-08T13:24:53.619Z"
+          "lastUpdated": "2026-12-09T15:03:45.509Z"
         },
         "issues": {
           "totals": {
@@ -20772,7 +20923,7 @@
               "closed_at": "2025-04-15T08:20:14Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:45.165Z"
+          "lastPolledAt": "2026-12-09T15:03:54.741Z"
         }
       },
       {
@@ -20843,6 +20994,10 @@
             {
               "polled_at": "2026-12-08T13:24:53.963Z",
               "total": 3
+            },
+            {
+              "polled_at": "2026-12-09T15:03:45.897Z",
+              "total": 3
             }
           ],
           "totals": {
@@ -20851,7 +21006,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-08T13:24:53.963Z"
+          "lastUpdated": "2026-12-09T15:03:45.897Z"
         },
         "issues": {
           "totals": {
@@ -21002,7 +21157,7 @@
               "closed_at": null
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:47.498Z"
+          "lastPolledAt": "2026-12-09T15:03:55.223Z"
         }
       },
       {
@@ -21073,6 +21228,10 @@
             {
               "polled_at": "2026-12-08T13:24:54.297Z",
               "total": 25
+            },
+            {
+              "polled_at": "2026-12-09T15:03:46.324Z",
+              "total": 25
             }
           ],
           "totals": {
@@ -21081,7 +21240,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-08T13:24:54.297Z"
+          "lastUpdated": "2026-12-09T15:03:46.324Z"
         },
         "issues": {
           "totals": {
@@ -21232,7 +21391,7 @@
               "closed_at": "2024-06-08T13:10:18Z"
             }
           ],
-          "lastPolledAt": "2026-12-08T13:25:48.199Z"
+          "lastPolledAt": "2026-12-09T15:03:55.412Z"
         }
       }
     ]
@@ -26349,14 +26508,21 @@
             "year": 2586,
             "total": 2586,
             "polled_at": "2026-12-08T13:25:49.957Z"
+          },
+          {
+            "week": 122,
+            "month": 122,
+            "year": 2557,
+            "total": 2557,
+            "polled_at": "2026-12-09T15:03:56.049Z"
           }
         ],
         "totals": {
-          "current_total": 2586,
+          "current_total": 2557,
           "week_delta_avg": 85,
           "month_delta_avg": 203
         },
-        "lastUpdated": "2026-12-08T13:25:49.957Z"
+        "lastUpdated": "2026-12-09T15:03:56.049Z"
       },
       {
         "repo": "netascode/terraform-mso-nac-ndo",
@@ -27082,14 +27248,21 @@
             "year": 7766,
             "total": 13174,
             "polled_at": "2026-12-08T13:25:50.058Z"
+          },
+          {
+            "week": 135,
+            "month": 135,
+            "year": 7734,
+            "total": 13142,
+            "polled_at": "2026-12-09T15:03:56.055Z"
           }
         ],
         "totals": {
-          "current_total": 13174,
+          "current_total": 13142,
           "week_delta_avg": 156,
-          "month_delta_avg": 392
+          "month_delta_avg": 391
         },
-        "lastUpdated": "2026-12-08T13:25:50.058Z"
+        "lastUpdated": "2026-12-09T15:03:56.055Z"
       },
       {
         "repo": "netascode/terraform-sdwan-nac-sdwan",
@@ -30641,14 +30814,21 @@
             "year": null,
             "total": 10638982,
             "polled_at": "2026-12-08T13:25:50.491Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 10644808,
+            "polled_at": "2026-12-09T15:03:56.108Z"
           }
         ],
         "totals": {
-          "current_total": 10638982,
+          "current_total": 10644808,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-08T13:25:50.491Z"
+        "lastUpdated": "2026-12-09T15:03:56.109Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-fmc",
@@ -31618,14 +31798,21 @@
             "year": null,
             "total": 224110,
             "polled_at": "2026-12-08T13:25:50.592Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 224473,
+            "polled_at": "2026-12-09T15:03:56.146Z"
           }
         ],
         "totals": {
-          "current_total": 224110,
+          "current_total": 224473,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-08T13:25:50.592Z"
+        "lastUpdated": "2026-12-09T15:03:56.146Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-meraki",
@@ -32602,14 +32789,21 @@
             "year": null,
             "total": 1204409,
             "polled_at": "2026-12-08T13:25:50.693Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 1209119,
+            "polled_at": "2026-12-09T15:03:56.181Z"
           }
         ],
         "totals": {
-          "current_total": 1204409,
+          "current_total": 1209119,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-08T13:25:50.694Z"
+        "lastUpdated": "2026-12-09T15:03:56.182Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-iosxe",
@@ -33579,14 +33773,21 @@
             "year": null,
             "total": 1313716,
             "polled_at": "2026-12-08T13:25:50.794Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 1314140,
+            "polled_at": "2026-12-09T15:03:56.223Z"
           }
         ],
         "totals": {
-          "current_total": 1313716,
+          "current_total": 1314140,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-08T13:25:50.794Z"
+        "lastUpdated": "2026-12-09T15:03:56.223Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-catalystcenter",
@@ -34563,14 +34764,21 @@
             "year": null,
             "total": 220764,
             "polled_at": "2026-12-08T13:25:50.898Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 221391,
+            "polled_at": "2026-12-09T15:03:56.248Z"
           }
         ],
         "totals": {
-          "current_total": 220764,
+          "current_total": 221391,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-08T13:25:50.899Z"
+        "lastUpdated": "2026-12-09T15:03:56.249Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-nxos",
@@ -35449,14 +35657,21 @@
             "year": null,
             "total": 180878,
             "polled_at": "2026-12-08T13:25:50.999Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 181198,
+            "polled_at": "2026-12-09T15:03:56.297Z"
           }
         ],
         "totals": {
-          "current_total": 180878,
+          "current_total": 181198,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-08T13:25:50.999Z"
+        "lastUpdated": "2026-12-09T15:03:56.297Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-mso",
@@ -36335,14 +36550,21 @@
             "year": null,
             "total": 2954593,
             "polled_at": "2026-12-08T13:25:51.101Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 2954737,
+            "polled_at": "2026-12-09T15:03:56.323Z"
           }
         ],
         "totals": {
-          "current_total": 2954593,
+          "current_total": 2954737,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-08T13:25:51.101Z"
+        "lastUpdated": "2026-12-09T15:03:56.323Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-sdwan",
@@ -37221,14 +37443,21 @@
             "year": null,
             "total": 219664,
             "polled_at": "2026-12-08T13:25:51.221Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 219951,
+            "polled_at": "2026-12-09T15:03:56.357Z"
           }
         ],
         "totals": {
-          "current_total": 219664,
+          "current_total": 219951,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-08T13:25:51.221Z"
+        "lastUpdated": "2026-12-09T15:03:56.357Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-ise",
@@ -38107,14 +38336,21 @@
             "year": null,
             "total": 1578643,
             "polled_at": "2026-12-08T13:25:51.311Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 1578801,
+            "polled_at": "2026-12-09T15:03:56.380Z"
           }
         ],
         "totals": {
-          "current_total": 1578643,
+          "current_total": 1578801,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-08T13:25:51.311Z"
+        "lastUpdated": "2026-12-09T15:03:56.380Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-iosxr",
@@ -38965,14 +39201,21 @@
             "year": null,
             "total": 49973,
             "polled_at": "2026-12-08T13:25:51.430Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 50186,
+            "polled_at": "2026-12-09T15:03:56.417Z"
           }
         ],
         "totals": {
-          "current_total": 49973,
+          "current_total": 50186,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-08T13:25:51.431Z"
+        "lastUpdated": "2026-12-09T15:03:56.418Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-intersight",
@@ -39823,14 +40066,21 @@
             "year": null,
             "total": 2794641,
             "polled_at": "2026-12-08T13:25:51.672Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 2794842,
+            "polled_at": "2026-12-09T15:03:56.512Z"
           }
         ],
         "totals": {
-          "current_total": 2794641,
+          "current_total": 2794842,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-08T13:25:51.672Z"
+        "lastUpdated": "2026-12-09T15:03:56.513Z"
       }
     ]
   }
