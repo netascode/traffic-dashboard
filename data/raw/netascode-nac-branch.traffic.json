@@ -289,6 +289,11 @@
       "timestamp": "2026-12-08T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-09T00:00:00Z",
+      "count": 23,
+      "uniques": 7
     }
   ],
   "views": [
@@ -581,33 +586,38 @@
       "timestamp": "2026-12-08T00:00:00Z",
       "count": 3,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-09T00:00:00Z",
+      "count": 6,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 83,
-    "uniqueClonerDays": 63,
-    "peakDailyClones": 14,
-    "peakDailyUniqueCloners": 6,
-    "views": 318,
-    "uniqueVisitorDays": 122,
+    "clones": 106,
+    "uniqueClonerDays": 70,
+    "peakDailyClones": 23,
+    "peakDailyUniqueCloners": 7,
+    "views": 324,
+    "uniqueVisitorDays": 123,
     "peakDailyViews": 43,
     "peakDailyUniqueVisitors": 6,
-    "daysTracked": 58,
+    "daysTracked": 59,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-08T00:00:00Z"
+    "lastDay": "2026-12-09T00:00:00Z"
   },
-  "lastUpdated": "2026-12-09T15:03:28.978Z",
+  "lastUpdated": "2026-12-11T18:23:19.072Z",
   "popularPaths": [
     {
       "path": "/netascode/nac-branch",
       "title": "Overview",
-      "count": 29,
-      "uniques": 17
+      "count": 27,
+      "uniques": 15
     },
     {
       "path": "/netascode/nac-branch/tree/main/data",
       "title": "/tree/main/data",
-      "count": 5,
+      "count": 9,
       "uniques": 4
     },
     {
@@ -623,16 +633,16 @@
       "uniques": 2
     },
     {
+      "path": "/netascode/nac-branch/tree/main",
+      "title": "/tree/main",
+      "count": 4,
+      "uniques": 2
+    },
+    {
       "path": "/netascode/nac-branch/blob/main/docs/Readme.md",
       "title": "/blob/main/docs/Readme.md",
       "count": 3,
       "uniques": 3
-    },
-    {
-      "path": "/netascode/nac-branch/tree/main",
-      "title": "/tree/main",
-      "count": 2,
-      "uniques": 2
     },
     {
       "path": "/netascode/nac-branch/blob/main/schema.yaml",
@@ -662,8 +672,8 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 10,
-      "uniques": 7
+      "count": 9,
+      "uniques": 6
     },
     {
       "referrer": "netascode.cisco.com",
@@ -683,14 +693,14 @@
   ],
   "repo": "netascode/nac-branch",
   "snapshot14d": {
-    "polled_at": "2026-12-09T15:03:28.977Z",
+    "polled_at": "2026-12-11T18:23:19.071Z",
     "views": {
-      "count": 66,
-      "uniques": 20
+      "count": 67,
+      "uniques": 18
     },
     "clones": {
-      "count": 36,
-      "uniques": 24
+      "count": 57,
+      "uniques": 29
     }
   }
 }
