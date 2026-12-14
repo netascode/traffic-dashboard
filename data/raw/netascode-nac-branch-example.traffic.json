@@ -235,6 +235,16 @@
       "timestamp": "2026-12-11T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-12T00:00:00Z",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-13T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "views": [
@@ -472,9 +482,25 @@
       "timestamp": "2026-12-11T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-12T00:00:00Z",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-13T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
+    {
+      "path": "/netascode/nac-branch-example/blob/main/README.md",
+      "title": "/blob/main/README.md",
+      "count": 2,
+      "uniques": 2
+    },
     {
       "path": "/netascode/nac-branch-example/blob/main/docs/Device_Onboarding_Flow.md",
       "title": "/blob/main/docs/Device_Onboarding_Flow.md",
@@ -484,12 +510,6 @@
     {
       "path": "/netascode/nac-branch-example",
       "title": "Overview",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-branch-example/blob/main/README.md",
-      "title": "/blob/main/README.md",
       "count": 1,
       "uniques": 1
     },
@@ -508,28 +528,28 @@
     }
   ],
   "totals": {
-    "clones": 32,
-    "uniqueClonerDays": 28,
+    "clones": 34,
+    "uniqueClonerDays": 30,
     "peakDailyClones": 5,
     "peakDailyUniqueCloners": 5,
-    "views": 42,
-    "uniqueVisitorDays": 26,
+    "views": 43,
+    "uniqueVisitorDays": 27,
     "peakDailyViews": 15,
     "peakDailyUniqueVisitors": 3,
-    "daysTracked": 47,
+    "daysTracked": 49,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-11T00:00:00Z"
+    "lastDay": "2026-12-13T00:00:00Z"
   },
-  "lastUpdated": "2026-12-12T16:59:59.564Z",
+  "lastUpdated": "2026-12-14T10:44:54.990Z",
   "snapshot14d": {
-    "polled_at": "2026-12-12T16:59:59.564Z",
+    "polled_at": "2026-12-14T10:44:54.990Z",
     "views": {
-      "count": 5,
-      "uniques": 5
+      "count": 6,
+      "uniques": 6
     },
     "clones": {
-      "count": 11,
-      "uniques": 11
+      "count": 13,
+      "uniques": 13
     }
   }
 }
