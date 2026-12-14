@@ -152,8 +152,12 @@ for (const item of config.repos || []) {
   }
 }
 
+// Token health summary written by scripts/check-token-health.js; drives the dashboard's top-right badge.
+const health = readJsonIfExists(`${historyDir}/_token-health.json`);
+
 const output = {
   generatedAt: new Date().toISOString(),
+  ...(health ? { tokenHealth: { checkedAt: health.checkedAt || null, healthy: health.healthy !== false, alerts: Array.isArray(health.alerts) ? health.alerts : [] } } : {}),
   repos,
   community,
   registry,

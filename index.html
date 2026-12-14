@@ -8,6 +8,19 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   </head>
   <body class="min-h-screen bg-slate-50 text-slate-900">
+    <div id="tokenAlert" class="fixed right-4 top-4 z-50 hidden max-w-sm">
+      <button id="tokenAlertBtn" type="button" aria-expanded="false" aria-controls="tokenAlertPanel"
+        class="ml-auto flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm font-medium shadow">
+        <span id="tokenAlertDot" class="inline-block h-2 w-2 rounded-full"></span>
+        <span>API key needs attention</span>
+      </button>
+      <div id="tokenAlertPanel" role="status" class="mt-2 hidden rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-700 shadow-lg">
+        <p class="font-medium text-slate-900">GitHub API token problem</p>
+        <ul id="tokenAlertList" class="mt-1 list-disc space-y-1 pl-5"></ul>
+        <p class="mt-2 text-xs text-slate-500">Update the TRAFFIC_PAT / DEVNET_TOKEN repository secrets, then re-run the sync workflow. Traffic numbers may be stale until then.</p>
+        <p id="tokenAlertMeta" class="mt-1 text-xs text-slate-400"></p>
+      </div>
+    </div>
     <main class="mx-auto max-w-7xl space-y-5 p-5 lg:p-8">
       <section class="rounded-xl border border-slate-200 bg-white p-5">
         <h1 class="text-2xl font-semibold">netascode Insights Dashboard</h1>
@@ -1213,8 +1226,28 @@
         });
       }
 
+      function renderTokenAlert(health) {
+        const wrap = document.getElementById('tokenAlert');
+        if (!wrap || !health || health.healthy !== false || !Array.isArray(health.alerts) || !health.alerts.length) return;
+        // Amber when a key is only about to expire, red when something is already failing.
+        const soon = health.alerts.every((a) => /expires in \d+ day/.test(a));
+        const btn = document.getElementById('tokenAlertBtn');
+        btn.className += soon ? ' border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100' : ' border-red-300 bg-red-50 text-red-900 hover:bg-red-100';
+        document.getElementById('tokenAlertDot').className += soon ? ' bg-amber-500' : ' bg-red-500';
+        const list = document.getElementById('tokenAlertList');
+        health.alerts.forEach((a) => { const li = document.createElement('li'); li.textContent = a; list.appendChild(li); });
+        if (health.checkedAt) document.getElementById('tokenAlertMeta').textContent = `Last checked ${new Date(health.checkedAt).toLocaleString()}`;
+        const panel = document.getElementById('tokenAlertPanel');
+        btn.addEventListener('click', () => {
+          const open = panel.classList.toggle('hidden') === false;
+          btn.setAttribute('aria-expanded', String(open));
+        });
+        wrap.classList.remove('hidden');
+      }
+
       (async () => {
         state.raw = await loadData();
+        renderTokenAlert(state.raw.tokenHealth);
         state.raw.repos.filter((r) => (r.group || 'modules') === 'modules').forEach((r) => state.selectedRepos.add(r.repo));
         redraw();
         // modules

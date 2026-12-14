@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 const fs = require('fs');
 const https = require('https');
+const { readJsonRecovering } = require('./lib/read-json-recovering');
 
 const args = process.argv.slice(2);
 const getArg = (name, fallback = null) => {
@@ -79,7 +80,7 @@ const ensureDir = (filePath) => {
 // Refreshed weekly (memberCacheDays); between refreshes only new authors get looked up.
 const loadMemberCache = () => {
   if (fs.existsSync(memberCachePath)) {
-    const data = JSON.parse(fs.readFileSync(memberCachePath, 'utf8'));
+    const data = readJsonRecovering(memberCachePath).parsed;
     const staleMs = memberCacheDays * 24 * 60 * 60 * 1000;
     if (data.checked_at && (Date.now() - Date.parse(data.checked_at)) < staleMs) {
       return { checked_at: data.checked_at, members: data.members || {}, stale: false };
@@ -171,7 +172,7 @@ async function syncRepoIssues(item) {
 
   let existing = { items: [], totals: {}, lastPolledAt: null };
   if (fs.existsSync(historyPath)) {
-    existing = JSON.parse(fs.readFileSync(historyPath, 'utf8'));
+    existing = readJsonRecovering(historyPath).parsed;
     if (!Array.isArray(existing.items)) existing.items = [];
   }
 

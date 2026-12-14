@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 const fs = require('fs');
 const https = require('https');
+const { readJsonRecovering } = require('./lib/read-json-recovering');
 
 const args = process.argv.slice(2);
 const getArg = (name, fallback = null) => {
@@ -121,13 +122,16 @@ async function syncRepoStars(item) {
   const currentTotal = repoMeta.body.stargazers_count || 0;
 
   let existing = { stars: [], snapshots: [], totals: {}, lastUpdated: null };
+  let recovered = false;
   if (fs.existsSync(historyPath)) {
-    existing = JSON.parse(fs.readFileSync(historyPath, 'utf8'));
+    const read = readJsonRecovering(historyPath);
+    existing = read.parsed;
+    recovered = read.recovered;
     if (!Array.isArray(existing.stars)) existing.stars = [];
     if (!Array.isArray(existing.snapshots)) existing.snapshots = [];
   }
 
-  let mutated = false;
+  let mutated = recovered; // force a rewrite so recovered files are cleaned on disk
 
   // Backfill from preserved per-star history the first time we run under the scalar scheme.
   if (existing.stars.length > 0 && existing.snapshots.length === 0) {

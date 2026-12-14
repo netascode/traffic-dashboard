@@ -9,12 +9,15 @@ on:
       - repos.json
       - scripts/sync-github-traffic.js
       - scripts/build-dashboard-data.js
+      - scripts/check-token-health.js
+      - scripts/lib/**
       - .github/workflows/sync-traffic-dashboard.yml
   schedule:
     - cron: '23 2 * * *'
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   sync-and-build:
@@ -27,6 +30,18 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+
+      - name: Token health check (alarm)
+        id: health
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.TRAFFIC_PAT }}
+          DEVNET_TOKEN: ${{ secrets.DEVNET_TOKEN }}
+        run: |
+          node scripts/check-token-health.js \
+            --config=repos.json \
+            --stateFile=data/raw/_token-health.json \
+            --report=token-health-report.md
 
       - name: Sync traffic from configured repositories
         env:
@@ -97,3 +112,41 @@ jobs:
           fi
           git commit -m "chore: update github traffic dashboard data"
           git push
+
+      - name: Open or update token alert issue
+        if: steps.health.outcome == 'failure'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Token health alarm: GitHub traffic sync is failing"
+          {
+            echo "Detected by run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo
+            cat token-health-report.md
+          } > issue-body.md
+          num=$(gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue edit "$num" --body-file issue-body.md
+            echo "Updated alert issue #$num"
+          else
+            gh issue create --title "$title" --body-file issue-body.md
+          fi
+
+      - name: Close token alert issue when healthy again
+        if: steps.health.outcome == 'success'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Token health alarm: GitHub traffic sync is failing"
+          num=$(gh issue list --state open --search "\"$title\" in:title" --json number -q '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue close "$num" --comment "Tokens are healthy again as of run $GITHUB_RUN_ID."
+          fi
+
+      - name: Fail the run when tokens are unhealthy
+        if: steps.health.outcome == 'failure'
+        run: |
+          echo "::error::Token health check failed - see the run summary and the alert issue."
+          exit 1
