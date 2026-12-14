@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T11:22:42.255Z",
+  "checkedAt": "2026-12-14T15:14:32.571Z",
   "tokens": {
     "TRAFFIC_PAT": {
       "okRepos": [
@@ -24,34 +24,33 @@
         "netascode/nac-branch-example"
       ],
       "failRepos": {},
-      "expiresAt": "2027-12-13 23:00:00 UTC",
-      "lastOkAt": "2026-12-14T11:22:42.255Z",
+      "expiresAt": "2027-12-15 14:58:39 UTC",
+      "lastOkAt": "2026-12-14T15:14:32.571Z",
       "firstFailedAt": null
     },
     "DEVNET_TOKEN": {
-      "okRepos": [],
+      "okRepos": [
+        "CiscoDevNet/terraform-provider-aci",
+        "CiscoDevNet/terraform-provider-fmc",
+        "CiscoDevNet/terraform-provider-meraki",
+        "CiscoDevNet/terraform-provider-iosxe",
+        "CiscoDevNet/terraform-provider-catalystcenter",
+        "CiscoDevNet/terraform-provider-nxos",
+        "CiscoDevNet/terraform-provider-mso",
+        "CiscoDevNet/terraform-provider-sdwan",
+        "CiscoDevNet/terraform-provider-ise",
+        "CiscoDevNet/terraform-provider-iosxr",
+        "CiscoDevNet/terraform-provider-intersight"
+      ],
       "failRepos": {
-        "CiscoDevNet/terraform-provider-aci": "403 Must have push access to repository",
-        "CiscoDevNet/terraform-provider-fmc": "403 Must have push access to repository",
-        "CiscoDevNet/terraform-provider-meraki": "403 Must have push access to repository",
-        "CiscoDevNet/terraform-provider-iosxe": "403 Must have push access to repository",
-        "CiscoDevNet/terraform-provider-catalystcenter": "403 Must have push access to repository",
-        "CiscoDevNet/terraform-provider-nxos": "403 Must have push access to repository",
-        "CiscoDevNet/terraform-provider-mso": "403 Must have push access to repository",
-        "CiscoDevNet/terraform-provider-sdwan": "403 Must have push access to repository",
-        "CiscoDevNet/terraform-provider-ise": "403 Must have push access to repository",
-        "CiscoDevNet/terraform-provider-iosxr": "403 Must have push access to repository",
-        "CiscoDevNet/terraform-provider-nd": "403 Must have push access to repository",
-        "CiscoDevNet/terraform-provider-intersight": "403 Must have push access to repository",
+        "CiscoDevNet/terraform-provider-nd": "403 Resource not accessible by personal access token",
         "CiscoDevNet/intersight": "404 Not Found"
       },
-      "expiresAt": "2027-03-07 13:45:54 UTC",
-      "lastOkAt": null,
-      "firstFailedAt": "2026-12-14T11:22:42.255Z"
+      "expiresAt": "2027-01-13 14:46:42 UTC",
+      "lastOkAt": "2026-12-14T15:14:32.571Z",
+      "firstFailedAt": null
     }
   },
-  "healthy": false,
-  "alerts": [
-    "DEVNET_TOKEN cannot read traffic for any of its 13 repos. Example error: `403 Must have push access to repository`"
-  ]
+  "healthy": true,
+  "alerts": []
 }
