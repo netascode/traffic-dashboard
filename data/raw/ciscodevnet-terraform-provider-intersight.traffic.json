@@ -170,6 +170,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 23,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 17,
+      "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 19,
+      "uniques": 9
     }
   ],
   "views": [
@@ -342,44 +352,48 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 4,
+      "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 10,
+      "uniques": 8
     }
   ],
   "popularPaths": [
     {
-      "path": "/CiscoDevNet/terraform-provider-intersight",
-      "title": "Overview",
-      "count": 30,
-      "uniques": 20
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-intersight/issues",
       "title": "/issues",
-      "count": 27,
+      "count": 26,
       "uniques": 6
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-intersight/tree/main/intersight",
-      "title": "/tree/main/intersight",
-      "count": 10,
+      "path": "/CiscoDevNet/terraform-provider-intersight",
+      "title": "Overview",
+      "count": 24,
+      "uniques": 16
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-intersight/releases/tag/v1.0.82",
+      "title": "/releases/tag/v1.0.82",
+      "count": 5,
       "uniques": 5
     },
     {
       "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/intersight_gosdk/api_ntp.go",
       "title": "/blob/main/intersight_gosdk/api_ntp.go",
-      "count": 9,
-      "uniques": 3
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-intersight/tree/main/intersight_gosdk",
-      "title": "/tree/main/intersight_gosdk",
-      "count": 8,
-      "uniques": 3
-    },
-    {
-      "path": "/ciscodevnet/terraform-provider-intersight",
-      "title": "Overview",
       "count": 5,
-      "uniques": 4
+      "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-intersight/tree/main/intersight",
+      "title": "/tree/main/intersight",
+      "count": 5,
+      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-intersight/graphs/contributors",
@@ -388,37 +402,48 @@
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/USERGUIDE.md",
-      "title": "/blob/main/USERGUIDE.md",
-      "count": 4,
-      "uniques": 4
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-intersight/releases/tag/v1.0.82",
-      "title": "/releases/tag/v1.0.82",
-      "count": 4,
-      "uniques": 4
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-intersight/issues/327",
       "title": "/issues/327",
       "count": 4,
+      "uniques": 3
+    },
+    {
+      "path": "/ciscodevnet/terraform-provider-intersight",
+      "title": "Overview",
+      "count": 4,
+      "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/USERGUIDE.md",
+      "title": "/blob/main/USERGUIDE.md",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/intersight_gosdk/api_server.go",
+      "title": "/blob/main/intersight_gosdk/api_server.go",
+      "count": 3,
       "uniques": 3
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 12,
-      "uniques": 8
+      "count": 10,
+      "uniques": 6
     },
     {
       "referrer": "Google",
-      "count": 3,
-      "uniques": 3
+      "count": 2,
+      "uniques": 2
     },
     {
       "referrer": "intersight.com",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "referrer": "teams.public.onecdn.static.microsoft",
       "count": 1,
       "uniques": 1
     },
@@ -429,28 +454,28 @@
     }
   ],
   "totals": {
-    "clones": 1049,
-    "uniqueClonerDays": 277,
+    "clones": 1085,
+    "uniqueClonerDays": 290,
     "peakDailyClones": 152,
     "peakDailyUniqueCloners": 22,
-    "views": 442,
-    "uniqueVisitorDays": 189,
+    "views": 456,
+    "uniqueVisitorDays": 201,
     "peakDailyViews": 36,
     "peakDailyUniqueVisitors": 15,
-    "daysTracked": 34,
+    "daysTracked": 36,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-13T00:00:00Z"
+    "lastDay": "2026-12-15T00:00:00Z"
   },
-  "lastUpdated": "2026-12-14T15:14:48.776Z",
+  "lastUpdated": "2026-12-16T13:34:37.521Z",
   "snapshot14d": {
-    "polled_at": "2026-12-14T15:14:48.776Z",
+    "polled_at": "2026-12-16T13:34:37.521Z",
     "views": {
-      "count": 204,
-      "uniques": 64
+      "count": 164,
+      "uniques": 67
     },
     "clones": {
-      "count": 720,
-      "uniques": 109
+      "count": 619,
+      "uniques": 105
     }
   }
 }

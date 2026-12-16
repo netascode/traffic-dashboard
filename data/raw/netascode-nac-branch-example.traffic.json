@@ -245,6 +245,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "views": [
@@ -492,6 +502,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
@@ -514,6 +534,12 @@
       "uniques": 1
     },
     {
+      "path": "/netascode/nac-branch-example/blob/main/docs/Readme.md",
+      "title": "/blob/main/docs/Readme.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
       "path": "/netascode/nac-branch-example/issues/10",
       "title": "/issues/10",
       "count": 1,
@@ -528,28 +554,28 @@
     }
   ],
   "totals": {
-    "clones": 34,
-    "uniqueClonerDays": 30,
+    "clones": 36,
+    "uniqueClonerDays": 32,
     "peakDailyClones": 5,
     "peakDailyUniqueCloners": 5,
-    "views": 43,
-    "uniqueVisitorDays": 27,
+    "views": 44,
+    "uniqueVisitorDays": 28,
     "peakDailyViews": 15,
     "peakDailyUniqueVisitors": 3,
-    "daysTracked": 49,
+    "daysTracked": 51,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-13T00:00:00Z"
+    "lastDay": "2026-12-15T00:00:00Z"
   },
-  "lastUpdated": "2026-12-14T10:44:54.990Z",
+  "lastUpdated": "2026-12-16T13:34:34.671Z",
   "snapshot14d": {
-    "polled_at": "2026-12-14T10:44:54.990Z",
+    "polled_at": "2026-12-16T13:34:34.671Z",
     "views": {
-      "count": 6,
-      "uniques": 6
+      "count": 7,
+      "uniques": 7
     },
     "clones": {
-      "count": 13,
-      "uniques": 13
+      "count": 11,
+      "uniques": 11
     }
   }
 }

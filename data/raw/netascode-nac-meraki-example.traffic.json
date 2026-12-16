@@ -215,6 +215,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 5,
+      "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "views": [
@@ -432,6 +442,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
@@ -440,80 +460,32 @@
       "title": "Overview",
       "count": 3,
       "uniques": 3
-    },
-    {
-      "path": "/netascode/nac-meraki-example/blob/main/.ci/gitlab-comment.py",
-      "title": "/blob/main/.ci/gitlab-comment.py",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-meraki-example/blob/main/.ci/webex-notification-gitlab.py",
-      "title": "/blob/main/.ci/webex-notification-gitlab.py",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-meraki-example/blob/main/lab-data/06_scale_network.nac.yaml",
-      "title": "/blob/main/lab-data/06_scale_network.nac.yaml",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-meraki-example/blob/main/main.tf",
-      "title": "/blob/main/main.tf",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-meraki-example/tree/main/.ci",
-      "title": "/tree/main/.ci",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-meraki-example/tree/main/data",
-      "title": "/tree/main/data",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-meraki-example/tree/main/lab-data",
-      "title": "/tree/main/lab-data",
-      "count": 1,
-      "uniques": 1
     }
   ],
-  "referrers": [
-    {
-      "referrer": "netascode.cisco.com",
-      "count": 1,
-      "uniques": 1
-    }
-  ],
+  "referrers": [],
   "totals": {
-    "clones": 26,
-    "uniqueClonerDays": 25,
+    "clones": 31,
+    "uniqueClonerDays": 29,
     "peakDailyClones": 5,
     "peakDailyUniqueCloners": 4,
-    "views": 108,
-    "uniqueVisitorDays": 41,
+    "views": 109,
+    "uniqueVisitorDays": 42,
     "peakDailyViews": 45,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 43,
+    "daysTracked": 45,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-13T00:00:00Z"
+    "lastDay": "2026-12-15T00:00:00Z"
   },
-  "lastUpdated": "2026-12-14T10:44:54.734Z",
+  "lastUpdated": "2026-12-16T13:34:34.433Z",
   "snapshot14d": {
-    "polled_at": "2026-12-14T10:44:54.734Z",
+    "polled_at": "2026-12-16T13:34:34.433Z",
     "views": {
-      "count": 10,
+      "count": 3,
       "uniques": 3
     },
     "clones": {
-      "count": 12,
-      "uniques": 12
+      "count": 15,
+      "uniques": 14
     }
   }
 }

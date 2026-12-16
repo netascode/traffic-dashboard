@@ -215,6 +215,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 5,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 36,
+      "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 150,
+      "uniques": 56
     }
   ],
   "views": [
@@ -432,90 +442,95 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 6,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 110,
+      "uniques": 27
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 113,
+      "uniques": 27
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/ansible-dc-vxlan",
       "title": "Overview",
-      "count": 138,
-      "uniques": 59
+      "count": 154,
+      "uniques": 62
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pulls",
       "title": "/pulls",
-      "count": 82,
-      "uniques": 13
-    },
-    {
-      "path": "/netascode/ansible-dc-vxlan/pull/901",
-      "title": "/pull/901",
-      "count": 29,
-      "uniques": 7
-    },
-    {
-      "path": "/netascode/ansible-dc-vxlan/pull/933",
-      "title": "/pull/933",
-      "count": 28,
-      "uniques": 5
+      "count": 74,
+      "uniques": 15
     },
     {
       "path": "/netascode/ansible-dc-vxlan/issues",
       "title": "/issues",
-      "count": 25,
-      "uniques": 16
+      "count": 49,
+      "uniques": 21
+    },
+    {
+      "path": "/netascode/ansible-dc-vxlan/pull/901",
+      "title": "/pull/901",
+      "count": 34,
+      "uniques": 7
     },
     {
       "path": "/netascode/ansible-dc-vxlan/tree/develop/roles",
       "title": "/tree/develop/roles",
-      "count": 22,
-      "uniques": 15
+      "count": 18,
+      "uniques": 11
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pull/917",
       "title": "/pull/917",
-      "count": 21,
-      "uniques": 4
-    },
-    {
-      "path": "/netascode/ansible-dc-vxlan/pull/895",
-      "title": "/pull/895",
       "count": 18,
-      "uniques": 5
+      "uniques": 4
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pull/935",
       "title": "/pull/935",
-      "count": 17,
-      "uniques": 3
+      "count": 16,
+      "uniques": 4
+    },
+    {
+      "path": "/netascode/ansible-dc-vxlan/issues/808",
+      "title": "/issues/808",
+      "count": 15,
+      "uniques": 13
+    },
+    {
+      "path": "/netascode/ansible-dc-vxlan/tree/develop/docs",
+      "title": "/tree/develop/docs",
+      "count": 15,
+      "uniques": 8
     },
     {
       "path": "/netascode/ansible-dc-vxlan/tree/develop",
       "title": "/tree/develop",
-      "count": 11,
-      "uniques": 5
+      "count": 13,
+      "uniques": 7
     }
   ],
   "referrers": [
     {
+      "referrer": "github.com",
+      "count": 34,
+      "uniques": 21
+    },
+    {
       "referrer": "netascode.cisco.com",
-      "count": 28,
+      "count": 29,
       "uniques": 22
     },
     {
-      "referrer": "github.com",
-      "count": 28,
-      "uniques": 19
-    },
-    {
       "referrer": "Google",
-      "count": 21,
-      "uniques": 8
-    },
-    {
-      "referrer": "wwwin-github.cisco.com",
-      "count": 7,
-      "uniques": 6
+      "count": 25,
+      "uniques": 9
     },
     {
       "referrer": "developer.cisco.com",
@@ -523,7 +538,12 @@
       "uniques": 3
     },
     {
-      "referrer": "Bing",
+      "referrer": "wwwin-github.cisco.com",
+      "count": 5,
+      "uniques": 3
+    },
+    {
+      "referrer": "DuckDuckGo",
       "count": 1,
       "uniques": 1
     },
@@ -544,28 +564,28 @@
     }
   ],
   "totals": {
-    "clones": 3789,
-    "uniqueClonerDays": 916,
+    "clones": 3975,
+    "uniqueClonerDays": 983,
     "peakDailyClones": 414,
     "peakDailyUniqueCloners": 142,
-    "views": 4068,
-    "uniqueVisitorDays": 768,
+    "views": 4291,
+    "uniqueVisitorDays": 822,
     "peakDailyViews": 341,
     "peakDailyUniqueVisitors": 40,
-    "daysTracked": 43,
+    "daysTracked": 45,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-13T00:00:00Z"
+    "lastDay": "2026-12-15T00:00:00Z"
   },
-  "lastUpdated": "2026-12-14T10:44:53.410Z",
+  "lastUpdated": "2026-12-16T13:34:33.185Z",
   "snapshot14d": {
-    "polled_at": "2026-12-14T10:44:53.409Z",
+    "polled_at": "2026-12-16T13:34:33.185Z",
     "views": {
-      "count": 856,
-      "uniques": 146
+      "count": 918,
+      "uniques": 161
     },
     "clones": {
-      "count": 1950,
-      "uniques": 295
+      "count": 1536,
+      "uniques": 329
     }
   }
 }

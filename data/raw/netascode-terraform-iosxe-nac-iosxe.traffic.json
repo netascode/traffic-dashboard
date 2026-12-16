@@ -284,6 +284,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 162,
       "uniques": 50
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 227,
+      "uniques": 31
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 253,
+      "uniques": 35
     }
   ],
   "views": [
@@ -571,54 +581,64 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 14,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 36,
+      "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 48,
+      "uniques": 9
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe",
       "title": "Overview",
-      "count": 64,
-      "uniques": 38
+      "count": 62,
+      "uniques": 37
     },
     {
-      "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main",
-      "title": "/tree/main",
-      "count": 14,
-      "uniques": 7
-    },
-    {
-      "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main/nac",
-      "title": "/tree/main/nac",
-      "count": 13,
-      "uniques": 9
-    },
-    {
-      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/main.tf",
-      "title": "/blob/main/main.tf",
-      "count": 7,
+      "path": "/netascode/terraform-iosxe-nac-iosxe/pulls",
+      "title": "/pulls",
+      "count": 17,
       "uniques": 6
-    },
-    {
-      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/iosxe_aaa.tf",
-      "title": "/blob/main/iosxe_aaa.tf",
-      "count": 7,
-      "uniques": 5
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/issues",
       "title": "/issues",
-      "count": 5,
-      "uniques": 5
+      "count": 10,
+      "uniques": 8
     },
     {
-      "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main/defaults",
-      "title": "/tree/main/defaults",
-      "count": 5,
+      "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main/nac",
+      "title": "/tree/main/nac",
+      "count": 9,
+      "uniques": 7
+    },
+    {
+      "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main",
+      "title": "/tree/main",
+      "count": 9,
+      "uniques": 6
+    },
+    {
+      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/main.tf",
+      "title": "/blob/main/main.tf",
+      "count": 6,
       "uniques": 5
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/iosxe_wireless_wlan.tf",
       "title": "/blob/main/iosxe_wireless_wlan.tf",
+      "count": 6,
+      "uniques": 4
+    },
+    {
+      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/iosxe_aaa.tf",
+      "title": "/blob/main/iosxe_aaa.tf",
       "count": 5,
       "uniques": 3
     },
@@ -629,8 +649,8 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/defaults/defaults.yaml",
-      "title": "/blob/main/defaults/defaults.yaml",
+      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/iosxe_wireless_ap.tf",
+      "title": "/blob/main/iosxe_wireless_ap.tf",
       "count": 4,
       "uniques": 4
     }
@@ -638,49 +658,44 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 19,
-      "uniques": 12
+      "count": 20,
+      "uniques": 13
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 6,
-      "uniques": 6
+      "count": 9,
+      "uniques": 7
     },
     {
       "referrer": "Google",
       "count": 6,
-      "uniques": 5
-    },
-    {
-      "referrer": "dev.azure.com",
-      "count": 2,
-      "uniques": 1
+      "uniques": 6
     }
   ],
   "totals": {
-    "clones": 5141,
-    "uniqueClonerDays": 1116,
+    "clones": 5621,
+    "uniqueClonerDays": 1182,
     "peakDailyClones": 496,
     "peakDailyUniqueCloners": 64,
-    "views": 1545,
-    "uniqueVisitorDays": 355,
+    "views": 1629,
+    "uniqueVisitorDays": 373,
     "peakDailyViews": 148,
     "peakDailyUniqueVisitors": 18,
-    "daysTracked": 57,
+    "daysTracked": 59,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-13T00:00:00Z"
+    "lastDay": "2026-12-15T00:00:00Z"
   },
-  "lastUpdated": "2026-12-14T10:44:51.341Z",
+  "lastUpdated": "2026-12-16T13:34:31.141Z",
   "repo": "netascode/terraform-iosxe-nac-iosxe",
   "snapshot14d": {
-    "polled_at": "2026-12-14T10:44:51.341Z",
+    "polled_at": "2026-12-16T13:34:31.141Z",
     "views": {
-      "count": 226,
-      "uniques": 55
+      "count": 243,
+      "uniques": 56
     },
     "clones": {
-      "count": 2673,
-      "uniques": 301
+      "count": 2904,
+      "uniques": 306
     }
   }
 }

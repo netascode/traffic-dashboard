@@ -215,6 +215,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 11,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 21,
+      "uniques": 13
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 10,
+      "uniques": 6
     }
   ],
   "views": [
@@ -432,14 +442,24 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 8,
+      "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 10,
+      "uniques": 9
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-test",
       "title": "Overview",
-      "count": 38,
-      "uniques": 26
+      "count": 36,
+      "uniques": 22
     },
     {
       "path": "/netascode/nac-test/pulls",
@@ -499,13 +519,13 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 17,
-      "uniques": 13
+      "count": 18,
+      "uniques": 12
     },
     {
       "referrer": "Google",
-      "count": 11,
-      "uniques": 11
+      "count": 7,
+      "uniques": 7
     },
     {
       "referrer": "powerpoint.officeapps.live.com",
@@ -514,28 +534,28 @@
     }
   ],
   "totals": {
-    "clones": 3089,
-    "uniqueClonerDays": 663,
+    "clones": 3120,
+    "uniqueClonerDays": 682,
     "peakDailyClones": 371,
     "peakDailyUniqueCloners": 130,
-    "views": 714,
-    "uniqueVisitorDays": 223,
+    "views": 732,
+    "uniqueVisitorDays": 240,
     "peakDailyViews": 85,
     "peakDailyUniqueVisitors": 13,
-    "daysTracked": 43,
+    "daysTracked": 45,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-13T00:00:00Z"
+    "lastDay": "2026-12-15T00:00:00Z"
   },
-  "lastUpdated": "2026-12-14T10:44:53.932Z",
+  "lastUpdated": "2026-12-16T13:34:33.638Z",
   "snapshot14d": {
-    "polled_at": "2026-12-14T10:44:53.932Z",
+    "polled_at": "2026-12-16T13:34:33.638Z",
     "views": {
-      "count": 124,
-      "uniques": 53
+      "count": 125,
+      "uniques": 56
     },
     "clones": {
-      "count": 1297,
-      "uniques": 194
+      "count": 949,
+      "uniques": 200
     }
   }
 }

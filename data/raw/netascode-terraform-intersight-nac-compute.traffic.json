@@ -215,6 +215,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 9,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 9,
+      "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 9,
+      "uniques": 5
     }
   ],
   "views": [
@@ -432,26 +442,36 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-intersight-nac-compute",
       "title": "Overview",
-      "count": 11,
-      "uniques": 6
-    },
-    {
-      "path": "/netascode/terraform-intersight-nac-compute/tree/main/.github",
-      "title": "/tree/main/.github",
-      "count": 4,
-      "uniques": 1
+      "count": 10,
+      "uniques": 5
     },
     {
       "path": "/netascode/terraform-intersight-nac-compute/commits/main",
       "title": "/commits/main",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "path": "/netascode/terraform-intersight-nac-compute/tree/main/.github",
+      "title": "/tree/main/.github",
+      "count": 2,
+      "uniques": 1
     },
     {
       "path": "/netascode/terraform-intersight-nac-compute/branches",
@@ -466,20 +486,20 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-intersight-nac-compute/graphs/traffic",
-      "title": "/graphs/traffic",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/terraform-intersight-nac-compute/insights",
-      "title": "/insights",
-      "count": 1,
-      "uniques": 1
-    },
-    {
       "path": "/netascode/terraform-intersight-nac-compute/issues",
       "title": "/issues",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-intersight-nac-compute/pull/73",
+      "title": "/pull/73",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-intersight-nac-compute/pulls",
+      "title": "/pulls",
       "count": 1,
       "uniques": 1
     },
@@ -509,28 +529,28 @@
     }
   ],
   "totals": {
-    "clones": 774,
-    "uniqueClonerDays": 315,
+    "clones": 792,
+    "uniqueClonerDays": 324,
     "peakDailyClones": 104,
     "peakDailyUniqueCloners": 34,
-    "views": 520,
-    "uniqueVisitorDays": 37,
+    "views": 523,
+    "uniqueVisitorDays": 39,
     "peakDailyViews": 119,
     "peakDailyUniqueVisitors": 4,
-    "daysTracked": 43,
+    "daysTracked": 45,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-13T00:00:00Z"
+    "lastDay": "2026-12-15T00:00:00Z"
   },
-  "lastUpdated": "2026-12-14T10:44:52.886Z",
+  "lastUpdated": "2026-12-16T13:34:32.687Z",
   "snapshot14d": {
-    "polled_at": "2026-12-14T10:44:52.886Z",
+    "polled_at": "2026-12-16T13:34:32.687Z",
     "views": {
-      "count": 25,
-      "uniques": 6
+      "count": 22,
+      "uniques": 7
     },
     "clones": {
-      "count": 118,
-      "uniques": 27
+      "count": 117,
+      "uniques": 28
     }
   }
 }

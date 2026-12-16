@@ -175,6 +175,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 27,
       "uniques": 13
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 19,
+      "uniques": 12
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 25,
+      "uniques": 11
     }
   ],
   "views": [
@@ -352,31 +362,41 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 10,
+      "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 34,
+      "uniques": 13
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-mso/pulls",
       "title": "/pulls",
-      "count": 121,
+      "count": 109,
       "uniques": 8
     },
     {
       "path": "/CiscoDevNet/terraform-provider-mso/issues",
       "title": "/issues",
-      "count": 66,
-      "uniques": 10
+      "count": 62,
+      "uniques": 11
     },
     {
       "path": "/CiscoDevNet/terraform-provider-mso",
       "title": "Overview",
-      "count": 63,
+      "count": 60,
       "uniques": 15
     },
     {
       "path": "/CiscoDevNet/terraform-provider-mso/pull/580",
       "title": "/pull/580",
-      "count": 26,
+      "count": 25,
       "uniques": 4
     },
     {
@@ -392,35 +412,35 @@
       "uniques": 4
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-mso/pull/583",
-      "title": "/pull/583",
-      "count": 13,
-      "uniques": 4
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-mso/tree/develop/mso",
-      "title": "/tree/develop/mso",
-      "count": 13,
-      "uniques": 4
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-mso/pull/585",
-      "title": "/pull/585",
-      "count": 13,
-      "uniques": 3
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-mso/pull/595",
       "title": "/pull/595",
       "count": 13,
       "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-mso/pull/590/changes",
+      "title": "/pull/590/changes",
+      "count": 12,
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-mso/issues/597",
+      "title": "/issues/597",
+      "count": 10,
+      "uniques": 5
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-mso/tree/develop/mso",
+      "title": "/tree/develop/mso",
+      "count": 10,
+      "uniques": 4
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 11,
-      "uniques": 9
+      "count": 12,
+      "uniques": 10
     },
     {
       "referrer": "Google",
@@ -429,33 +449,33 @@
     },
     {
       "referrer": "developer.cisco.com",
-      "count": 2,
-      "uniques": 2
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1533,
-    "uniqueClonerDays": 514,
+    "clones": 1577,
+    "uniqueClonerDays": 537,
     "peakDailyClones": 271,
     "peakDailyUniqueCloners": 40,
-    "views": 995,
-    "uniqueVisitorDays": 215,
+    "views": 1039,
+    "uniqueVisitorDays": 237,
     "peakDailyViews": 212,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 35,
+    "daysTracked": 37,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-13T00:00:00Z"
+    "lastDay": "2026-12-15T00:00:00Z"
   },
-  "lastUpdated": "2026-12-14T15:14:47.490Z",
+  "lastUpdated": "2026-12-16T13:34:36.365Z",
   "snapshot14d": {
-    "polled_at": "2026-12-14T15:14:47.490Z",
+    "polled_at": "2026-12-16T13:34:36.365Z",
     "views": {
-      "count": 654,
-      "uniques": 74
+      "count": 580,
+      "uniques": 82
     },
     "clones": {
-      "count": 1117,
-      "uniques": 246
+      "count": 1053,
+      "uniques": 241
     }
   }
 }

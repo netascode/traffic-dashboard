@@ -170,6 +170,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 13,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 12,
+      "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 7,
+      "uniques": 5
     }
   ],
   "views": [
@@ -342,32 +352,42 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 7,
+      "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr",
       "title": "Overview",
-      "count": 14,
-      "uniques": 12
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/tree/main",
-      "title": "/tree/main",
-      "count": 7,
-      "uniques": 3
+      "count": 11,
+      "uniques": 9
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pulls",
       "title": "/pulls",
       "count": 6,
-      "uniques": 3
+      "uniques": 4
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/tree/main",
+      "title": "/tree/main",
+      "count": 6,
+      "uniques": 1
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/SECURITY.md",
       "title": "/blob/main/SECURITY.md",
-      "count": 3,
-      "uniques": 3
+      "count": 4,
+      "uniques": 4
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/releases",
@@ -376,71 +396,66 @@
       "uniques": 3
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/gen/definitions/router_isis.yaml",
-      "title": "/blob/main/gen/definitions/router_isis.yaml",
+      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323",
+      "title": "/pull/323",
       "count": 2,
-      "uniques": 2
+      "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/tree/main/gen",
-      "title": "/tree/main/gen",
+      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/374",
+      "title": "/pull/374",
       "count": 2,
-      "uniques": 2
+      "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/tree/main/gen/definitions",
-      "title": "/tree/main/gen/definitions",
-      "count": 2,
-      "uniques": 2
+      "path": "/CiscoDevNet/terraform-provider-iosxr/actions/caches",
+      "title": "/actions/caches",
+      "count": 1,
+      "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/tree/main/internal/provider",
-      "title": "/tree/main/internal/provider",
-      "count": 2,
-      "uniques": 2
+      "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/CODE_OF_CONDUCT.md",
+      "title": "/blob/main/CODE_OF_CONDUCT.md",
+      "count": 1,
+      "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/docs/data-sources/lldp.md",
-      "title": "/blob/main/docs/data-sources/lldp.md",
-      "count": 2,
+      "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/docs/index.md",
+      "title": "/blob/main/docs/index.md",
+      "count": 1,
       "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 5,
+      "count": 6,
       "uniques": 5
-    },
-    {
-      "referrer": "Google",
-      "count": 2,
-      "uniques": 2
     }
   ],
   "totals": {
-    "clones": 933,
-    "uniqueClonerDays": 378,
+    "clones": 952,
+    "uniqueClonerDays": 393,
     "peakDailyClones": 122,
     "peakDailyUniqueCloners": 30,
-    "views": 817,
-    "uniqueVisitorDays": 122,
+    "views": 826,
+    "uniqueVisitorDays": 130,
     "peakDailyViews": 133,
     "peakDailyUniqueVisitors": 9,
-    "daysTracked": 34,
+    "daysTracked": 36,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-13T00:00:00Z"
+    "lastDay": "2026-12-15T00:00:00Z"
   },
-  "lastUpdated": "2026-12-14T15:14:48.251Z",
+  "lastUpdated": "2026-12-16T13:34:37.262Z",
   "snapshot14d": {
-    "polled_at": "2026-12-14T15:14:48.251Z",
+    "polled_at": "2026-12-16T13:34:37.262Z",
     "views": {
-      "count": 70,
+      "count": 50,
       "uniques": 31
     },
     "clones": {
-      "count": 411,
-      "uniques": 122
+      "count": 392,
+      "uniques": 121
     }
   }
 }

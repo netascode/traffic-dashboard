@@ -314,6 +314,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 228,
       "uniques": 34
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 459,
+      "uniques": 104
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 276,
+      "uniques": 51
     }
   ],
   "views": [
@@ -631,40 +641,50 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 12,
+      "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 37,
+      "uniques": 10
     }
   ],
   "totals": {
-    "clones": 12282,
-    "uniqueClonerDays": 3599,
+    "clones": 13017,
+    "uniqueClonerDays": 3754,
     "peakDailyClones": 1851,
     "peakDailyUniqueCloners": 441,
-    "views": 900,
-    "uniqueVisitorDays": 215,
+    "views": 949,
+    "uniqueVisitorDays": 230,
     "peakDailyViews": 109,
-    "peakDailyUniqueVisitors": 9,
-    "daysTracked": 63,
+    "peakDailyUniqueVisitors": 10,
+    "daysTracked": 65,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-13T00:00:00Z"
+    "lastDay": "2026-12-15T00:00:00Z"
   },
-  "lastUpdated": "2026-12-14T10:44:51.113Z",
+  "lastUpdated": "2026-12-16T13:34:30.900Z",
   "popularPaths": [
     {
       "path": "/netascode/terraform-meraki-nac-meraki/pulls",
       "title": "/pulls",
-      "count": 41,
+      "count": 39,
       "uniques": 3
     },
     {
       "path": "/netascode/terraform-meraki-nac-meraki",
       "title": "Overview",
       "count": 31,
-      "uniques": 10
+      "uniques": 12
     },
     {
       "path": "/netascode/terraform-meraki-nac-meraki/issues",
       "title": "/issues",
-      "count": 29,
-      "uniques": 8
+      "count": 30,
+      "uniques": 9
     },
     {
       "path": "/netascode/terraform-meraki-nac-meraki/pull/242",
@@ -673,10 +693,16 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-meraki-nac-meraki/pull/241",
-      "title": "/pull/241",
+      "path": "/netascode/terraform-meraki-nac-meraki/releases/tag/v0.13.0",
+      "title": "/releases/tag/v0.13.0",
       "count": 7,
-      "uniques": 1
+      "uniques": 4
+    },
+    {
+      "path": "/netascode/terraform-meraki-nac-meraki/actions",
+      "title": "/actions",
+      "count": 6,
+      "uniques": 5
     },
     {
       "path": "/netascode/terraform-meraki-nac-meraki/blob/main/CHANGELOG.md",
@@ -685,40 +711,34 @@
       "uniques": 5
     },
     {
-      "path": "/netascode/terraform-meraki-nac-meraki/actions",
-      "title": "/actions",
-      "count": 5,
-      "uniques": 4
+      "path": "/netascode/terraform-meraki-nac-meraki/issues/245",
+      "title": "/issues/245",
+      "count": 6,
+      "uniques": 2
     },
     {
-      "path": "/netascode/terraform-meraki-nac-meraki/releases/tag/v0.13.0",
-      "title": "/releases/tag/v0.13.0",
-      "count": 5,
-      "uniques": 4
-    },
-    {
-      "path": "/netascode/terraform-meraki-nac-meraki/pull/239",
-      "title": "/pull/239",
-      "count": 4,
+      "path": "/netascode/terraform-meraki-nac-meraki/pull/241",
+      "title": "/pull/241",
+      "count": 6,
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-meraki-nac-meraki/pull/242/changes",
-      "title": "/pull/242/changes",
+      "path": "/netascode/terraform-meraki-nac-meraki/pull/247",
+      "title": "/pull/247",
       "count": 4,
-      "uniques": 1
+      "uniques": 3
     }
   ],
   "referrers": [
     {
+      "referrer": "github.com",
+      "count": 7,
+      "uniques": 2
+    },
+    {
       "referrer": "Google",
       "count": 4,
       "uniques": 3
-    },
-    {
-      "referrer": "github.com",
-      "count": 4,
-      "uniques": 1
     },
     {
       "referrer": "netascode.cisco.com",
@@ -728,14 +748,14 @@
   ],
   "repo": "netascode/terraform-meraki-nac-meraki",
   "snapshot14d": {
-    "polled_at": "2026-12-14T10:44:51.112Z",
+    "polled_at": "2026-12-16T13:34:30.900Z",
     "views": {
-      "count": 221,
-      "uniques": 36
+      "count": 227,
+      "uniques": 40
     },
     "clones": {
-      "count": 4005,
-      "uniques": 1518
+      "count": 4147,
+      "uniques": 1412
     }
   }
 }

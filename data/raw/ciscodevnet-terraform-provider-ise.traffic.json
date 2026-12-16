@@ -175,6 +175,16 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 56,
       "uniques": 51
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 64,
+      "uniques": 54
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 376,
+      "uniques": 62
     }
   ],
   "views": [
@@ -352,26 +362,42 @@
       "timestamp": "2026-12-13T00:00:00Z",
       "count": 10,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-14T00:00:00Z",
+      "count": 6,
+      "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-15T00:00:00Z",
+      "count": 8,
+      "uniques": 8
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-ise",
       "title": "Overview",
-      "count": 22,
-      "uniques": 13
+      "count": 25,
+      "uniques": 16
     },
     {
       "path": "/CiscoDevNet/terraform-provider-ise/pulls",
       "title": "/pulls",
-      "count": 17,
+      "count": 18,
       "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-ise/pull/275",
       "title": "/pull/275",
-      "count": 10,
+      "count": 8,
       "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-ise/releases",
+      "title": "/releases",
+      "count": 4,
+      "uniques": 4
     },
     {
       "path": "/CiscoDevNet/terraform-provider-ise/tree/3809ed123cfaadddb73a701b747d99ddc7e15841",
@@ -380,22 +406,10 @@
       "uniques": 4
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-ise/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 4,
-      "uniques": 3
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-ise/issues",
       "title": "/issues",
       "count": 4,
       "uniques": 3
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-ise/pull/275/changes",
-      "title": "/pull/275/changes",
-      "count": 4,
-      "uniques": 2
     },
     {
       "path": "/CiscoDevNet/terraform-provider-ise/blob/main/README.md",
@@ -410,10 +424,16 @@
       "uniques": 3
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-ise/releases",
-      "title": "/releases",
+      "path": "/CiscoDevNet/terraform-provider-ise/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
       "count": 3,
-      "uniques": 3
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-ise/pull/313",
+      "title": "/pull/313",
+      "count": 3,
+      "uniques": 2
     }
   ],
   "referrers": [
@@ -429,28 +449,28 @@
     }
   ],
   "totals": {
-    "clones": 2081,
-    "uniqueClonerDays": 1267,
+    "clones": 2521,
+    "uniqueClonerDays": 1383,
     "peakDailyClones": 389,
     "peakDailyUniqueCloners": 130,
-    "views": 679,
-    "uniqueVisitorDays": 126,
+    "views": 693,
+    "uniqueVisitorDays": 140,
     "peakDailyViews": 171,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 35,
+    "daysTracked": 37,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-13T00:00:00Z"
+    "lastDay": "2026-12-15T00:00:00Z"
   },
-  "lastUpdated": "2026-12-14T15:14:47.986Z",
+  "lastUpdated": "2026-12-16T13:34:37.022Z",
   "snapshot14d": {
-    "polled_at": "2026-12-14T15:14:47.986Z",
+    "polled_at": "2026-12-16T13:34:37.022Z",
     "views": {
-      "count": 124,
-      "uniques": 47
+      "count": 131,
+      "uniques": 56
     },
     "clones": {
-      "count": 1207,
-      "uniques": 573
+      "count": 1188,
+      "uniques": 607
     }
   }
 }
