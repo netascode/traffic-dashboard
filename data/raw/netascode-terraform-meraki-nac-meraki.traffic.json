@@ -324,6 +324,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 276,
       "uniques": 51
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 241,
+      "uniques": 45
     }
   ],
   "views": [
@@ -651,34 +656,39 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 37,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 20,
+      "uniques": 7
     }
   ],
   "totals": {
-    "clones": 13017,
-    "uniqueClonerDays": 3754,
+    "clones": 13258,
+    "uniqueClonerDays": 3799,
     "peakDailyClones": 1851,
     "peakDailyUniqueCloners": 441,
-    "views": 949,
-    "uniqueVisitorDays": 230,
+    "views": 969,
+    "uniqueVisitorDays": 237,
     "peakDailyViews": 109,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 65,
+    "daysTracked": 66,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-15T00:00:00Z"
+    "lastDay": "2026-12-16T00:00:00Z"
   },
-  "lastUpdated": "2026-12-16T13:34:30.900Z",
+  "lastUpdated": "2026-12-17T08:35:39.605Z",
   "popularPaths": [
     {
       "path": "/netascode/terraform-meraki-nac-meraki/pulls",
       "title": "/pulls",
-      "count": 39,
+      "count": 43,
       "uniques": 3
     },
     {
       "path": "/netascode/terraform-meraki-nac-meraki",
       "title": "Overview",
-      "count": 31,
-      "uniques": 12
+      "count": 34,
+      "uniques": 14
     },
     {
       "path": "/netascode/terraform-meraki-nac-meraki/issues",
@@ -732,8 +742,8 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 7,
-      "uniques": 2
+      "count": 8,
+      "uniques": 3
     },
     {
       "referrer": "Google",
@@ -748,14 +758,14 @@
   ],
   "repo": "netascode/terraform-meraki-nac-meraki",
   "snapshot14d": {
-    "polled_at": "2026-12-16T13:34:30.900Z",
+    "polled_at": "2026-12-17T08:35:39.605Z",
     "views": {
-      "count": 227,
-      "uniques": 40
+      "count": 245,
+      "uniques": 44
     },
     "clones": {
-      "count": 4147,
-      "uniques": 1412
+      "count": 3872,
+      "uniques": 1038
     }
   }
 }

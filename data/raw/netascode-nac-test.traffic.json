@@ -225,6 +225,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 10,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 14,
+      "uniques": 11
     }
   ],
   "views": [
@@ -452,25 +457,24 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 10,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 19,
+      "uniques": 10
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-test",
       "title": "Overview",
-      "count": 36,
-      "uniques": 22
+      "count": 34,
+      "uniques": 20
     },
     {
       "path": "/netascode/nac-test/pulls",
       "title": "/pulls",
-      "count": 10,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/nac-test/issues",
-      "title": "/issues",
-      "count": 6,
+      "count": 13,
       "uniques": 3
     },
     {
@@ -478,6 +482,18 @@
       "title": "/pull/1004",
       "count": 5,
       "uniques": 3
+    },
+    {
+      "path": "/netascode/nac-test/issues",
+      "title": "/issues",
+      "count": 5,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-test/pull/951",
+      "title": "/pull/951",
+      "count": 5,
+      "uniques": 2
     },
     {
       "path": "/netascode/nac-test/actions",
@@ -490,12 +506,6 @@
       "title": "/actions/runs/47151956649",
       "count": 4,
       "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-test/tags",
-      "title": "/tags",
-      "count": 3,
-      "uniques": 3
     },
     {
       "path": "/netascode/nac-test/pull/1001",
@@ -520,12 +530,12 @@
     {
       "referrer": "github.com",
       "count": 18,
-      "uniques": 12
+      "uniques": 11
     },
     {
       "referrer": "Google",
-      "count": 7,
-      "uniques": 7
+      "count": 5,
+      "uniques": 5
     },
     {
       "referrer": "powerpoint.officeapps.live.com",
@@ -534,28 +544,28 @@
     }
   ],
   "totals": {
-    "clones": 3120,
-    "uniqueClonerDays": 682,
+    "clones": 3134,
+    "uniqueClonerDays": 693,
     "peakDailyClones": 371,
     "peakDailyUniqueCloners": 130,
-    "views": 732,
-    "uniqueVisitorDays": 240,
+    "views": 751,
+    "uniqueVisitorDays": 250,
     "peakDailyViews": 85,
     "peakDailyUniqueVisitors": 13,
-    "daysTracked": 45,
+    "daysTracked": 46,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-15T00:00:00Z"
+    "lastDay": "2026-12-16T00:00:00Z"
   },
-  "lastUpdated": "2026-12-16T13:34:33.638Z",
+  "lastUpdated": "2026-12-17T08:35:42.233Z",
   "snapshot14d": {
-    "polled_at": "2026-12-16T13:34:33.638Z",
+    "polled_at": "2026-12-17T08:35:42.233Z",
     "views": {
-      "count": 125,
-      "uniques": 56
+      "count": 133,
+      "uniques": 57
     },
     "clones": {
-      "count": 949,
-      "uniques": 200
+      "count": 953,
+      "uniques": 207
     }
   }
 }

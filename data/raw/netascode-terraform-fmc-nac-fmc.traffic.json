@@ -294,6 +294,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 45,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 16,
+      "uniques": 7
     }
   ],
   "views": [
@@ -591,56 +596,43 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "totals": {
-    "clones": 1902,
-    "uniqueClonerDays": 421,
+    "clones": 1918,
+    "uniqueClonerDays": 428,
     "peakDailyClones": 133,
     "peakDailyUniqueCloners": 26,
     "views": 258,
     "uniqueVisitorDays": 94,
     "peakDailyViews": 29,
     "peakDailyUniqueVisitors": 6,
-    "daysTracked": 59,
+    "daysTracked": 60,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-15T00:00:00Z"
+    "lastDay": "2026-12-16T00:00:00Z"
   },
-  "lastUpdated": "2026-12-16T13:34:30.619Z",
+  "lastUpdated": "2026-12-17T08:35:39.371Z",
   "popularPaths": [
     {
       "path": "/netascode/terraform-fmc-nac-fmc",
       "title": "Overview",
-      "count": 20,
+      "count": 18,
       "uniques": 10
     },
     {
       "path": "/netascode/terraform-fmc-nac-fmc/pulls",
       "title": "/pulls",
-      "count": 6,
-      "uniques": 5
-    },
-    {
-      "path": "/netascode/terraform-fmc-nac-fmc/pull/35",
-      "title": "/pull/35",
-      "count": 5,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-fmc-nac-fmc/pull/35/changes",
-      "title": "/pull/35/changes",
-      "count": 3,
-      "uniques": 2
+      "count": 4,
+      "uniques": 4
     },
     {
       "path": "/netascode/terraform-fmc-nac-fmc/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
-      "count": 2,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-fmc-nac-fmc/commits/main",
-      "title": "/commits/main",
       "count": 2,
       "uniques": 2
     },
@@ -667,6 +659,24 @@
       "title": "/issues/36",
       "count": 2,
       "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-fmc-nac-fmc/pull/34/files",
+      "title": "/pull/34/files",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-fmc-nac-fmc/blob/main/README.md",
+      "title": "/blob/main/README.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-fmc-nac-fmc/blob/main/fmc_devices.tf",
+      "title": "/blob/main/fmc_devices.tf",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "referrers": [
@@ -688,14 +698,14 @@
   ],
   "repo": "netascode/terraform-fmc-nac-fmc",
   "snapshot14d": {
-    "polled_at": "2026-12-16T13:34:30.618Z",
+    "polled_at": "2026-12-17T08:35:39.371Z",
     "views": {
-      "count": 58,
+      "count": 47,
       "uniques": 18
     },
     "clones": {
-      "count": 435,
-      "uniques": 72
+      "count": 395,
+      "uniques": 54
     }
   }
 }

@@ -225,6 +225,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 12,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 9,
+      "uniques": 6
     }
   ],
   "views": [
@@ -452,42 +457,23 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 8,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 5,
+      "uniques": 5
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-collector",
       "title": "Overview",
-      "count": 77,
-      "uniques": 47
-    },
-    {
-      "path": "/netascode/nac-collector/pulls",
-      "title": "/pulls",
-      "count": 16,
-      "uniques": 4
+      "count": 69,
+      "uniques": 44
     },
     {
       "path": "/netascode/nac-collector/pull/344",
       "title": "/pull/344",
-      "count": 14,
-      "uniques": 3
-    },
-    {
-      "path": "/netascode/nac-collector/issues/343",
-      "title": "/issues/343",
-      "count": 8,
-      "uniques": 4
-    },
-    {
-      "path": "/netascode/nac-collector/issues",
-      "title": "/issues",
-      "count": 7,
-      "uniques": 7
-    },
-    {
-      "path": "/netascode/nac-collector/pull/344/changes",
-      "title": "/pull/344/changes",
       "count": 6,
       "uniques": 3
     },
@@ -498,10 +484,10 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-collector/blob/main/README.md",
-      "title": "/blob/main/README.md",
+      "path": "/netascode/nac-collector/issues",
+      "title": "/issues",
       "count": 5,
-      "uniques": 4
+      "uniques": 5
     },
     {
       "path": "/netascode/nac-collector/tree/main/nac_collector",
@@ -510,22 +496,46 @@
       "uniques": 4
     },
     {
+      "path": "/netascode/nac-collector/pulls",
+      "title": "/pulls",
+      "count": 5,
+      "uniques": 2
+    },
+    {
       "path": "/netascode/nac-collector/pull/333",
       "title": "/pull/333",
       "count": 4,
       "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-collector/blob/main/README.md",
+      "title": "/blob/main/README.md",
+      "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-collector/graphs/contributors",
+      "title": "/graphs/contributors",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-collector/issues/343",
+      "title": "/issues/343",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 26,
+      "count": 21,
       "uniques": 11
     },
     {
       "referrer": "Google",
-      "count": 12,
-      "uniques": 10
+      "count": 11,
+      "uniques": 9
     },
     {
       "referrer": "netascode.cisco.com",
@@ -544,28 +554,28 @@
     }
   ],
   "totals": {
-    "clones": 1665,
-    "uniqueClonerDays": 479,
+    "clones": 1674,
+    "uniqueClonerDays": 485,
     "peakDailyClones": 395,
     "peakDailyUniqueCloners": 39,
-    "views": 1200,
-    "uniqueVisitorDays": 347,
+    "views": 1205,
+    "uniqueVisitorDays": 352,
     "peakDailyViews": 124,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 45,
+    "daysTracked": 46,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-15T00:00:00Z"
+    "lastDay": "2026-12-16T00:00:00Z"
   },
-  "lastUpdated": "2026-12-16T13:34:32.934Z",
+  "lastUpdated": "2026-12-17T08:35:41.495Z",
   "snapshot14d": {
-    "polled_at": "2026-12-16T13:34:32.934Z",
+    "polled_at": "2026-12-17T08:35:41.494Z",
     "views": {
-      "count": 173,
-      "uniques": 57
+      "count": 130,
+      "uniques": 51
     },
     "clones": {
-      "count": 790,
-      "uniques": 154
+      "count": 764,
+      "uniques": 146
     }
   }
 }

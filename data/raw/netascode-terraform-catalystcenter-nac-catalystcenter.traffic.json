@@ -294,6 +294,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 114,
       "uniques": 29
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 185,
+      "uniques": 30
     }
   ],
   "views": [
@@ -591,56 +596,55 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 118,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 97,
+      "uniques": 8
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter",
       "title": "Overview",
-      "count": 83,
-      "uniques": 23
+      "count": 88,
+      "uniques": 25
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pulls",
       "title": "/pulls",
-      "count": 63,
+      "count": 79,
       "uniques": 6
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/224",
       "title": "/pull/224",
-      "count": 37,
+      "count": 42,
       "uniques": 3
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/224/changes",
       "title": "/pull/224/changes",
-      "count": 26,
+      "count": 33,
       "uniques": 2
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/222",
       "title": "/pull/222",
-      "count": 16,
+      "count": 20,
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 15,
-      "uniques": 10
+      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/220",
+      "title": "/pull/220",
+      "count": 16,
+      "uniques": 3
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/commits/main",
       "title": "/commits/main",
-      "count": 14,
+      "count": 15,
       "uniques": 3
-    },
-    {
-      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/issues",
-      "title": "/issues",
-      "count": 12,
-      "uniques": 6
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/225",
@@ -649,17 +653,23 @@
       "uniques": 4
     },
     {
-      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/220",
-      "title": "/pull/220",
+      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 10,
+      "uniques": 8
+    },
+    {
+      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/tree/main",
+      "title": "/tree/main",
       "count": 9,
-      "uniques": 3
+      "uniques": 4
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 19,
-      "uniques": 11
+      "count": 21,
+      "uniques": 12
     },
     {
       "referrer": "wwwin-github.cisco.com",
@@ -668,13 +678,13 @@
     },
     {
       "referrer": "Google",
-      "count": 12,
+      "count": 11,
       "uniques": 4
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 3,
-      "uniques": 3
+      "count": 4,
+      "uniques": 4
     },
     {
       "referrer": "teams.public.onecdn.static.microsoft",
@@ -683,29 +693,29 @@
     }
   ],
   "totals": {
-    "clones": 6376,
-    "uniqueClonerDays": 1110,
+    "clones": 6561,
+    "uniqueClonerDays": 1140,
     "peakDailyClones": 404,
     "peakDailyUniqueCloners": 60,
-    "views": 2096,
-    "uniqueVisitorDays": 353,
+    "views": 2193,
+    "uniqueVisitorDays": 361,
     "peakDailyViews": 127,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 59,
+    "daysTracked": 60,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-15T00:00:00Z"
+    "lastDay": "2026-12-16T00:00:00Z"
   },
-  "lastUpdated": "2026-12-16T13:34:31.359Z",
+  "lastUpdated": "2026-12-17T08:35:40.077Z",
   "repo": "netascode/terraform-catalystcenter-nac-catalystcenter",
   "snapshot14d": {
-    "polled_at": "2026-12-16T13:34:31.359Z",
+    "polled_at": "2026-12-17T08:35:40.077Z",
     "views": {
-      "count": 445,
-      "uniques": 39
+      "count": 487,
+      "uniques": 38
     },
     "clones": {
-      "count": 2557,
-      "uniques": 203
+      "count": 2338,
+      "uniques": 213
     }
   }
 }

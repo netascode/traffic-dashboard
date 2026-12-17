@@ -294,6 +294,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 253,
       "uniques": 35
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 2516,
+      "uniques": 98
     }
   ],
   "views": [
@@ -591,14 +596,19 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 48,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 36,
+      "uniques": 12
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe",
       "title": "Overview",
-      "count": 62,
-      "uniques": 37
+      "count": 63,
+      "uniques": 40
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/pulls",
@@ -609,93 +619,98 @@
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/issues",
       "title": "/issues",
-      "count": 10,
-      "uniques": 8
+      "count": 13,
+      "uniques": 10
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main/nac",
       "title": "/tree/main/nac",
-      "count": 9,
-      "uniques": 7
+      "count": 11,
+      "uniques": 8
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main",
       "title": "/tree/main",
-      "count": 9,
+      "count": 10,
       "uniques": 6
-    },
-    {
-      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/main.tf",
-      "title": "/blob/main/main.tf",
-      "count": 6,
-      "uniques": 5
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/iosxe_wireless_wlan.tf",
       "title": "/blob/main/iosxe_wireless_wlan.tf",
-      "count": 6,
+      "count": 7,
+      "uniques": 5
+    },
+    {
+      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/main.tf",
+      "title": "/blob/main/main.tf",
+      "count": 5,
       "uniques": 4
     },
     {
-      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/iosxe_aaa.tf",
-      "title": "/blob/main/iosxe_aaa.tf",
+      "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main/defaults",
+      "title": "/tree/main/defaults",
       "count": 5,
-      "uniques": 3
-    },
-    {
-      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/outputs.tf",
-      "title": "/blob/main/outputs.tf",
-      "count": 5,
-      "uniques": 2
+      "uniques": 4
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/iosxe_wireless_ap.tf",
       "title": "/blob/main/iosxe_wireless_ap.tf",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/nac/schema.yaml",
+      "title": "/blob/main/nac/schema.yaml",
+      "count": 4,
+      "uniques": 3
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
       "count": 20,
-      "uniques": 13
+      "uniques": 12
     },
     {
       "referrer": "netascode.cisco.com",
+      "count": 10,
+      "uniques": 8
+    },
+    {
+      "referrer": "Google",
       "count": 9,
       "uniques": 7
     },
     {
-      "referrer": "Google",
-      "count": 6,
-      "uniques": 6
+      "referrer": "teams.public.onecdn.static.microsoft",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 5621,
-    "uniqueClonerDays": 1182,
-    "peakDailyClones": 496,
-    "peakDailyUniqueCloners": 64,
-    "views": 1629,
-    "uniqueVisitorDays": 373,
+    "clones": 8137,
+    "uniqueClonerDays": 1280,
+    "peakDailyClones": 2516,
+    "peakDailyUniqueCloners": 98,
+    "views": 1665,
+    "uniqueVisitorDays": 385,
     "peakDailyViews": 148,
     "peakDailyUniqueVisitors": 18,
-    "daysTracked": 59,
+    "daysTracked": 60,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-15T00:00:00Z"
+    "lastDay": "2026-12-16T00:00:00Z"
   },
-  "lastUpdated": "2026-12-16T13:34:31.141Z",
+  "lastUpdated": "2026-12-17T08:35:39.852Z",
   "repo": "netascode/terraform-iosxe-nac-iosxe",
   "snapshot14d": {
-    "polled_at": "2026-12-16T13:34:31.141Z",
+    "polled_at": "2026-12-17T08:35:39.852Z",
     "views": {
       "count": 243,
-      "uniques": 56
+      "uniques": 59
     },
     "clones": {
-      "count": 2904,
-      "uniques": 306
+      "count": 5135,
+      "uniques": 373
     }
   }
 }

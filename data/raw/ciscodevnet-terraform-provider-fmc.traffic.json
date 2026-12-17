@@ -185,6 +185,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 929,
       "uniques": 14
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 29,
+      "uniques": 21
     }
   ],
   "views": [
@@ -372,6 +377,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 3,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 4,
+      "uniques": 4
     }
   ],
   "popularPaths": [
@@ -379,12 +389,12 @@
       "path": "/CiscoDevNet/terraform-provider-fmc",
       "title": "Overview",
       "count": 29,
-      "uniques": 19
+      "uniques": 21
     },
     {
       "path": "/CiscoDevNet/terraform-provider-fmc/pull/433",
       "title": "/pull/433",
-      "count": 21,
+      "count": 20,
       "uniques": 3
     },
     {
@@ -402,8 +412,8 @@
     {
       "path": "/CiscoDevNet/terraform-provider-fmc/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
-      "count": 9,
-      "uniques": 8
+      "count": 8,
+      "uniques": 7
     },
     {
       "path": "/CiscoDevNet/terraform-provider-fmc/issues",
@@ -414,8 +424,8 @@
     {
       "path": "/CiscoDevNet/terraform-provider-fmc/blob/main/.goreleaser.yml",
       "title": "/blob/main/.goreleaser.yml",
-      "count": 6,
-      "uniques": 6
+      "count": 5,
+      "uniques": 5
     },
     {
       "path": "/CiscoDevNet/terraform-provider-fmc/tree/main/.vscode",
@@ -426,8 +436,8 @@
     {
       "path": "/CiscoDevNet/terraform-provider-fmc/blob/main/CONTRIBUTING.md",
       "title": "/blob/main/CONTRIBUTING.md",
-      "count": 4,
-      "uniques": 4
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-fmc/blob/main/go.sum",
@@ -445,7 +455,7 @@
     {
       "referrer": "Google",
       "count": 12,
-      "uniques": 10
+      "uniques": 12
     },
     {
       "referrer": "netascode.cisco.com",
@@ -454,28 +464,28 @@
     }
   ],
   "totals": {
-    "clones": 54937,
-    "uniqueClonerDays": 414,
+    "clones": 54966,
+    "uniqueClonerDays": 435,
     "peakDailyClones": 3856,
     "peakDailyUniqueCloners": 26,
-    "views": 573,
-    "uniqueVisitorDays": 226,
+    "views": 577,
+    "uniqueVisitorDays": 230,
     "peakDailyViews": 46,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 37,
+    "daysTracked": 38,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-15T00:00:00Z"
+    "lastDay": "2026-12-16T00:00:00Z"
   },
-  "lastUpdated": "2026-12-16T13:34:35.135Z",
+  "lastUpdated": "2026-12-17T08:35:43.735Z",
   "snapshot14d": {
-    "polled_at": "2026-12-16T13:34:35.135Z",
+    "polled_at": "2026-12-17T08:35:43.735Z",
     "views": {
-      "count": 193,
-      "uniques": 74
+      "count": 187,
+      "uniques": 72
     },
     "clones": {
-      "count": 2242,
-      "uniques": 157
+      "count": 2251,
+      "uniques": 163
     }
   }
 }

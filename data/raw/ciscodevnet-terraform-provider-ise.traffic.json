@@ -185,6 +185,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 376,
       "uniques": 62
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 59,
+      "uniques": 53
     }
   ],
   "views": [
@@ -372,19 +377,24 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 8,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 6,
+      "uniques": 6
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-ise",
       "title": "Overview",
-      "count": 25,
-      "uniques": 16
+      "count": 24,
+      "uniques": 15
     },
     {
       "path": "/CiscoDevNet/terraform-provider-ise/pulls",
       "title": "/pulls",
-      "count": 18,
+      "count": 17,
       "uniques": 3
     },
     {
@@ -444,33 +454,33 @@
     },
     {
       "referrer": "github.com",
-      "count": 3,
-      "uniques": 3
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 2521,
-    "uniqueClonerDays": 1383,
+    "clones": 2580,
+    "uniqueClonerDays": 1436,
     "peakDailyClones": 389,
     "peakDailyUniqueCloners": 130,
-    "views": 693,
-    "uniqueVisitorDays": 140,
+    "views": 699,
+    "uniqueVisitorDays": 146,
     "peakDailyViews": 171,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 37,
+    "daysTracked": 38,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-15T00:00:00Z"
+    "lastDay": "2026-12-16T00:00:00Z"
   },
-  "lastUpdated": "2026-12-16T13:34:37.022Z",
+  "lastUpdated": "2026-12-17T08:35:45.394Z",
   "snapshot14d": {
-    "polled_at": "2026-12-16T13:34:37.022Z",
+    "polled_at": "2026-12-17T08:35:45.394Z",
     "views": {
-      "count": 131,
-      "uniques": 56
+      "count": 132,
+      "uniques": 61
     },
     "clones": {
-      "count": 1188,
-      "uniques": 607
+      "count": 1231,
+      "uniques": 651
     }
   }
 }

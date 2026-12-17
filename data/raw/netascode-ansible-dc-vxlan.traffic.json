@@ -225,6 +225,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 150,
       "uniques": 56
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 96,
+      "uniques": 21
     }
   ],
   "views": [
@@ -452,44 +457,55 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 113,
       "uniques": 27
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 127,
+      "uniques": 22
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/ansible-dc-vxlan",
       "title": "Overview",
-      "count": 154,
-      "uniques": 62
+      "count": 148,
+      "uniques": 63
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pulls",
       "title": "/pulls",
-      "count": 74,
+      "count": 66,
       "uniques": 15
     },
     {
       "path": "/netascode/ansible-dc-vxlan/issues",
       "title": "/issues",
-      "count": 49,
-      "uniques": 21
+      "count": 48,
+      "uniques": 20
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pull/901",
       "title": "/pull/901",
-      "count": 34,
+      "count": 38,
       "uniques": 7
-    },
-    {
-      "path": "/netascode/ansible-dc-vxlan/tree/develop/roles",
-      "title": "/tree/develop/roles",
-      "count": 18,
-      "uniques": 11
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pull/917",
       "title": "/pull/917",
-      "count": 18,
+      "count": 20,
       "uniques": 4
+    },
+    {
+      "path": "/netascode/ansible-dc-vxlan/tree/develop",
+      "title": "/tree/develop",
+      "count": 19,
+      "uniques": 11
+    },
+    {
+      "path": "/netascode/ansible-dc-vxlan/tree/develop/docs",
+      "title": "/tree/develop/docs",
+      "count": 16,
+      "uniques": 9
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pull/935",
@@ -504,28 +520,22 @@
       "uniques": 13
     },
     {
-      "path": "/netascode/ansible-dc-vxlan/tree/develop/docs",
-      "title": "/tree/develop/docs",
+      "path": "/netascode/ansible-dc-vxlan/tree/develop/roles",
+      "title": "/tree/develop/roles",
       "count": 15,
-      "uniques": 8
-    },
-    {
-      "path": "/netascode/ansible-dc-vxlan/tree/develop",
-      "title": "/tree/develop",
-      "count": 13,
-      "uniques": 7
+      "uniques": 9
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 34,
-      "uniques": 21
+      "count": 37,
+      "uniques": 22
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 29,
-      "uniques": 22
+      "count": 27,
+      "uniques": 21
     },
     {
       "referrer": "Google",
@@ -539,8 +549,8 @@
     },
     {
       "referrer": "wwwin-github.cisco.com",
-      "count": 5,
-      "uniques": 3
+      "count": 4,
+      "uniques": 2
     },
     {
       "referrer": "DuckDuckGo",
@@ -564,28 +574,28 @@
     }
   ],
   "totals": {
-    "clones": 3975,
-    "uniqueClonerDays": 983,
+    "clones": 4071,
+    "uniqueClonerDays": 1004,
     "peakDailyClones": 414,
     "peakDailyUniqueCloners": 142,
-    "views": 4291,
-    "uniqueVisitorDays": 822,
+    "views": 4418,
+    "uniqueVisitorDays": 844,
     "peakDailyViews": 341,
     "peakDailyUniqueVisitors": 40,
-    "daysTracked": 45,
+    "daysTracked": 46,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-15T00:00:00Z"
+    "lastDay": "2026-12-16T00:00:00Z"
   },
-  "lastUpdated": "2026-12-16T13:34:33.185Z",
+  "lastUpdated": "2026-12-17T08:35:41.738Z",
   "snapshot14d": {
-    "polled_at": "2026-12-16T13:34:33.185Z",
+    "polled_at": "2026-12-17T08:35:41.738Z",
     "views": {
-      "count": 918,
-      "uniques": 161
+      "count": 961,
+      "uniques": 165
     },
     "clones": {
-      "count": 1536,
-      "uniques": 329
+      "count": 1472,
+      "uniques": 307
     }
   }
 }

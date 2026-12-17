@@ -235,6 +235,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 41,
       "uniques": 19
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 103,
+      "uniques": 26
     }
   ],
   "views": [
@@ -472,20 +477,31 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 18,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 14,
+      "uniques": 8
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-nxos-nac-nxos",
       "title": "Overview",
-      "count": 54,
-      "uniques": 30
+      "count": 59,
+      "uniques": 34
     },
     {
       "path": "/netascode/terraform-nxos-nac-nxos/tree/main/nac",
       "title": "/tree/main/nac",
       "count": 9,
       "uniques": 5
+    },
+    {
+      "path": "/netascode/terraform-nxos-nac-nxos/issues",
+      "title": "/issues",
+      "count": 6,
+      "uniques": 4
     },
     {
       "path": "/netascode/terraform-nxos-nac-nxos/blob/main/nac/manifest.yaml",
@@ -504,12 +520,6 @@
       "title": "/blob/main/CHANGELOG.md",
       "count": 5,
       "uniques": 4
-    },
-    {
-      "path": "/netascode/terraform-nxos-nac-nxos/issues",
-      "title": "/issues",
-      "count": 5,
-      "uniques": 3
     },
     {
       "path": "/netascode/terraform-nxos-nac-nxos/tree/main",
@@ -539,18 +549,18 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 9,
-      "uniques": 7
+      "count": 10,
+      "uniques": 8
+    },
+    {
+      "referrer": "netascode.cisco.com",
+      "count": 7,
+      "uniques": 5
     },
     {
       "referrer": "Google",
       "count": 6,
       "uniques": 6
-    },
-    {
-      "referrer": "netascode.cisco.com",
-      "count": 6,
-      "uniques": 4
     },
     {
       "referrer": "Bing",
@@ -559,28 +569,28 @@
     }
   ],
   "totals": {
-    "clones": 2191,
-    "uniqueClonerDays": 670,
+    "clones": 2294,
+    "uniqueClonerDays": 696,
     "peakDailyClones": 262,
     "peakDailyUniqueCloners": 50,
-    "views": 648,
-    "uniqueVisitorDays": 189,
+    "views": 662,
+    "uniqueVisitorDays": 197,
     "peakDailyViews": 55,
     "peakDailyUniqueVisitors": 12,
-    "daysTracked": 47,
+    "daysTracked": 48,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-15T00:00:00Z"
+    "lastDay": "2026-12-16T00:00:00Z"
   },
-  "lastUpdated": "2026-12-16T13:34:31.625Z",
+  "lastUpdated": "2026-12-17T08:35:40.334Z",
   "snapshot14d": {
-    "polled_at": "2026-12-16T13:34:31.625Z",
+    "polled_at": "2026-12-17T08:35:40.334Z",
     "views": {
-      "count": 152,
-      "uniques": 37
+      "count": 163,
+      "uniques": 43
     },
     "clones": {
-      "count": 1196,
-      "uniques": 195
+      "count": 1227,
+      "uniques": 194
     }
   }
 }

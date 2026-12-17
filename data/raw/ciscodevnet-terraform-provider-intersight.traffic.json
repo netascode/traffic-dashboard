@@ -180,6 +180,11 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 19,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 26,
+      "uniques": 7
     }
   ],
   "views": [
@@ -362,20 +367,37 @@
       "timestamp": "2026-12-15T00:00:00Z",
       "count": 10,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-16T00:00:00Z",
+      "count": 32,
+      "uniques": 10
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-intersight/issues",
       "title": "/issues",
-      "count": 26,
-      "uniques": 6
+      "count": 33,
+      "uniques": 9
     },
     {
       "path": "/CiscoDevNet/terraform-provider-intersight",
       "title": "Overview",
-      "count": 24,
-      "uniques": 16
+      "count": 29,
+      "uniques": 19
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-intersight/issues/327",
+      "title": "/issues/327",
+      "count": 6,
+      "uniques": 5
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-intersight/tree/main/intersight",
+      "title": "/tree/main/intersight",
+      "count": 6,
+      "uniques": 4
     },
     {
       "path": "/CiscoDevNet/terraform-provider-intersight/releases/tag/v1.0.82",
@@ -390,38 +412,26 @@
       "uniques": 3
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-intersight/tree/main/intersight",
-      "title": "/tree/main/intersight",
-      "count": 5,
-      "uniques": 3
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-intersight/graphs/contributors",
       "title": "/graphs/contributors",
       "count": 5,
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-intersight/issues/327",
-      "title": "/issues/327",
+      "path": "/CiscoDevNet/terraform-provider-intersight/issues/321",
+      "title": "/issues/321",
       "count": 4,
       "uniques": 3
     },
     {
-      "path": "/ciscodevnet/terraform-provider-intersight",
-      "title": "Overview",
+      "path": "/CiscoDevNet/terraform-provider-intersight/issues/337",
+      "title": "/issues/337",
       "count": 4,
-      "uniques": 3
+      "uniques": 2
     },
     {
       "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/USERGUIDE.md",
       "title": "/blob/main/USERGUIDE.md",
-      "count": 3,
-      "uniques": 3
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/intersight_gosdk/api_server.go",
-      "title": "/blob/main/intersight_gosdk/api_server.go",
       "count": 3,
       "uniques": 3
     }
@@ -433,18 +443,18 @@
       "uniques": 6
     },
     {
+      "referrer": "intersight.com",
+      "count": 3,
+      "uniques": 2
+    },
+    {
       "referrer": "Google",
       "count": 2,
       "uniques": 2
     },
     {
-      "referrer": "intersight.com",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "referrer": "teams.public.onecdn.static.microsoft",
-      "count": 1,
+      "count": 2,
       "uniques": 1
     },
     {
@@ -454,28 +464,28 @@
     }
   ],
   "totals": {
-    "clones": 1085,
-    "uniqueClonerDays": 290,
+    "clones": 1111,
+    "uniqueClonerDays": 297,
     "peakDailyClones": 152,
     "peakDailyUniqueCloners": 22,
-    "views": 456,
-    "uniqueVisitorDays": 201,
+    "views": 488,
+    "uniqueVisitorDays": 211,
     "peakDailyViews": 36,
     "peakDailyUniqueVisitors": 15,
-    "daysTracked": 36,
+    "daysTracked": 37,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-15T00:00:00Z"
+    "lastDay": "2026-12-16T00:00:00Z"
   },
-  "lastUpdated": "2026-12-16T13:34:37.521Z",
+  "lastUpdated": "2026-12-17T08:35:45.890Z",
   "snapshot14d": {
-    "polled_at": "2026-12-16T13:34:37.521Z",
+    "polled_at": "2026-12-17T08:35:45.890Z",
     "views": {
-      "count": 164,
-      "uniques": 67
+      "count": 192,
+      "uniques": 72
     },
     "clones": {
-      "count": 619,
-      "uniques": 105
+      "count": 578,
+      "uniques": 101
     }
   }
 }
