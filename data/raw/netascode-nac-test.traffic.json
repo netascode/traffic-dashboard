@@ -230,6 +230,11 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 14,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 20,
+      "uniques": 18
     }
   ],
   "views": [
@@ -462,32 +467,25 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 19,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 17,
+      "uniques": 10
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-test",
       "title": "Overview",
-      "count": 34,
-      "uniques": 20
+      "count": 32,
+      "uniques": 23
     },
     {
       "path": "/netascode/nac-test/pulls",
       "title": "/pulls",
-      "count": 13,
+      "count": 6,
       "uniques": 3
-    },
-    {
-      "path": "/netascode/nac-test/pull/1004",
-      "title": "/pull/1004",
-      "count": 5,
-      "uniques": 3
-    },
-    {
-      "path": "/netascode/nac-test/issues",
-      "title": "/issues",
-      "count": 5,
-      "uniques": 2
     },
     {
       "path": "/netascode/nac-test/pull/951",
@@ -496,46 +494,58 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/nac-test/actions",
-      "title": "/actions",
-      "count": 5,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-test/actions/runs/47151956649",
-      "title": "/actions/runs/47151956649",
+      "path": "/netascode/nac-test/issues",
+      "title": "/issues",
       "count": 4,
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-test/pull/1001",
-      "title": "/pull/1001",
-      "count": 3,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/nac-test/pull/1004/changes",
-      "title": "/pull/1004/changes",
-      "count": 3,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/nac-test/issues/627",
-      "title": "/issues/627",
+      "path": "/netascode/nac-test/issues/407",
+      "title": "/issues/407",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-test/tree/main/dev-docs",
+      "title": "/tree/main/dev-docs",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-test/tree/main/tests",
+      "title": "/tree/main/tests",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-test/tree/main",
+      "title": "/tree/main",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-test/tree/main/nac_test",
+      "title": "/tree/main/nac_test",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-test/blob/main/pyproject.toml",
+      "title": "/blob/main/pyproject.toml",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
       "count": 18,
-      "uniques": 11
+      "uniques": 10
     },
     {
       "referrer": "Google",
-      "count": 5,
-      "uniques": 5
+      "count": 4,
+      "uniques": 4
     },
     {
       "referrer": "powerpoint.officeapps.live.com",
@@ -544,27 +554,27 @@
     }
   ],
   "totals": {
-    "clones": 3134,
-    "uniqueClonerDays": 693,
+    "clones": 3154,
+    "uniqueClonerDays": 711,
     "peakDailyClones": 371,
     "peakDailyUniqueCloners": 130,
-    "views": 751,
-    "uniqueVisitorDays": 250,
+    "views": 768,
+    "uniqueVisitorDays": 260,
     "peakDailyViews": 85,
     "peakDailyUniqueVisitors": 13,
-    "daysTracked": 46,
+    "daysTracked": 47,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-16T00:00:00Z"
+    "lastDay": "2026-12-17T00:00:00Z"
   },
-  "lastUpdated": "2026-12-17T08:35:42.233Z",
+  "lastUpdated": "2026-12-18T08:27:50.977Z",
   "snapshot14d": {
-    "polled_at": "2026-12-17T08:35:42.233Z",
+    "polled_at": "2026-12-18T08:27:50.977Z",
     "views": {
-      "count": 133,
-      "uniques": 57
+      "count": 91,
+      "uniques": 56
     },
     "clones": {
-      "count": 953,
+      "count": 851,
       "uniques": 207
     }
   }

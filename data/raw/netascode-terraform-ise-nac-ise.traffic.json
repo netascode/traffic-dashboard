@@ -240,6 +240,11 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 23,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 65,
+      "uniques": 13
     }
   ],
   "views": [
@@ -482,26 +487,25 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 3,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-ise-nac-ise",
       "title": "Overview",
-      "count": 22,
-      "uniques": 12
+      "count": 17,
+      "uniques": 10
     },
     {
       "path": "/netascode/terraform-ise-nac-ise/pulls",
       "title": "/pulls",
-      "count": 7,
+      "count": 6,
       "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-ise-nac-ise/tree/main/nac",
-      "title": "/tree/main/nac",
-      "count": 5,
-      "uniques": 4
     },
     {
       "path": "/netascode/terraform-ise-nac-ise/tags",
@@ -510,10 +514,10 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-ise-nac-ise/issues",
-      "title": "/issues",
+      "path": "/netascode/terraform-ise-nac-ise/tree/main/nac",
+      "title": "/tree/main/nac",
       "count": 3,
-      "uniques": 2
+      "uniques": 3
     },
     {
       "path": "/netascode/terraform-ise-nac-ise/blob/main/ise_network_access.tf",
@@ -522,35 +526,41 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-ise-nac-ise/blob/main/nac/manifest.yaml",
-      "title": "/blob/main/nac/manifest.yaml",
-      "count": 2,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-ise-nac-ise/blob/main/nac/schema.yaml",
-      "title": "/blob/main/nac/schema.yaml",
-      "count": 2,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-ise-nac-ise/tree/main",
-      "title": "/tree/main",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "path": "/netascode/terraform-ise-nac-ise/blob/main/ise_device_admin.tf",
       "title": "/blob/main/ise_device_admin.tf",
       "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-ise-nac-ise/blob/main/main.tf",
+      "title": "/blob/main/main.tf",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-ise-nac-ise/issues",
+      "title": "/issues",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-ise-nac-ise/activity",
+      "title": "/activity",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-ise-nac-ise/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 1,
       "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "Google",
-      "count": 6,
-      "uniques": 4
+      "count": 5,
+      "uniques": 3
     },
     {
       "referrer": "github.com",
@@ -559,33 +569,33 @@
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 2,
-      "uniques": 2
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1752,
-    "uniqueClonerDays": 561,
+    "clones": 1817,
+    "uniqueClonerDays": 574,
     "peakDailyClones": 194,
     "peakDailyUniqueCloners": 35,
     "views": 359,
     "uniqueVisitorDays": 132,
     "peakDailyViews": 39,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 48,
+    "daysTracked": 49,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-16T00:00:00Z"
+    "lastDay": "2026-12-17T00:00:00Z"
   },
-  "lastUpdated": "2026-12-17T08:35:41.060Z",
+  "lastUpdated": "2026-12-18T08:27:49.627Z",
   "snapshot14d": {
-    "polled_at": "2026-12-17T08:35:41.060Z",
+    "polled_at": "2026-12-18T08:27:49.627Z",
     "views": {
-      "count": 71,
-      "uniques": 18
+      "count": 54,
+      "uniques": 16
     },
     "clones": {
-      "count": 734,
-      "uniques": 129
+      "count": 605,
+      "uniques": 112
     }
   }
 }

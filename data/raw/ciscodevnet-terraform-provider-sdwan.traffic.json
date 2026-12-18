@@ -190,6 +190,11 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 113,
       "uniques": 66
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 113,
+      "uniques": 78
     }
   ],
   "views": [
@@ -382,26 +387,43 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 107,
       "uniques": 16
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 72,
+      "uniques": 20
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan",
       "title": "Overview",
-      "count": 90,
-      "uniques": 30
+      "count": 92,
+      "uniques": 32
     },
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/pulls",
       "title": "/pulls",
-      "count": 49,
+      "count": 45,
       "uniques": 8
     },
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/pull/837",
       "title": "/pull/837",
-      "count": 27,
+      "count": 28,
       "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/855",
+      "title": "/pull/855",
+      "count": 26,
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/838",
+      "title": "/pull/838",
+      "count": 24,
+      "uniques": 2
     },
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/tree/main",
@@ -410,38 +432,26 @@
       "uniques": 5
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/838",
-      "title": "/pull/838",
-      "count": 21,
-      "uniques": 2
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/855",
-      "title": "/pull/855",
-      "count": 19,
-      "uniques": 2
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-sdwan/pull/846",
       "title": "/pull/846",
-      "count": 17,
+      "count": 19,
       "uniques": 2
     },
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/pull/839",
       "title": "/pull/839",
-      "count": 14,
+      "count": 18,
       "uniques": 2
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/833",
-      "title": "/pull/833",
-      "count": 13,
-      "uniques": 5
     },
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/pull/837/changes",
       "title": "/pull/837/changes",
+      "count": 13,
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/845",
+      "title": "/pull/845",
       "count": 13,
       "uniques": 2
     }
@@ -449,12 +459,12 @@
   "referrers": [
     {
       "referrer": "wwwin-github.cisco.com",
-      "count": 122,
-      "uniques": 6
+      "count": 135,
+      "uniques": 5
     },
     {
       "referrer": "github.com",
-      "count": 38,
+      "count": 36,
       "uniques": 10
     },
     {
@@ -463,44 +473,39 @@
       "uniques": 5
     },
     {
-      "referrer": "registry.terraform.io",
-      "count": 3,
-      "uniques": 1
+      "referrer": "netascode.cisco.com",
+      "count": 2,
+      "uniques": 2
     },
     {
       "referrer": "developer.cisco.com",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "referrer": "netascode.cisco.com",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 71290,
-    "uniqueClonerDays": 2575,
+    "clones": 71403,
+    "uniqueClonerDays": 2653,
     "peakDailyClones": 5602,
     "peakDailyUniqueCloners": 936,
-    "views": 1491,
-    "uniqueVisitorDays": 350,
+    "views": 1563,
+    "uniqueVisitorDays": 370,
     "peakDailyViews": 160,
     "peakDailyUniqueVisitors": 29,
-    "daysTracked": 38,
+    "daysTracked": 39,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-16T00:00:00Z"
+    "lastDay": "2026-12-17T00:00:00Z"
   },
-  "lastUpdated": "2026-12-17T08:35:45.165Z",
+  "lastUpdated": "2026-12-18T08:27:53.800Z",
   "snapshot14d": {
-    "polled_at": "2026-12-17T08:35:45.165Z",
+    "polled_at": "2026-12-18T08:27:53.800Z",
     "views": {
-      "count": 738,
-      "uniques": 111
+      "count": 747,
+      "uniques": 119
     },
     "clones": {
-      "count": 1770,
-      "uniques": 804
+      "count": 1414,
+      "uniques": 795
     }
   }
 }

@@ -230,6 +230,11 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "views": [
@@ -462,6 +467,11 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 7,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 3,
+      "uniques": 1
     }
   ],
   "popularPaths": [
@@ -470,6 +480,12 @@
       "title": "Overview",
       "count": 5,
       "uniques": 4
+    },
+    {
+      "path": "/netascode/nac-meraki-example/tree/main/scripts",
+      "title": "/tree/main/scripts",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/netascode/nac-meraki-example/blob/main/lab-data/01_create_org.nac.yaml",
@@ -484,6 +500,12 @@
       "uniques": 1
     },
     {
+      "path": "/netascode/nac-meraki-example/blob/main/scripts/meraki_rename.py",
+      "title": "/blob/main/scripts/meraki_rename.py",
+      "count": 1,
+      "uniques": 1
+    },
+    {
       "path": "/netascode/nac-meraki-example/tree/main/data",
       "title": "/tree/main/data",
       "count": 1,
@@ -492,12 +514,6 @@
     {
       "path": "/netascode/nac-meraki-example/tree/main/lab-data",
       "title": "/tree/main/lab-data",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-meraki-example/tree/main/scripts",
-      "title": "/tree/main/scripts",
       "count": 1,
       "uniques": 1
     }
@@ -514,24 +530,24 @@
     "uniqueClonerDays": 29,
     "peakDailyClones": 5,
     "peakDailyUniqueCloners": 4,
-    "views": 116,
-    "uniqueVisitorDays": 43,
+    "views": 119,
+    "uniqueVisitorDays": 44,
     "peakDailyViews": 45,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 46,
+    "daysTracked": 47,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-16T00:00:00Z"
+    "lastDay": "2026-12-17T00:00:00Z"
   },
-  "lastUpdated": "2026-12-17T08:35:43.000Z",
+  "lastUpdated": "2026-12-18T08:27:51.682Z",
   "snapshot14d": {
-    "polled_at": "2026-12-17T08:35:43.000Z",
+    "polled_at": "2026-12-18T08:27:51.682Z",
     "views": {
-      "count": 10,
+      "count": 12,
       "uniques": 4
     },
     "clones": {
-      "count": 15,
-      "uniques": 14
+      "count": 13,
+      "uniques": 12
     }
   }
 }

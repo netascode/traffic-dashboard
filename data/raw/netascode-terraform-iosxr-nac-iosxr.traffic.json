@@ -230,6 +230,11 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 11,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 9,
+      "uniques": 5
     }
   ],
   "views": [
@@ -462,76 +467,76 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 6,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 4,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr",
       "title": "Overview",
-      "count": 46,
-      "uniques": 17
-    },
-    {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/tree/main/modules/model",
-      "title": "/tree/main/modules/model",
-      "count": 8,
-      "uniques": 5
-    },
-    {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_lldp.tf",
-      "title": "/blob/main/iosxr_lldp.tf",
-      "count": 7,
-      "uniques": 6
-    },
-    {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/215",
-      "title": "/pull/215",
-      "count": 5,
-      "uniques": 2
+      "count": 38,
+      "uniques": 13
     },
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr/pulls",
       "title": "/pulls",
-      "count": 5,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/tree/main/examples/system",
-      "title": "/tree/main/examples/system",
-      "count": 4,
-      "uniques": 3
-    },
-    {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/tree/main/modules/model/examples/model_file",
-      "title": "/tree/main/modules/model/examples/model_file",
       "count": 4,
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_interface.tf",
-      "title": "/blob/main/iosxr_interface.tf",
+      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/215",
+      "title": "/pull/215",
       "count": 3,
-      "uniques": 3
+      "uniques": 2
     },
     {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/modules/model/variables.tf",
-      "title": "/blob/main/modules/model/variables.tf",
+      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/182",
+      "title": "/pull/182",
       "count": 3,
-      "uniques": 3
+      "uniques": 1
     },
     {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_ssh.tf",
-      "title": "/blob/main/iosxr_ssh.tf",
-      "count": 3,
+      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/README.md",
+      "title": "/blob/main/README.md",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/terraform-iosxr-nac-iosxr/commits",
+      "title": "/commits",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-iosxr-nac-iosxr/actions/runs/23719172590/job/69091178812",
+      "title": "/actions/runs/23719172590/job/69091178812",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_aaa.tf",
+      "title": "/blob/main/iosxr_aaa.tf",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_lacp.tf",
+      "title": "/blob/main/iosxr_lacp.tf",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_lldp.tf",
+      "title": "/blob/main/iosxr_lldp.tf",
+      "count": 1,
       "uniques": 1
     }
   ],
   "referrers": [
-    {
-      "referrer": "teams.public.onecdn.static.microsoft",
-      "count": 10,
-      "uniques": 5
-    },
     {
       "referrer": "wwwin-github.cisco.com",
       "count": 10,
@@ -539,42 +544,47 @@
     },
     {
       "referrer": "Google",
-      "count": 7,
-      "uniques": 5
-    },
-    {
-      "referrer": "netascode.cisco.com",
       "count": 3,
       "uniques": 3
     },
     {
-      "referrer": "github.com",
-      "count": 3,
+      "referrer": "netascode.cisco.com",
+      "count": 2,
       "uniques": 2
+    },
+    {
+      "referrer": "teams.public.onecdn.static.microsoft",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 929,
-    "uniqueClonerDays": 491,
+    "clones": 938,
+    "uniqueClonerDays": 496,
     "peakDailyClones": 97,
     "peakDailyUniqueCloners": 39,
-    "views": 912,
-    "uniqueVisitorDays": 168,
+    "views": 916,
+    "uniqueVisitorDays": 170,
     "peakDailyViews": 95,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 46,
+    "daysTracked": 47,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-16T00:00:00Z"
+    "lastDay": "2026-12-17T00:00:00Z"
   },
-  "lastUpdated": "2026-12-17T08:35:41.995Z",
+  "lastUpdated": "2026-12-18T08:27:50.670Z",
   "snapshot14d": {
-    "polled_at": "2026-12-17T08:35:41.995Z",
+    "polled_at": "2026-12-18T08:27:50.670Z",
     "views": {
-      "count": 140,
-      "uniques": 20
+      "count": 65,
+      "uniques": 15
     },
     "clones": {
-      "count": 213,
+      "count": 195,
       "uniques": 61
     }
   }

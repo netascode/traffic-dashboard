@@ -230,6 +230,11 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "views": [
@@ -462,20 +467,25 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 2,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 3,
+      "uniques": 3
     }
   ],
   "popularPaths": [
     {
-      "path": "/netascode/nac-sdwan-example",
-      "title": "Overview",
-      "count": 23,
-      "uniques": 12
-    },
-    {
       "path": "/netascode/nac-sdwan-example/tree/main/data",
       "title": "/tree/main/data",
-      "count": 23,
-      "uniques": 5
+      "count": 24,
+      "uniques": 6
+    },
+    {
+      "path": "/netascode/nac-sdwan-example",
+      "title": "Overview",
+      "count": 22,
+      "uniques": 11
     },
     {
       "path": "/netascode/nac-sdwan-example/blob/main/data/centralized_policies.nac.yaml",
@@ -490,6 +500,12 @@
       "uniques": 3
     },
     {
+      "path": "/netascode/nac-sdwan-example/blob/main/main.tf",
+      "title": "/blob/main/main.tf",
+      "count": 8,
+      "uniques": 5
+    },
+    {
       "path": "/netascode/nac-sdwan-example/blob/main/data/localized_policies.nac.yaml",
       "title": "/blob/main/data/localized_policies.nac.yaml",
       "count": 8,
@@ -500,12 +516,6 @@
       "title": "/blob/main/data/policy_objects.nac.yaml",
       "count": 8,
       "uniques": 2
-    },
-    {
-      "path": "/netascode/nac-sdwan-example/blob/main/main.tf",
-      "title": "/blob/main/main.tf",
-      "count": 7,
-      "uniques": 4
     },
     {
       "path": "/netascode/nac-sdwan-example/blob/main/data/sites.nac.yaml",
@@ -553,24 +563,24 @@
     "uniqueClonerDays": 35,
     "peakDailyClones": 4,
     "peakDailyUniqueCloners": 3,
-    "views": 306,
-    "uniqueVisitorDays": 88,
+    "views": 309,
+    "uniqueVisitorDays": 91,
     "peakDailyViews": 75,
     "peakDailyUniqueVisitors": 5,
-    "daysTracked": 46,
+    "daysTracked": 47,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-16T00:00:00Z"
+    "lastDay": "2026-12-17T00:00:00Z"
   },
-  "lastUpdated": "2026-12-17T08:35:42.766Z",
+  "lastUpdated": "2026-12-18T08:27:51.457Z",
   "snapshot14d": {
-    "polled_at": "2026-12-17T08:35:42.766Z",
+    "polled_at": "2026-12-18T08:27:51.457Z",
     "views": {
-      "count": 121,
-      "uniques": 13
+      "count": 123,
+      "uniques": 14
     },
     "clones": {
-      "count": 21,
-      "uniques": 18
+      "count": 20,
+      "uniques": 17
     }
   }
 }

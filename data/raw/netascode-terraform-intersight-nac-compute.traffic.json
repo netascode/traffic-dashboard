@@ -230,6 +230,11 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 10,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 43,
+      "uniques": 20
     }
   ],
   "views": [
@@ -462,20 +467,31 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 5,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-intersight-nac-compute",
       "title": "Overview",
-      "count": 10,
-      "uniques": 5
+      "count": 8,
+      "uniques": 4
     },
     {
-      "path": "/netascode/terraform-intersight-nac-compute/commits/main",
-      "title": "/commits/main",
+      "path": "/netascode/terraform-intersight-nac-compute/pull/79",
+      "title": "/pull/79",
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-intersight-nac-compute/pull/79/changes",
+      "title": "/pull/79/changes",
       "count": 2,
-      "uniques": 2
+      "uniques": 1
     },
     {
       "path": "/netascode/terraform-intersight-nac-compute/tree/main/.github",
@@ -496,6 +512,12 @@
       "uniques": 1
     },
     {
+      "path": "/netascode/terraform-intersight-nac-compute/commits/main",
+      "title": "/commits/main",
+      "count": 1,
+      "uniques": 1
+    },
+    {
       "path": "/netascode/terraform-intersight-nac-compute/issues",
       "title": "/issues",
       "count": 1,
@@ -510,18 +532,6 @@
     {
       "path": "/netascode/terraform-intersight-nac-compute/pulls",
       "title": "/pulls",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/terraform-intersight-nac-compute/releases/tag/v0.2.0",
-      "title": "/releases/tag/v0.2.0",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/terraform-intersight-nac-compute/tags",
-      "title": "/tags",
       "count": 1,
       "uniques": 1
     }
@@ -539,28 +549,28 @@
     }
   ],
   "totals": {
-    "clones": 802,
-    "uniqueClonerDays": 330,
+    "clones": 845,
+    "uniqueClonerDays": 350,
     "peakDailyClones": 104,
     "peakDailyUniqueCloners": 34,
-    "views": 523,
-    "uniqueVisitorDays": 39,
+    "views": 528,
+    "uniqueVisitorDays": 40,
     "peakDailyViews": 119,
     "peakDailyUniqueVisitors": 4,
-    "daysTracked": 46,
+    "daysTracked": 47,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-16T00:00:00Z"
+    "lastDay": "2026-12-17T00:00:00Z"
   },
-  "lastUpdated": "2026-12-17T08:35:41.275Z",
+  "lastUpdated": "2026-12-18T08:27:49.869Z",
   "snapshot14d": {
-    "polled_at": "2026-12-17T08:35:41.275Z",
+    "polled_at": "2026-12-18T08:27:49.869Z",
     "views": {
-      "count": 22,
-      "uniques": 7
+      "count": 23,
+      "uniques": 6
     },
     "clones": {
-      "count": 118,
-      "uniques": 28
+      "count": 139,
+      "uniques": 39
     }
   }
 }
