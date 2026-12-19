@@ -230,6 +230,16 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 9,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 18,
+      "uniques": 16
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 9,
+      "uniques": 8
     }
   ],
   "views": [
@@ -462,38 +472,42 @@
       "timestamp": "2026-12-16T00:00:00Z",
       "count": 18,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-17T00:00:00Z",
+      "count": 4,
+      "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 12,
+      "uniques": 9
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-validate",
       "title": "Overview",
-      "count": 71,
-      "uniques": 43
+      "count": 64,
+      "uniques": 40
     },
     {
       "path": "/netascode/nac-validate/pulls",
       "title": "/pulls",
-      "count": 23,
-      "uniques": 5
+      "count": 20,
+      "uniques": 4
     },
     {
       "path": "/netascode/nac-validate/releases",
       "title": "/releases",
-      "count": 17,
-      "uniques": 5
-    },
-    {
-      "path": "/netascode/nac-validate/tree/main/nac_validate",
-      "title": "/tree/main/nac_validate",
-      "count": 11,
-      "uniques": 9
+      "count": 15,
+      "uniques": 4
     },
     {
       "path": "/netascode/nac-validate/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
       "count": 10,
-      "uniques": 8
+      "uniques": 7
     },
     {
       "path": "/netascode/nac-validate/actions",
@@ -502,10 +516,22 @@
       "uniques": 1
     },
     {
+      "path": "/netascode/nac-validate/tree/main/nac_validate",
+      "title": "/tree/main/nac_validate",
+      "count": 6,
+      "uniques": 5
+    },
+    {
       "path": "/netascode/nac-validate/issues/469",
       "title": "/issues/469",
       "count": 4,
       "uniques": 3
+    },
+    {
+      "path": "/netascode/nac-validate/pull/419",
+      "title": "/pull/419",
+      "count": 4,
+      "uniques": 1
     },
     {
       "path": "/netascode/nac-validate/pull/470",
@@ -514,16 +540,10 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-validate/blob/main/README.md",
-      "title": "/blob/main/README.md",
+      "path": "/netascode/nac-validate/issues",
+      "title": "/issues",
       "count": 3,
-      "uniques": 3
-    },
-    {
-      "path": "/netascode/nac-validate/tree/main/nac_validate/schema",
-      "title": "/tree/main/nac_validate/schema",
-      "count": 3,
-      "uniques": 3
+      "uniques": 2
     }
   ],
   "referrers": [
@@ -534,43 +554,43 @@
     },
     {
       "referrer": "Google",
-      "count": 9,
-      "uniques": 9
+      "count": 6,
+      "uniques": 6
     },
     {
       "referrer": "wwwin-github.cisco.com",
-      "count": 4,
-      "uniques": 3
+      "count": 2,
+      "uniques": 2
     },
     {
       "referrer": "cisco.sharepoint.com",
-      "count": 2,
-      "uniques": 2
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1682,
-    "uniqueClonerDays": 528,
+    "clones": 1709,
+    "uniqueClonerDays": 552,
     "peakDailyClones": 564,
     "peakDailyUniqueCloners": 89,
-    "views": 611,
-    "uniqueVisitorDays": 260,
+    "views": 627,
+    "uniqueVisitorDays": 272,
     "peakDailyViews": 66,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 46,
+    "daysTracked": 48,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-16T00:00:00Z"
+    "lastDay": "2026-12-18T00:00:00Z"
   },
-  "lastUpdated": "2026-12-17T08:35:42.465Z",
+  "lastUpdated": "2026-12-19T08:05:01.776Z",
   "snapshot14d": {
-    "polled_at": "2026-12-17T08:35:42.464Z",
+    "polled_at": "2026-12-19T08:05:01.776Z",
     "views": {
-      "count": 215,
-      "uniques": 61
+      "count": 183,
+      "uniques": 55
     },
     "clones": {
-      "count": 1160,
-      "uniques": 291
+      "count": 1161,
+      "uniques": 290
     }
   }
 }

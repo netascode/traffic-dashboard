@@ -195,6 +195,11 @@
       "timestamp": "2026-12-17T00:00:00Z",
       "count": 45,
       "uniques": 21
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 68,
+      "uniques": 11
     }
   ],
   "views": [
@@ -392,31 +397,36 @@
       "timestamp": "2026-12-17T00:00:00Z",
       "count": 26,
       "uniques": 16
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 24,
+      "uniques": 9
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe",
       "title": "Overview",
-      "count": 128,
-      "uniques": 53
+      "count": 133,
+      "uniques": 52
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/issues",
       "title": "/issues",
-      "count": 73,
-      "uniques": 29
+      "count": 72,
+      "uniques": 28
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/pulls",
       "title": "/pulls",
       "count": 51,
-      "uniques": 14
+      "uniques": 12
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/commits/main",
       "title": "/commits/main",
-      "count": 29,
+      "count": 31,
       "uniques": 5
     },
     {
@@ -428,8 +438,8 @@
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
-      "count": 21,
-      "uniques": 10
+      "count": 20,
+      "uniques": 9
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/issues/755",
@@ -444,22 +454,22 @@
       "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxe/releases",
-      "title": "/releases",
-      "count": 10,
+      "path": "/CiscoDevNet/terraform-provider-iosxe/releases/tag/v1.3.0",
+      "title": "/releases/tag/v1.3.0",
+      "count": 8,
       "uniques": 5
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxe/releases/tag/v1.3.0",
-      "title": "/releases/tag/v1.3.0",
-      "count": 7,
-      "uniques": 5
+      "path": "/CiscoDevNet/terraform-provider-iosxe/releases",
+      "title": "/releases",
+      "count": 8,
+      "uniques": 4
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 26,
+      "count": 28,
       "uniques": 14
     },
     {
@@ -489,28 +499,28 @@
     }
   ],
   "totals": {
-    "clones": 8428,
-    "uniqueClonerDays": 1878,
+    "clones": 8496,
+    "uniqueClonerDays": 1889,
     "peakDailyClones": 1884,
     "peakDailyUniqueCloners": 789,
-    "views": 1639,
-    "uniqueVisitorDays": 437,
+    "views": 1663,
+    "uniqueVisitorDays": 446,
     "peakDailyViews": 128,
     "peakDailyUniqueVisitors": 22,
-    "daysTracked": 39,
+    "daysTracked": 40,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-17T00:00:00Z"
+    "lastDay": "2026-12-18T00:00:00Z"
   },
-  "lastUpdated": "2026-12-18T08:27:52.850Z",
+  "lastUpdated": "2026-12-19T08:05:03.399Z",
   "snapshot14d": {
-    "polled_at": "2026-12-18T08:27:52.850Z",
+    "polled_at": "2026-12-19T08:05:03.398Z",
     "views": {
-      "count": 663,
-      "uniques": 145
+      "count": 659,
+      "uniques": 141
     },
     "clones": {
-      "count": 3211,
-      "uniques": 463
+      "count": 3014,
+      "uniques": 423
     }
   }
 }

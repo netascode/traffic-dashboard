@@ -245,6 +245,11 @@
       "timestamp": "2026-12-17T00:00:00Z",
       "count": 65,
       "uniques": 13
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 149,
+      "uniques": 28
     }
   ],
   "views": [
@@ -492,19 +497,24 @@
       "timestamp": "2026-12-17T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 4,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-ise-nac-ise",
       "title": "Overview",
-      "count": 17,
-      "uniques": 10
+      "count": 14,
+      "uniques": 7
     },
     {
       "path": "/netascode/terraform-ise-nac-ise/pulls",
       "title": "/pulls",
-      "count": 6,
+      "count": 9,
       "uniques": 2
     },
     {
@@ -526,10 +536,10 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-ise-nac-ise/blob/main/ise_device_admin.tf",
-      "title": "/blob/main/ise_device_admin.tf",
+      "path": "/netascode/terraform-ise-nac-ise/commits/main/ise_network_access.tf",
+      "title": "/commits/main/ise_network_access.tf",
       "count": 2,
-      "uniques": 1
+      "uniques": 2
     },
     {
       "path": "/netascode/terraform-ise-nac-ise/blob/main/main.tf",
@@ -559,43 +569,38 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 5,
-      "uniques": 3
-    },
-    {
-      "referrer": "github.com",
-      "count": 2,
+      "count": 4,
       "uniques": 2
     },
     {
-      "referrer": "netascode.cisco.com",
-      "count": 1,
-      "uniques": 1
+      "referrer": "github.com",
+      "count": 3,
+      "uniques": 3
     }
   ],
   "totals": {
-    "clones": 1817,
-    "uniqueClonerDays": 574,
+    "clones": 1966,
+    "uniqueClonerDays": 602,
     "peakDailyClones": 194,
     "peakDailyUniqueCloners": 35,
-    "views": 359,
-    "uniqueVisitorDays": 132,
+    "views": 363,
+    "uniqueVisitorDays": 134,
     "peakDailyViews": 39,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 49,
+    "daysTracked": 50,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-17T00:00:00Z"
+    "lastDay": "2026-12-18T00:00:00Z"
   },
-  "lastUpdated": "2026-12-18T08:27:49.627Z",
+  "lastUpdated": "2026-12-19T08:05:00.424Z",
   "snapshot14d": {
-    "polled_at": "2026-12-18T08:27:49.627Z",
+    "polled_at": "2026-12-19T08:05:00.424Z",
     "views": {
-      "count": 54,
-      "uniques": 16
+      "count": 53,
+      "uniques": 15
     },
     "clones": {
-      "count": 605,
-      "uniques": 112
+      "count": 730,
+      "uniques": 122
     }
   }
 }
