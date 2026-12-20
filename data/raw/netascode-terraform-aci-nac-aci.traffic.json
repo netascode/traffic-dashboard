@@ -314,6 +314,11 @@
       "timestamp": "2026-12-18T00:00:00Z",
       "count": 294,
       "uniques": 85
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 133,
+      "uniques": 114
     }
   ],
   "views": [
@@ -631,34 +636,33 @@
       "timestamp": "2026-12-18T00:00:00Z",
       "count": 127,
       "uniques": 18
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 17,
+      "uniques": 16
     }
   ],
   "totals": {
-    "clones": 25834,
-    "uniqueClonerDays": 3543,
+    "clones": 25967,
+    "uniqueClonerDays": 3657,
     "peakDailyClones": 1741,
     "peakDailyUniqueCloners": 161,
-    "views": 3193,
-    "uniqueVisitorDays": 826,
+    "views": 3210,
+    "uniqueVisitorDays": 842,
     "peakDailyViews": 160,
     "peakDailyUniqueVisitors": 29,
-    "daysTracked": 63,
+    "daysTracked": 64,
     "firstDay": "2026-07-14T00:00:00Z",
-    "lastDay": "2026-12-18T00:00:00Z"
+    "lastDay": "2026-12-19T00:00:00Z"
   },
-  "lastUpdated": "2026-12-19T08:04:58.589Z",
+  "lastUpdated": "2026-12-20T08:23:18.103Z",
   "popularPaths": [
     {
       "path": "/netascode/terraform-aci-nac-aci",
       "title": "Overview",
-      "count": 124,
-      "uniques": 62
-    },
-    {
-      "path": "/netascode/terraform-aci-nac-aci/pulls",
-      "title": "/pulls",
-      "count": 41,
-      "uniques": 13
+      "count": 120,
+      "uniques": 59
     },
     {
       "path": "/netascode/terraform-aci-nac-aci/issues",
@@ -667,15 +671,21 @@
       "uniques": 9
     },
     {
+      "path": "/netascode/terraform-aci-nac-aci/pulls",
+      "title": "/pulls",
+      "count": 39,
+      "uniques": 13
+    },
+    {
       "path": "/netascode/terraform-aci-nac-aci/tags",
       "title": "/tags",
-      "count": 37,
-      "uniques": 7
+      "count": 36,
+      "uniques": 6
     },
     {
       "path": "/netascode/terraform-aci-nac-aci/blob/main/defaults/defaults.yaml",
       "title": "/blob/main/defaults/defaults.yaml",
-      "count": 33,
+      "count": 32,
       "uniques": 9
     },
     {
@@ -712,8 +722,8 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 54,
-      "uniques": 20
+      "count": 52,
+      "uniques": 19
     },
     {
       "referrer": "Google",
@@ -724,11 +734,6 @@
       "referrer": "teams.public.onecdn.static.microsoft",
       "count": 5,
       "uniques": 4
-    },
-    {
-      "referrer": "Bing",
-      "count": 4,
-      "uniques": 3
     },
     {
       "referrer": "netascode.cisco.com",
@@ -744,6 +749,11 @@
       "referrer": "wwwin-github.cisco.com",
       "count": 3,
       "uniques": 1
+    },
+    {
+      "referrer": "Bing",
+      "count": 2,
+      "uniques": 2
     },
     {
       "referrer": "chatgpt.com",
@@ -763,14 +773,14 @@
   ],
   "repo": "netascode/terraform-aci-nac-aci",
   "snapshot14d": {
-    "polled_at": "2026-12-19T08:04:58.589Z",
+    "polled_at": "2026-12-20T08:23:18.102Z",
     "views": {
-      "count": 651,
-      "uniques": 135
+      "count": 655,
+      "uniques": 144
     },
     "clones": {
-      "count": 8245,
-      "uniques": 925
+      "count": 7040,
+      "uniques": 1023
     }
   }
 }

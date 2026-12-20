@@ -205,6 +205,11 @@
       "timestamp": "2026-12-18T00:00:00Z",
       "count": 98,
       "uniques": 73
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 764,
+      "uniques": 21
     }
   ],
   "views": [
@@ -412,6 +417,11 @@
       "timestamp": "2026-12-18T00:00:00Z",
       "count": 31,
       "uniques": 21
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 40,
+      "uniques": 28
     }
   ],
   "popularPaths": [
@@ -419,7 +429,7 @@
       "path": "/CiscoDevNet/terraform-provider-aci",
       "title": "Overview",
       "count": 80,
-      "uniques": 49
+      "uniques": 48
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/pull/1525",
@@ -430,14 +440,14 @@
     {
       "path": "/CiscoDevNet/terraform-provider-aci/pulls",
       "title": "/pulls",
-      "count": 33,
+      "count": 32,
       "uniques": 9
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/issues",
       "title": "/issues",
-      "count": 29,
-      "uniques": 21
+      "count": 30,
+      "uniques": 22
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/tree/develop/examples",
@@ -452,10 +462,10 @@
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-aci/tree/develop/aci",
-      "title": "/tree/develop/aci",
-      "count": 8,
-      "uniques": 7
+      "path": "/CiscoDevNet/terraform-provider-aci/tree/develop",
+      "title": "/tree/develop",
+      "count": 7,
+      "uniques": 6
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/issues/1463",
@@ -464,14 +474,14 @@
       "uniques": 4
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-aci/tree/develop",
-      "title": "/tree/develop",
-      "count": 6,
+      "path": "/CiscoDevNet/terraform-provider-aci/issues/188",
+      "title": "/issues/188",
+      "count": 5,
       "uniques": 5
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-aci/issues/188",
-      "title": "/issues/188",
+      "path": "/CiscoDevNet/terraform-provider-aci/releases",
+      "title": "/releases",
       "count": 5,
       "uniques": 5
     }
@@ -479,18 +489,18 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 11,
-      "uniques": 8
-    },
-    {
-      "referrer": "github.com",
-      "count": 7,
-      "uniques": 5
+      "count": 10,
+      "uniques": 7
     },
     {
       "referrer": "netascode.cisco.com",
       "count": 6,
       "uniques": 6
+    },
+    {
+      "referrer": "github.com",
+      "count": 6,
+      "uniques": 4
     },
     {
       "referrer": "Bing",
@@ -509,28 +519,28 @@
     }
   ],
   "totals": {
-    "clones": 24722,
-    "uniqueClonerDays": 3141,
+    "clones": 25486,
+    "uniqueClonerDays": 3162,
     "peakDailyClones": 7893,
     "peakDailyUniqueCloners": 1138,
-    "views": 1673,
-    "uniqueVisitorDays": 803,
+    "views": 1713,
+    "uniqueVisitorDays": 831,
     "peakDailyViews": 101,
     "peakDailyUniqueVisitors": 78,
-    "daysTracked": 41,
+    "daysTracked": 42,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-18T00:00:00Z"
+    "lastDay": "2026-12-19T00:00:00Z"
   },
-  "lastUpdated": "2026-12-19T08:05:02.704Z",
+  "lastUpdated": "2026-12-20T08:23:22.301Z",
   "snapshot14d": {
-    "polled_at": "2026-12-19T08:05:02.704Z",
+    "polled_at": "2026-12-20T08:23:22.301Z",
     "views": {
-      "count": 598,
-      "uniques": 267
+      "count": 608,
+      "uniques": 284
     },
     "clones": {
-      "count": 862,
-      "uniques": 391
+      "count": 1568,
+      "uniques": 383
     }
   }
 }

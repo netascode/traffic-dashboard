@@ -309,6 +309,11 @@
       "timestamp": "2026-12-18T00:00:00Z",
       "count": 758,
       "uniques": 71
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 296,
+      "uniques": 19
     }
   ],
   "views": [
@@ -621,14 +626,19 @@
       "timestamp": "2026-12-18T00:00:00Z",
       "count": 25,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 4,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe",
       "title": "Overview",
-      "count": 74,
-      "uniques": 41
+      "count": 75,
+      "uniques": 42
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/pulls",
@@ -651,8 +661,8 @@
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main",
       "title": "/tree/main",
-      "count": 8,
-      "uniques": 5
+      "count": 9,
+      "uniques": 6
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/iosxe_wireless_ap.tf",
@@ -708,29 +718,29 @@
     }
   ],
   "totals": {
-    "clones": 9539,
-    "uniqueClonerDays": 1422,
+    "clones": 9835,
+    "uniqueClonerDays": 1441,
     "peakDailyClones": 2516,
     "peakDailyUniqueCloners": 98,
-    "views": 1702,
-    "uniqueVisitorDays": 396,
+    "views": 1706,
+    "uniqueVisitorDays": 397,
     "peakDailyViews": 148,
     "peakDailyUniqueVisitors": 18,
-    "daysTracked": 62,
+    "daysTracked": 63,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-18T00:00:00Z"
+    "lastDay": "2026-12-19T00:00:00Z"
   },
-  "lastUpdated": "2026-12-19T08:04:59.262Z",
+  "lastUpdated": "2026-12-20T08:23:18.759Z",
   "repo": "netascode/terraform-iosxe-nac-iosxe",
   "snapshot14d": {
-    "polled_at": "2026-12-19T08:04:59.262Z",
+    "polled_at": "2026-12-20T08:23:18.759Z",
     "views": {
-      "count": 235,
-      "uniques": 60
+      "count": 239,
+      "uniques": 61
     },
     "clones": {
-      "count": 6068,
-      "uniques": 453
+      "count": 6247,
+      "uniques": 450
     }
   }
 }

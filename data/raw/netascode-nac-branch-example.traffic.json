@@ -265,6 +265,16 @@
       "timestamp": "2026-12-17T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "views": [
@@ -532,21 +542,19 @@
       "timestamp": "2026-12-17T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
-    {
-      "path": "/netascode/nac-branch-example/blob/main/README.md",
-      "title": "/blob/main/README.md",
-      "count": 2,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/nac-branch-example/blob/main/docs/Device_Onboarding_Flow.md",
-      "title": "/blob/main/docs/Device_Onboarding_Flow.md",
-      "count": 2,
-      "uniques": 2
-    },
     {
       "path": "/netascode/nac-branch-example/blob/main/docs/Readme.md",
       "title": "/blob/main/docs/Readme.md",
@@ -556,6 +564,12 @@
     {
       "path": "/netascode/nac-branch-example",
       "title": "Overview",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-branch-example/blob/main/README.md",
+      "title": "/blob/main/README.md",
       "count": 1,
       "uniques": 1
     }
@@ -568,24 +582,24 @@
     }
   ],
   "totals": {
-    "clones": 38,
-    "uniqueClonerDays": 34,
+    "clones": 40,
+    "uniqueClonerDays": 36,
     "peakDailyClones": 5,
     "peakDailyUniqueCloners": 5,
     "views": 45,
     "uniqueVisitorDays": 29,
     "peakDailyViews": 15,
     "peakDailyUniqueVisitors": 3,
-    "daysTracked": 53,
+    "daysTracked": 55,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-17T00:00:00Z"
+    "lastDay": "2026-12-19T00:00:00Z"
   },
-  "lastUpdated": "2026-12-18T08:27:51.904Z",
+  "lastUpdated": "2026-12-20T08:23:21.938Z",
   "snapshot14d": {
-    "polled_at": "2026-12-18T08:27:51.904Z",
+    "polled_at": "2026-12-20T08:23:21.938Z",
     "views": {
-      "count": 7,
-      "uniques": 7
+      "count": 4,
+      "uniques": 4
     },
     "clones": {
       "count": 13,

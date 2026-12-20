@@ -304,6 +304,16 @@
       "timestamp": "2026-12-17T00:00:00Z",
       "count": 142,
       "uniques": 32
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 272,
+      "uniques": 41
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 104,
+      "uniques": 28
     }
   ],
   "views": [
@@ -611,19 +621,29 @@
       "timestamp": "2026-12-17T00:00:00Z",
       "count": 25,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 43,
+      "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter",
       "title": "Overview",
-      "count": 84,
-      "uniques": 23
+      "count": 92,
+      "uniques": 22
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pulls",
       "title": "/pulls",
-      "count": 79,
+      "count": 91,
       "uniques": 6
     },
     {
@@ -653,13 +673,13 @@
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/220",
       "title": "/pull/220",
-      "count": 16,
+      "count": 17,
       "uniques": 3
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
-      "count": 12,
+      "count": 15,
       "uniques": 8
     },
     {
@@ -669,8 +689,8 @@
       "uniques": 4
     },
     {
-      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/tree/main/nac",
-      "title": "/tree/main/nac",
+      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/tree/main",
+      "title": "/tree/main",
       "count": 9,
       "uniques": 3
     }
@@ -688,13 +708,13 @@
     },
     {
       "referrer": "Google",
-      "count": 11,
+      "count": 14,
       "uniques": 3
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 3,
-      "uniques": 3
+      "count": 2,
+      "uniques": 2
     },
     {
       "referrer": "cxpp-external-proxy-alln.cisco.com",
@@ -703,29 +723,29 @@
     }
   ],
   "totals": {
-    "clones": 6703,
-    "uniqueClonerDays": 1172,
+    "clones": 7079,
+    "uniqueClonerDays": 1241,
     "peakDailyClones": 404,
     "peakDailyUniqueCloners": 60,
-    "views": 2218,
-    "uniqueVisitorDays": 365,
+    "views": 2261,
+    "uniqueVisitorDays": 369,
     "peakDailyViews": 127,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 61,
+    "daysTracked": 63,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-17T00:00:00Z"
+    "lastDay": "2026-12-19T00:00:00Z"
   },
-  "lastUpdated": "2026-12-19T08:04:59.537Z",
+  "lastUpdated": "2026-12-20T08:23:19.000Z",
   "repo": "netascode/terraform-catalystcenter-nac-catalystcenter",
   "snapshot14d": {
-    "polled_at": "2026-12-19T08:04:59.537Z",
+    "polled_at": "2026-12-20T08:23:19.000Z",
     "views": {
-      "count": 462,
-      "uniques": 35
+      "count": 493,
+      "uniques": 32
     },
     "clones": {
-      "count": 2141,
-      "uniques": 208
+      "count": 2362,
+      "uniques": 219
     }
   }
 }

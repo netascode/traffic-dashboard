@@ -190,6 +190,16 @@
       "timestamp": "2026-12-17T00:00:00Z",
       "count": 14,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 4,
+      "uniques": 4
     }
   ],
   "views": [
@@ -382,6 +392,16 @@
       "timestamp": "2026-12-17T00:00:00Z",
       "count": 4,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-18T00:00:00Z",
+      "count": 10,
+      "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 11,
+      "uniques": 11
     }
   ],
   "popularPaths": [
@@ -389,12 +409,12 @@
       "path": "/CiscoDevNet/terraform-provider-iosxr",
       "title": "Overview",
       "count": 10,
-      "uniques": 8
+      "uniques": 9
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pulls",
       "title": "/pulls",
-      "count": 7,
+      "count": 8,
       "uniques": 4
     },
     {
@@ -404,22 +424,22 @@
       "uniques": 1
     },
     {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/374",
+      "title": "/pull/374",
+      "count": 5,
+      "uniques": 1
+    },
+    {
       "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/SECURITY.md",
       "title": "/blob/main/SECURITY.md",
       "count": 4,
       "uniques": 4
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/374",
-      "title": "/pull/374",
-      "count": 4,
-      "uniques": 1
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323",
       "title": "/pull/323",
       "count": 3,
-      "uniques": 2
+      "uniques": 1
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/releases",
@@ -428,20 +448,20 @@
       "uniques": 2
     },
     {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323/changes",
+      "title": "/pull/323/changes",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323/commits",
+      "title": "/pull/323/commits",
+      "count": 2,
+      "uniques": 1
+    },
+    {
       "path": "/CiscoDevNet/terraform-provider-iosxr/actions/caches",
       "title": "/actions/caches",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/docs/index.md",
-      "title": "/blob/main/docs/index.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/docs/resources/router_bgp.md",
-      "title": "/blob/main/docs/resources/router_bgp.md",
       "count": 1,
       "uniques": 1
     }
@@ -449,33 +469,38 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 7,
+      "count": 8,
       "uniques": 5
+    },
+    {
+      "referrer": "netascode.cisco.com",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 978,
-    "uniqueClonerDays": 412,
+    "clones": 985,
+    "uniqueClonerDays": 419,
     "peakDailyClones": 122,
     "peakDailyUniqueCloners": 30,
-    "views": 837,
-    "uniqueVisitorDays": 134,
+    "views": 858,
+    "uniqueVisitorDays": 151,
     "peakDailyViews": 133,
-    "peakDailyUniqueVisitors": 9,
-    "daysTracked": 38,
+    "peakDailyUniqueVisitors": 11,
+    "daysTracked": 40,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-17T00:00:00Z"
+    "lastDay": "2026-12-19T00:00:00Z"
   },
-  "lastUpdated": "2026-12-18T08:27:54.306Z",
+  "lastUpdated": "2026-12-20T08:23:24.405Z",
   "snapshot14d": {
-    "polled_at": "2026-12-18T08:27:54.306Z",
+    "polled_at": "2026-12-20T08:23:24.405Z",
     "views": {
-      "count": 54,
-      "uniques": 29
+      "count": 69,
+      "uniques": 41
     },
     "clones": {
-      "count": 398,
-      "uniques": 127
+      "count": 382,
+      "uniques": 125
     }
   }
 }
