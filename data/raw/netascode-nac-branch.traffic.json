@@ -344,6 +344,11 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 3,
+      "uniques": 2
     }
   ],
   "views": [
@@ -691,28 +696,33 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 131,
-    "uniqueClonerDays": 92,
+    "clones": 134,
+    "uniqueClonerDays": 94,
     "peakDailyClones": 23,
     "peakDailyUniqueCloners": 7,
-    "views": 370,
-    "uniqueVisitorDays": 166,
+    "views": 371,
+    "uniqueVisitorDays": 167,
     "peakDailyViews": 43,
     "peakDailyUniqueVisitors": 15,
-    "daysTracked": 69,
+    "daysTracked": 70,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-19T00:00:00Z"
+    "lastDay": "2026-12-20T00:00:00Z"
   },
-  "lastUpdated": "2026-12-20T08:23:17.869Z",
+  "lastUpdated": "2026-12-21T09:08:39.593Z",
   "popularPaths": [
     {
       "path": "/netascode/nac-branch",
       "title": "Overview",
-      "count": 41,
-      "uniques": 36
+      "count": 42,
+      "uniques": 37
     },
     {
       "path": "/netascode/nac-branch/blob/main/data/pods_variables.nac.yaml",
@@ -781,14 +791,14 @@
   ],
   "repo": "netascode/nac-branch",
   "snapshot14d": {
-    "polled_at": "2026-12-20T08:23:17.868Z",
+    "polled_at": "2026-12-21T09:08:39.592Z",
     "views": {
-      "count": 56,
-      "uniques": 42
+      "count": 57,
+      "uniques": 43
     },
     "clones": {
-      "count": 56,
-      "uniques": 37
+      "count": 54,
+      "uniques": 34
     }
   }
 }

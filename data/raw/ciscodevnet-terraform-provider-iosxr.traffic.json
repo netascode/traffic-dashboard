@@ -200,6 +200,11 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "views": [
@@ -402,14 +407,19 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 11,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 7,
+      "uniques": 7
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr",
       "title": "Overview",
-      "count": 10,
-      "uniques": 9
+      "count": 11,
+      "uniques": 10
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pulls",
@@ -432,8 +442,8 @@
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/SECURITY.md",
       "title": "/blob/main/SECURITY.md",
-      "count": 4,
-      "uniques": 4
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323",
@@ -479,28 +489,28 @@
     }
   ],
   "totals": {
-    "clones": 985,
-    "uniqueClonerDays": 419,
+    "clones": 986,
+    "uniqueClonerDays": 420,
     "peakDailyClones": 122,
     "peakDailyUniqueCloners": 30,
-    "views": 858,
-    "uniqueVisitorDays": 151,
+    "views": 865,
+    "uniqueVisitorDays": 158,
     "peakDailyViews": 133,
     "peakDailyUniqueVisitors": 11,
-    "daysTracked": 40,
+    "daysTracked": 41,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-19T00:00:00Z"
+    "lastDay": "2026-12-20T00:00:00Z"
   },
-  "lastUpdated": "2026-12-20T08:23:24.405Z",
+  "lastUpdated": "2026-12-21T09:08:50.871Z",
   "snapshot14d": {
-    "polled_at": "2026-12-20T08:23:24.405Z",
+    "polled_at": "2026-12-21T09:08:50.871Z",
     "views": {
-      "count": 69,
-      "uniques": 41
+      "count": 74,
+      "uniques": 46
     },
     "clones": {
-      "count": 382,
-      "uniques": 125
+      "count": 358,
+      "uniques": 112
     }
   }
 }

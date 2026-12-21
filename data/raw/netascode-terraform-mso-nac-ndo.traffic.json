@@ -255,6 +255,11 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 34,
       "uniques": 12
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 24,
+      "uniques": 9
     }
   ],
   "views": [
@@ -512,6 +517,11 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "popularPaths": [
@@ -524,7 +534,7 @@
     {
       "path": "/netascode/terraform-mso-nac-ndo",
       "title": "Overview",
-      "count": 40,
+      "count": 39,
       "uniques": 9
     },
     {
@@ -532,6 +542,12 @@
       "title": "/pull/98",
       "count": 20,
       "uniques": 3
+    },
+    {
+      "path": "/netascode/terraform-mso-nac-ndo/issues",
+      "title": "/issues",
+      "count": 10,
+      "uniques": 8
     },
     {
       "path": "/netascode/terraform-mso-nac-ndo/pull/101",
@@ -550,12 +566,6 @@
       "title": "/pull/101/changes",
       "count": 9,
       "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-mso-nac-ndo/issues",
-      "title": "/issues",
-      "count": 8,
-      "uniques": 6
     },
     {
       "path": "/netascode/terraform-mso-nac-ndo/issues/49",
@@ -579,7 +589,7 @@
   "referrers": [
     {
       "referrer": "Bing",
-      "count": 8,
+      "count": 7,
       "uniques": 1
     },
     {
@@ -599,28 +609,28 @@
     }
   ],
   "totals": {
-    "clones": 3541,
-    "uniqueClonerDays": 625,
+    "clones": 3565,
+    "uniqueClonerDays": 634,
     "peakDailyClones": 290,
     "peakDailyUniqueCloners": 48,
-    "views": 567,
-    "uniqueVisitorDays": 148,
+    "views": 569,
+    "uniqueVisitorDays": 150,
     "peakDailyViews": 45,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 51,
+    "daysTracked": 52,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-19T00:00:00Z"
+    "lastDay": "2026-12-20T00:00:00Z"
   },
-  "lastUpdated": "2026-12-20T08:23:19.447Z",
+  "lastUpdated": "2026-12-21T09:08:42.119Z",
   "snapshot14d": {
-    "polled_at": "2026-12-20T08:23:19.447Z",
+    "polled_at": "2026-12-21T09:08:42.118Z",
     "views": {
-      "count": 208,
-      "uniques": 21
+      "count": 209,
+      "uniques": 23
     },
     "clones": {
-      "count": 1665,
-      "uniques": 192
+      "count": 1498,
+      "uniques": 188
     }
   }
 }

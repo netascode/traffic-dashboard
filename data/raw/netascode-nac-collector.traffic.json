@@ -245,6 +245,11 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 5,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 23,
+      "uniques": 14
     }
   ],
   "views": [
@@ -492,19 +497,30 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 4,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 10,
+      "uniques": 5
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-collector",
       "title": "Overview",
-      "count": 60,
-      "uniques": 43
+      "count": 59,
+      "uniques": 44
     },
     {
       "path": "/netascode/nac-collector/pull/344",
       "title": "/pull/344",
       "count": 11,
+      "uniques": 3
+    },
+    {
+      "path": "/netascode/nac-collector/pulls",
+      "title": "/pulls",
+      "count": 8,
       "uniques": 3
     },
     {
@@ -520,8 +536,8 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/nac-collector/pulls",
-      "title": "/pulls",
+      "path": "/netascode/nac-collector/pull/347",
+      "title": "/pull/347",
       "count": 7,
       "uniques": 2
     },
@@ -538,29 +554,23 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/nac-collector/pull/347",
-      "title": "/pull/347",
-      "count": 5,
-      "uniques": 1
-    },
-    {
       "path": "/netascode/nac-collector/tree/main/nac_collector",
       "title": "/tree/main/nac_collector",
       "count": 4,
       "uniques": 3
     },
     {
-      "path": "/netascode/nac-collector/pull/344/changes",
-      "title": "/pull/344/changes",
+      "path": "/netascode/nac-collector/blob/main/README.md",
+      "title": "/blob/main/README.md",
       "count": 3,
-      "uniques": 1
+      "uniques": 3
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 17,
-      "uniques": 10
+      "count": 18,
+      "uniques": 11
     },
     {
       "referrer": "Google",
@@ -584,28 +594,28 @@
     }
   ],
   "totals": {
-    "clones": 1747,
-    "uniqueClonerDays": 513,
+    "clones": 1770,
+    "uniqueClonerDays": 527,
     "peakDailyClones": 395,
     "peakDailyUniqueCloners": 39,
-    "views": 1249,
-    "uniqueVisitorDays": 369,
+    "views": 1259,
+    "uniqueVisitorDays": 374,
     "peakDailyViews": 124,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 49,
+    "daysTracked": 50,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-19T00:00:00Z"
+    "lastDay": "2026-12-20T00:00:00Z"
   },
-  "lastUpdated": "2026-12-20T08:23:20.365Z",
+  "lastUpdated": "2026-12-21T09:08:43.466Z",
   "snapshot14d": {
-    "polled_at": "2026-12-20T08:23:20.365Z",
+    "polled_at": "2026-12-21T09:08:43.466Z",
     "views": {
-      "count": 145,
-      "uniques": 53
+      "count": 152,
+      "uniques": 56
     },
     "clones": {
-      "count": 736,
-      "uniques": 120
+      "count": 734,
+      "uniques": 111
     }
   }
 }

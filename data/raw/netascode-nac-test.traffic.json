@@ -245,6 +245,11 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 12,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 8,
+      "uniques": 5
     }
   ],
   "views": [
@@ -492,19 +497,24 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 4,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-test",
       "title": "Overview",
-      "count": 37,
-      "uniques": 28
+      "count": 38,
+      "uniques": 29
     },
     {
       "path": "/netascode/nac-test/pulls",
       "title": "/pulls",
-      "count": 7,
+      "count": 8,
       "uniques": 3
     },
     {
@@ -522,6 +532,12 @@
     {
       "path": "/netascode/nac-test/issues/407",
       "title": "/issues/407",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-test/tags",
+      "title": "/tags",
       "count": 2,
       "uniques": 2
     },
@@ -548,12 +564,6 @@
       "title": "/tree/main/nac_test",
       "count": 2,
       "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-test/blob/main/pyproject.toml",
-      "title": "/blob/main/pyproject.toml",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "referrers": [
@@ -568,34 +578,39 @@
       "uniques": 5
     },
     {
+      "referrer": "DuckDuckGo",
+      "count": 1,
+      "uniques": 1
+    },
+    {
       "referrer": "powerpoint.officeapps.live.com",
       "count": 1,
       "uniques": 1
     }
   ],
   "totals": {
-    "clones": 3183,
-    "uniqueClonerDays": 737,
+    "clones": 3191,
+    "uniqueClonerDays": 742,
     "peakDailyClones": 371,
     "peakDailyUniqueCloners": 130,
-    "views": 783,
-    "uniqueVisitorDays": 273,
+    "views": 787,
+    "uniqueVisitorDays": 275,
     "peakDailyViews": 85,
     "peakDailyUniqueVisitors": 13,
-    "daysTracked": 49,
+    "daysTracked": 50,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-19T00:00:00Z"
+    "lastDay": "2026-12-20T00:00:00Z"
   },
-  "lastUpdated": "2026-12-20T08:23:21.066Z",
+  "lastUpdated": "2026-12-21T09:08:44.845Z",
   "snapshot14d": {
-    "polled_at": "2026-12-20T08:23:21.066Z",
+    "polled_at": "2026-12-21T09:08:44.845Z",
     "views": {
-      "count": 101,
-      "uniques": 63
+      "count": 105,
+      "uniques": 64
     },
     "clones": {
-      "count": 750,
-      "uniques": 168
+      "count": 690,
+      "uniques": 132
     }
   }
 }

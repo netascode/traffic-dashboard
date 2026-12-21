@@ -200,6 +200,11 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 12,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 10,
+      "uniques": 3
     }
   ],
   "views": [
@@ -402,6 +407,11 @@
       "timestamp": "2026-12-19T00:00:00Z",
       "count": 11,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 8,
+      "uniques": 8
     }
   ],
   "popularPaths": [
@@ -473,13 +483,13 @@
       "uniques": 7
     },
     {
-      "referrer": "Google",
-      "count": 3,
-      "uniques": 3
-    },
-    {
       "referrer": "intersight.com",
       "count": 3,
+      "uniques": 2
+    },
+    {
+      "referrer": "Google",
+      "count": 2,
       "uniques": 2
     },
     {
@@ -494,28 +504,28 @@
     }
   ],
   "totals": {
-    "clones": 1161,
-    "uniqueClonerDays": 319,
+    "clones": 1171,
+    "uniqueClonerDays": 322,
     "peakDailyClones": 152,
     "peakDailyUniqueCloners": 22,
-    "views": 542,
-    "uniqueVisitorDays": 244,
+    "views": 550,
+    "uniqueVisitorDays": 252,
     "peakDailyViews": 36,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 40,
+    "daysTracked": 41,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-19T00:00:00Z"
+    "lastDay": "2026-12-20T00:00:00Z"
   },
-  "lastUpdated": "2026-12-20T08:23:24.632Z",
+  "lastUpdated": "2026-12-21T09:08:51.687Z",
   "snapshot14d": {
-    "polled_at": "2026-12-20T08:23:24.632Z",
+    "polled_at": "2026-12-21T09:08:51.687Z",
     "views": {
-      "count": 238,
-      "uniques": 93
+      "count": 241,
+      "uniques": 96
     },
     "clones": {
-      "count": 443,
-      "uniques": 104
+      "count": 401,
+      "uniques": 92
     }
   }
 }

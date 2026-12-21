@@ -309,6 +309,16 @@
       "timestamp": "2026-12-18T00:00:00Z",
       "count": 36,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 17,
+      "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 15,
+      "uniques": 7
     }
   ],
   "views": [
@@ -621,28 +631,38 @@
       "timestamp": "2026-12-18T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-19T00:00:00Z",
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-20T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1978,
-    "uniqueClonerDays": 444,
+    "clones": 2010,
+    "uniqueClonerDays": 460,
     "peakDailyClones": 133,
     "peakDailyUniqueCloners": 26,
-    "views": 263,
-    "uniqueVisitorDays": 96,
+    "views": 267,
+    "uniqueVisitorDays": 98,
     "peakDailyViews": 29,
     "peakDailyUniqueVisitors": 6,
-    "daysTracked": 62,
+    "daysTracked": 64,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-18T00:00:00Z"
+    "lastDay": "2026-12-20T00:00:00Z"
   },
-  "lastUpdated": "2026-12-19T08:04:58.794Z",
+  "lastUpdated": "2026-12-21T09:08:40.286Z",
   "popularPaths": [
     {
       "path": "/netascode/terraform-fmc-nac-fmc",
       "title": "Overview",
-      "count": 12,
-      "uniques": 10
+      "count": 13,
+      "uniques": 11
     },
     {
       "path": "/netascode/terraform-fmc-nac-fmc/pulls",
@@ -654,6 +674,12 @@
       "path": "/netascode/terraform-fmc-nac-fmc/commits/main",
       "title": "/commits/main",
       "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/terraform-fmc-nac-fmc/blob/main/fmc_devices_resolved.tf",
+      "title": "/blob/main/fmc_devices_resolved.tf",
+      "count": 2,
       "uniques": 2
     },
     {
@@ -691,15 +717,14 @@
       "title": "/blob/main/README.md",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "path": "/netascode/terraform-fmc-nac-fmc/blob/main/fmc_devices.tf",
-      "title": "/blob/main/fmc_devices.tf",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "referrers": [
+    {
+      "referrer": "Google",
+      "count": 1,
+      "uniques": 1
+    },
     {
       "referrer": "github.com",
       "count": 1,
@@ -713,14 +738,14 @@
   ],
   "repo": "netascode/terraform-fmc-nac-fmc",
   "snapshot14d": {
-    "polled_at": "2026-12-19T08:04:58.794Z",
+    "polled_at": "2026-12-21T09:08:40.286Z",
     "views": {
-      "count": 36,
-      "uniques": 19
+      "count": 40,
+      "uniques": 21
     },
     "clones": {
-      "count": 383,
-      "uniques": 48
+      "count": 373,
+      "uniques": 46
     }
   }
 }
