@@ -250,6 +250,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 9,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 17,
+      "uniques": 11
     }
   ],
   "views": [
@@ -502,19 +507,24 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 3,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 7,
+      "uniques": 4
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-validate",
       "title": "Overview",
-      "count": 51,
-      "uniques": 42
+      "count": 48,
+      "uniques": 39
     },
     {
       "path": "/netascode/nac-validate/releases",
       "title": "/releases",
-      "count": 15,
+      "count": 13,
       "uniques": 4
     },
     {
@@ -536,10 +546,10 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-validate/issues/469",
-      "title": "/issues/469",
+      "path": "/netascode/nac-validate/blob/main/pyproject.toml",
+      "title": "/blob/main/pyproject.toml",
       "count": 3,
-      "uniques": 2
+      "uniques": 3
     },
     {
       "path": "/netascode/nac-validate/blob/main/.pre-commit-hooks.yaml",
@@ -569,13 +579,13 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 16,
-      "uniques": 15
+      "count": 11,
+      "uniques": 10
     },
     {
       "referrer": "Google",
-      "count": 6,
-      "uniques": 6
+      "count": 7,
+      "uniques": 7
     },
     {
       "referrer": "wwwin-github.cisco.com",
@@ -588,34 +598,34 @@
       "uniques": 1
     },
     {
-      "referrer": "cisco.sharepoint.com",
+      "referrer": "ciscodevnet.github.io",
       "count": 1,
       "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1737,
-    "uniqueClonerDays": 576,
+    "clones": 1754,
+    "uniqueClonerDays": 587,
     "peakDailyClones": 564,
     "peakDailyUniqueCloners": 89,
-    "views": 632,
-    "uniqueVisitorDays": 275,
+    "views": 639,
+    "uniqueVisitorDays": 279,
     "peakDailyViews": 66,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 50,
+    "daysTracked": 51,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-20T00:00:00Z"
+    "lastDay": "2026-12-21T00:00:00Z"
   },
-  "lastUpdated": "2026-12-21T09:08:46.181Z",
+  "lastUpdated": "2026-12-22T09:09:10.831Z",
   "snapshot14d": {
-    "polled_at": "2026-12-21T09:08:46.181Z",
+    "polled_at": "2026-12-22T09:09:10.831Z",
     "views": {
-      "count": 119,
+      "count": 116,
       "uniques": 54
     },
     "clones": {
-      "count": 836,
-      "uniques": 199
+      "count": 289,
+      "uniques": 176
     }
   }
 }

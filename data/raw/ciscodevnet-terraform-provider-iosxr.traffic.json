@@ -205,6 +205,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 6,
+      "uniques": 5
     }
   ],
   "views": [
@@ -412,6 +417,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 7,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 16,
+      "uniques": 16
     }
   ],
   "popularPaths": [
@@ -419,7 +429,13 @@
       "path": "/CiscoDevNet/terraform-provider-iosxr",
       "title": "Overview",
       "count": 11,
-      "uniques": 10
+      "uniques": 11
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/issues",
+      "title": "/issues",
+      "count": 9,
+      "uniques": 9
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pulls",
@@ -452,12 +468,6 @@
       "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/releases",
-      "title": "/releases",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323/changes",
       "title": "/pull/323/changes",
       "count": 2,
@@ -479,8 +489,13 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 8,
-      "uniques": 5
+      "count": 7,
+      "uniques": 4
+    },
+    {
+      "referrer": "Google",
+      "count": 1,
+      "uniques": 1
     },
     {
       "referrer": "netascode.cisco.com",
@@ -489,28 +504,28 @@
     }
   ],
   "totals": {
-    "clones": 986,
-    "uniqueClonerDays": 420,
+    "clones": 992,
+    "uniqueClonerDays": 425,
     "peakDailyClones": 122,
     "peakDailyUniqueCloners": 30,
-    "views": 865,
-    "uniqueVisitorDays": 158,
+    "views": 881,
+    "uniqueVisitorDays": 174,
     "peakDailyViews": 133,
-    "peakDailyUniqueVisitors": 11,
-    "daysTracked": 41,
+    "peakDailyUniqueVisitors": 16,
+    "daysTracked": 42,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-20T00:00:00Z"
+    "lastDay": "2026-12-21T00:00:00Z"
   },
-  "lastUpdated": "2026-12-21T09:08:50.871Z",
+  "lastUpdated": "2026-12-22T09:09:14.269Z",
   "snapshot14d": {
-    "polled_at": "2026-12-21T09:08:50.871Z",
+    "polled_at": "2026-12-22T09:09:14.269Z",
     "views": {
-      "count": 74,
-      "uniques": 46
+      "count": 84,
+      "uniques": 60
     },
     "clones": {
-      "count": 358,
-      "uniques": 112
+      "count": 347,
+      "uniques": 109
     }
   }
 }

@@ -260,6 +260,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 50,
       "uniques": 15
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 32,
+      "uniques": 16
     }
   ],
   "views": [
@@ -522,14 +527,19 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 3,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-ise-nac-ise",
       "title": "Overview",
-      "count": 15,
-      "uniques": 7
+      "count": 17,
+      "uniques": 9
     },
     {
       "path": "/netascode/terraform-ise-nac-ise/pulls",
@@ -594,33 +604,33 @@
     },
     {
       "referrer": "github.com",
-      "count": 3,
-      "uniques": 3
+      "count": 4,
+      "uniques": 4
     }
   ],
   "totals": {
-    "clones": 2024,
-    "uniqueClonerDays": 622,
+    "clones": 2056,
+    "uniqueClonerDays": 638,
     "peakDailyClones": 194,
     "peakDailyUniqueCloners": 35,
-    "views": 366,
-    "uniqueVisitorDays": 135,
+    "views": 368,
+    "uniqueVisitorDays": 137,
     "peakDailyViews": 39,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 52,
+    "daysTracked": 53,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-20T00:00:00Z"
+    "lastDay": "2026-12-21T00:00:00Z"
   },
-  "lastUpdated": "2026-12-21T09:08:42.886Z",
+  "lastUpdated": "2026-12-22T09:09:09.180Z",
   "snapshot14d": {
-    "polled_at": "2026-12-21T09:08:42.885Z",
+    "polled_at": "2026-12-22T09:09:09.180Z",
     "views": {
-      "count": 51,
-      "uniques": 14
+      "count": 53,
+      "uniques": 16
     },
     "clones": {
-      "count": 764,
-      "uniques": 121
+      "count": 772,
+      "uniques": 127
     }
   }
 }

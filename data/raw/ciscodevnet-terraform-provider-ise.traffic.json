@@ -210,6 +210,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 8,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 109,
+      "uniques": 100
     }
   ],
   "views": [
@@ -422,14 +427,19 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 6,
+      "uniques": 6
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-ise",
       "title": "Overview",
-      "count": 24,
-      "uniques": 16
+      "count": 21,
+      "uniques": 15
     },
     {
       "path": "/CiscoDevNet/terraform-provider-ise/pulls",
@@ -462,6 +472,12 @@
       "uniques": 3
     },
     {
+      "path": "/CiscoDevNet/terraform-provider-ise/blob/main/SECURITY.md",
+      "title": "/blob/main/SECURITY.md",
+      "count": 3,
+      "uniques": 3
+    },
+    {
       "path": "/CiscoDevNet/terraform-provider-ise/issues/310",
       "title": "/issues/310",
       "count": 3,
@@ -476,12 +492,6 @@
     {
       "path": "/CiscoDevNet/terraform-provider-ise/pull/313",
       "title": "/pull/313",
-      "count": 3,
-      "uniques": 2
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-ise/pull/313/changes",
-      "title": "/pull/313/changes",
       "count": 3,
       "uniques": 2
     }
@@ -499,28 +509,28 @@
     }
   ],
   "totals": {
-    "clones": 2750,
-    "uniqueClonerDays": 1601,
+    "clones": 2859,
+    "uniqueClonerDays": 1701,
     "peakDailyClones": 389,
     "peakDailyUniqueCloners": 130,
-    "views": 717,
-    "uniqueVisitorDays": 161,
+    "views": 723,
+    "uniqueVisitorDays": 167,
     "peakDailyViews": 171,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 42,
+    "daysTracked": 43,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-20T00:00:00Z"
+    "lastDay": "2026-12-21T00:00:00Z"
   },
-  "lastUpdated": "2026-12-21T09:08:50.502Z",
+  "lastUpdated": "2026-12-22T09:09:14.031Z",
   "snapshot14d": {
-    "polled_at": "2026-12-21T09:08:50.502Z",
+    "polled_at": "2026-12-22T09:09:14.031Z",
     "views": {
-      "count": 139,
-      "uniques": 66
+      "count": 138,
+      "uniques": 69
     },
     "clones": {
-      "count": 1126,
-      "uniques": 686
+      "count": 1194,
+      "uniques": 757
     }
   }
 }

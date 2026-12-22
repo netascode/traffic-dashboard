@@ -210,6 +210,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 9,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 18,
+      "uniques": 11
     }
   ],
   "views": [
@@ -422,37 +427,42 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 6,
+      "uniques": 6
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-mso/pulls",
       "title": "/pulls",
-      "count": 50,
-      "uniques": 7
+      "count": 44,
+      "uniques": 6
     },
     {
       "path": "/CiscoDevNet/terraform-provider-mso",
       "title": "Overview",
-      "count": 38,
-      "uniques": 12
+      "count": 33,
+      "uniques": 10
     },
     {
       "path": "/CiscoDevNet/terraform-provider-mso/issues",
       "title": "/issues",
-      "count": 21,
+      "count": 20,
       "uniques": 9
     },
     {
       "path": "/CiscoDevNet/terraform-provider-mso/pull/590",
       "title": "/pull/590",
-      "count": 15,
+      "count": 12,
       "uniques": 2
     },
     {
       "path": "/CiscoDevNet/terraform-provider-mso/pull/595",
       "title": "/pull/595",
-      "count": 13,
+      "count": 12,
       "uniques": 1
     },
     {
@@ -480,17 +490,17 @@
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-mso/pull/590/changes",
-      "title": "/pull/590/changes",
+      "path": "/CiscoDevNet/terraform-provider-mso/pull/595/changes",
+      "title": "/pull/595/changes",
       "count": 7,
-      "uniques": 2
+      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 5,
-      "uniques": 5
+      "count": 4,
+      "uniques": 4
     },
     {
       "referrer": "developer.cisco.com",
@@ -504,28 +514,28 @@
     }
   ],
   "totals": {
-    "clones": 1717,
-    "uniqueClonerDays": 599,
+    "clones": 1735,
+    "uniqueClonerDays": 610,
     "peakDailyClones": 271,
     "peakDailyUniqueCloners": 40,
-    "views": 1082,
-    "uniqueVisitorDays": 269,
+    "views": 1088,
+    "uniqueVisitorDays": 275,
     "peakDailyViews": 212,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 42,
+    "daysTracked": 43,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-20T00:00:00Z"
+    "lastDay": "2026-12-21T00:00:00Z"
   },
-  "lastUpdated": "2026-12-21T09:08:49.598Z",
+  "lastUpdated": "2026-12-22T09:09:13.507Z",
   "snapshot14d": {
-    "polled_at": "2026-12-21T09:08:49.598Z",
+    "polled_at": "2026-12-22T09:09:13.506Z",
     "views": {
-      "count": 314,
-      "uniques": 76
+      "count": 292,
+      "uniques": 80
     },
     "clones": {
-      "count": 526,
-      "uniques": 178
+      "count": 466,
+      "uniques": 174
     }
   }
 }

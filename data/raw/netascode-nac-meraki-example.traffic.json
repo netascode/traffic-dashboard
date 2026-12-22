@@ -250,6 +250,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "views": [
@@ -502,14 +507,43 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 15,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-meraki-example",
       "title": "Overview",
-      "count": 5,
-      "uniques": 4
+      "count": 7,
+      "uniques": 5
+    },
+    {
+      "path": "/netascode/nac-meraki-example/blob/main/scripts/meraki_rename.py",
+      "title": "/blob/main/scripts/meraki_rename.py",
+      "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-meraki-example/blob/main/main.tf",
+      "title": "/blob/main/main.tf",
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-meraki-example/blob/main/lab-data/01_create_org.nac.yaml",
+      "title": "/blob/main/lab-data/01_create_org.nac.yaml",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-meraki-example/blob/main/rules/101_admin_name.py",
+      "title": "/blob/main/rules/101_admin_name.py",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/netascode/nac-meraki-example/tree/main/scripts",
@@ -518,32 +552,26 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/nac-meraki-example/blob/main/lab-data/01_create_org.nac.yaml",
-      "title": "/blob/main/lab-data/01_create_org.nac.yaml",
+      "path": "/netascode/nac-meraki-example/blob/main/workspaces/main.tf",
+      "title": "/blob/main/workspaces/main.tf",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-meraki-example/blob/main/.gitignore",
+      "title": "/blob/main/.gitignore",
       "count": 1,
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-meraki-example/blob/main/rules/101_admin_name.py",
-      "title": "/blob/main/rules/101_admin_name.py",
+      "path": "/netascode/nac-meraki-example/blob/main/.gitlab-ci.yml",
+      "title": "/blob/main/.gitlab-ci.yml",
       "count": 1,
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-meraki-example/blob/main/scripts/meraki_rename.py",
-      "title": "/blob/main/scripts/meraki_rename.py",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-meraki-example/tree/main/data",
-      "title": "/tree/main/data",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-meraki-example/tree/main/lab-data",
-      "title": "/tree/main/lab-data",
+      "path": "/netascode/nac-meraki-example/blob/main/README.md",
+      "title": "/blob/main/README.md",
       "count": 1,
       "uniques": 1
     }
@@ -551,33 +579,33 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 2,
-      "uniques": 1
+      "count": 4,
+      "uniques": 2
     }
   ],
   "totals": {
-    "clones": 31,
-    "uniqueClonerDays": 29,
+    "clones": 32,
+    "uniqueClonerDays": 30,
     "peakDailyClones": 5,
     "peakDailyUniqueCloners": 4,
-    "views": 119,
-    "uniqueVisitorDays": 44,
+    "views": 134,
+    "uniqueVisitorDays": 45,
     "peakDailyViews": 45,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 50,
+    "daysTracked": 51,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-20T00:00:00Z"
+    "lastDay": "2026-12-21T00:00:00Z"
   },
-  "lastUpdated": "2026-12-21T09:08:46.933Z",
+  "lastUpdated": "2026-12-22T09:09:11.349Z",
   "snapshot14d": {
-    "polled_at": "2026-12-21T09:08:46.933Z",
+    "polled_at": "2026-12-22T09:09:11.349Z",
     "views": {
-      "count": 12,
-      "uniques": 4
+      "count": 27,
+      "uniques": 5
     },
     "clones": {
-      "count": 11,
-      "uniques": 10
+      "count": 12,
+      "uniques": 11
     }
   }
 }

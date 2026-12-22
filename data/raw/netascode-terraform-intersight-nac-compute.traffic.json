@@ -250,6 +250,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 7,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 12,
+      "uniques": 7
     }
   ],
   "views": [
@@ -502,14 +507,25 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 8,
+      "uniques": 3
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-intersight-nac-compute",
       "title": "Overview",
-      "count": 10,
-      "uniques": 4
+      "count": 14,
+      "uniques": 5
+    },
+    {
+      "path": "/netascode/terraform-intersight-nac-compute/pulls",
+      "title": "/pulls",
+      "count": 3,
+      "uniques": 2
     },
     {
       "path": "/netascode/terraform-intersight-nac-compute/pull/79",
@@ -518,14 +534,14 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-intersight-nac-compute/pulls",
-      "title": "/pulls",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "path": "/netascode/terraform-intersight-nac-compute/branches",
       "title": "/branches",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-intersight-nac-compute/fork",
+      "title": "/fork",
       "count": 2,
       "uniques": 1
     },
@@ -548,8 +564,8 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-intersight-nac-compute/fork",
-      "title": "/fork",
+      "path": "/netascode/terraform-intersight-nac-compute/compare/main...guilinyan:terraform-intersight-nac-compute:main",
+      "title": "/compare/main...guilinyan:terraform-intersight-nac-compute:main",
       "count": 1,
       "uniques": 1
     },
@@ -558,18 +574,12 @@
       "title": "/issues",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "path": "/netascode/terraform-intersight-nac-compute/pull/73",
-      "title": "/pull/73",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 4,
+      "count": 8,
       "uniques": 3
     },
     {
@@ -579,28 +589,28 @@
     }
   ],
   "totals": {
-    "clones": 898,
-    "uniqueClonerDays": 371,
+    "clones": 910,
+    "uniqueClonerDays": 378,
     "peakDailyClones": 104,
     "peakDailyUniqueCloners": 34,
-    "views": 534,
-    "uniqueVisitorDays": 42,
+    "views": 542,
+    "uniqueVisitorDays": 45,
     "peakDailyViews": 119,
     "peakDailyUniqueVisitors": 4,
-    "daysTracked": 50,
+    "daysTracked": 51,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-20T00:00:00Z"
+    "lastDay": "2026-12-21T00:00:00Z"
   },
-  "lastUpdated": "2026-12-21T09:08:43.169Z",
+  "lastUpdated": "2026-12-22T09:09:09.463Z",
   "snapshot14d": {
-    "polled_at": "2026-12-21T09:08:43.168Z",
+    "polled_at": "2026-12-22T09:09:09.462Z",
     "views": {
-      "count": 27,
-      "uniques": 6
+      "count": 35,
+      "uniques": 7
     },
     "clones": {
-      "count": 168,
-      "uniques": 45
+      "count": 174,
+      "uniques": 49
     }
   }
 }

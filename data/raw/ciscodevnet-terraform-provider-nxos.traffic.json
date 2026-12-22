@@ -210,6 +210,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 133,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 16,
+      "uniques": 9
     }
   ],
   "views": [
@@ -422,13 +427,18 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 8,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 11,
+      "uniques": 10
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-nxos",
       "title": "Overview",
-      "count": 34,
+      "count": 37,
       "uniques": 18
     },
     {
@@ -438,16 +448,16 @@
       "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 10,
-      "uniques": 8
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-nxos/issues",
       "title": "/issues",
       "count": 7,
       "uniques": 6
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 6,
+      "uniques": 5
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/actions",
@@ -460,12 +470,6 @@
       "title": "/commits/main",
       "count": 5,
       "uniques": 2
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CODE_OF_CONDUCT.md",
-      "title": "/blob/main/CODE_OF_CONDUCT.md",
-      "count": 3,
-      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/issues/339",
@@ -484,12 +488,18 @@
       "title": "/tree/main",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-nxos/pull/555",
+      "title": "/pull/555",
+      "count": 3,
+      "uniques": 2
     }
   ],
   "referrers": [
     {
       "referrer": "Google",
-      "count": 8,
+      "count": 9,
       "uniques": 4
     },
     {
@@ -506,36 +516,31 @@
       "referrer": "netascode.cisco.com",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "referrer": "registry.terraform.io",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1627,
-    "uniqueClonerDays": 659,
+    "clones": 1643,
+    "uniqueClonerDays": 668,
     "peakDailyClones": 273,
     "peakDailyUniqueCloners": 80,
-    "views": 706,
-    "uniqueVisitorDays": 275,
+    "views": 717,
+    "uniqueVisitorDays": 285,
     "peakDailyViews": 82,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 42,
+    "daysTracked": 43,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-20T00:00:00Z"
+    "lastDay": "2026-12-21T00:00:00Z"
   },
-  "lastUpdated": "2026-12-21T09:08:49.322Z",
+  "lastUpdated": "2026-12-22T09:09:13.243Z",
   "snapshot14d": {
-    "polled_at": "2026-12-21T09:08:49.322Z",
+    "polled_at": "2026-12-22T09:09:13.243Z",
     "views": {
-      "count": 240,
-      "uniques": 108
+      "count": 235,
+      "uniques": 111
     },
     "clones": {
-      "count": 861,
-      "uniques": 317
+      "count": 842,
+      "uniques": 315
     }
   }
 }

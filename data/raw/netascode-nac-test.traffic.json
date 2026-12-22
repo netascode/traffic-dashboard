@@ -250,6 +250,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 8,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 16,
+      "uniques": 13
     }
   ],
   "views": [
@@ -502,13 +507,18 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 4,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-test",
       "title": "Overview",
-      "count": 38,
+      "count": 37,
       "uniques": 29
     },
     {
@@ -569,13 +579,13 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 18,
+      "count": 17,
       "uniques": 10
     },
     {
       "referrer": "Google",
-      "count": 5,
-      "uniques": 5
+      "count": 4,
+      "uniques": 4
     },
     {
       "referrer": "DuckDuckGo",
@@ -589,28 +599,28 @@
     }
   ],
   "totals": {
-    "clones": 3191,
-    "uniqueClonerDays": 742,
+    "clones": 3207,
+    "uniqueClonerDays": 755,
     "peakDailyClones": 371,
     "peakDailyUniqueCloners": 130,
     "views": 787,
     "uniqueVisitorDays": 275,
     "peakDailyViews": 85,
     "peakDailyUniqueVisitors": 13,
-    "daysTracked": 50,
+    "daysTracked": 51,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-20T00:00:00Z"
+    "lastDay": "2026-12-21T00:00:00Z"
   },
-  "lastUpdated": "2026-12-21T09:08:44.845Z",
+  "lastUpdated": "2026-12-22T09:09:10.548Z",
   "snapshot14d": {
-    "polled_at": "2026-12-21T09:08:44.845Z",
+    "polled_at": "2026-12-22T09:09:10.548Z",
     "views": {
-      "count": 105,
-      "uniques": 64
+      "count": 101,
+      "uniques": 61
     },
     "clones": {
-      "count": 690,
-      "uniques": 132
+      "count": 453,
+      "uniques": 133
     }
   }
 }

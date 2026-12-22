@@ -349,6 +349,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 3,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "views": [
@@ -701,28 +706,33 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 8,
+      "uniques": 2
     }
   ],
   "totals": {
-    "clones": 134,
-    "uniqueClonerDays": 94,
+    "clones": 136,
+    "uniqueClonerDays": 96,
     "peakDailyClones": 23,
     "peakDailyUniqueCloners": 7,
-    "views": 371,
-    "uniqueVisitorDays": 167,
+    "views": 379,
+    "uniqueVisitorDays": 169,
     "peakDailyViews": 43,
     "peakDailyUniqueVisitors": 15,
-    "daysTracked": 70,
+    "daysTracked": 71,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-20T00:00:00Z"
+    "lastDay": "2026-12-21T00:00:00Z"
   },
-  "lastUpdated": "2026-12-21T09:08:39.593Z",
+  "lastUpdated": "2026-12-22T09:09:06.499Z",
   "popularPaths": [
     {
       "path": "/netascode/nac-branch",
       "title": "Overview",
-      "count": 42,
-      "uniques": 37
+      "count": 44,
+      "uniques": 38
     },
     {
       "path": "/netascode/nac-branch/blob/main/data/pods_variables.nac.yaml",
@@ -733,8 +743,8 @@
     {
       "path": "/netascode/nac-branch/tree/main/data",
       "title": "/tree/main/data",
-      "count": 4,
-      "uniques": 1
+      "count": 5,
+      "uniques": 2
     },
     {
       "path": "/netascode/nac-branch/tree/main",
@@ -743,26 +753,38 @@
       "uniques": 1
     },
     {
+      "path": "/netascode/nac-branch/blob/main/data/templates-internet-policies.nac.yaml",
+      "title": "/blob/main/data/templates-internet-policies.nac.yaml",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-branch/blob/main/data/templates-wan-connectivity.nac.yaml",
+      "title": "/blob/main/data/templates-wan-connectivity.nac.yaml",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-branch/blob/main/data/templates-wan-ts.nac.yaml",
+      "title": "/blob/main/data/templates-wan-ts.nac.yaml",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-branch/blob/main/data/templates-wan-uplinks.nac.yaml",
+      "title": "/blob/main/data/templates-wan-uplinks.nac.yaml",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-branch/blob/main/data/templates-wan-vpn-exclusions.nac.yaml",
+      "title": "/blob/main/data/templates-wan-vpn-exclusions.nac.yaml",
+      "count": 1,
+      "uniques": 1
+    },
+    {
       "path": "/netascode/nac-branch/blob/main/docs/Device_Onboarding_Flow.md",
       "title": "/blob/main/docs/Device_Onboarding_Flow.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-branch/blob/main/docs/Readme.md",
-      "title": "/blob/main/docs/Readme.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-branch/blob/main/docs/as_code_defintions.md",
-      "title": "/blob/main/docs/as_code_defintions.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-branch/issues/16",
-      "title": "/issues/16",
       "count": 1,
       "uniques": 1
     }
@@ -780,7 +802,7 @@
     },
     {
       "referrer": "nelmo-v2.nelmo.ai.netone.co.jp",
-      "count": 3,
+      "count": 4,
       "uniques": 1
     },
     {
@@ -791,14 +813,14 @@
   ],
   "repo": "netascode/nac-branch",
   "snapshot14d": {
-    "polled_at": "2026-12-21T09:08:39.592Z",
+    "polled_at": "2026-12-22T09:09:06.498Z",
     "views": {
-      "count": 57,
+      "count": 64,
       "uniques": 43
     },
     "clones": {
-      "count": 54,
-      "uniques": 34
+      "count": 56,
+      "uniques": 36
     }
   }
 }
