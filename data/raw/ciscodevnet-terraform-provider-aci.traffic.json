@@ -220,6 +220,11 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 32,
       "uniques": 22
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 69,
+      "uniques": 43
     }
   ],
   "views": [
@@ -442,50 +447,43 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 425,
       "uniques": 201
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 18,
+      "uniques": 16
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-aci",
       "title": "Overview",
-      "count": 80,
+      "count": 78,
       "uniques": 49
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-aci/pull/1525",
-      "title": "/pull/1525",
-      "count": 38,
-      "uniques": 13
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/issues",
       "title": "/issues",
-      "count": 31,
-      "uniques": 23
+      "count": 32,
+      "uniques": 24
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-aci/pull/1525",
+      "title": "/pull/1525",
+      "count": 18,
+      "uniques": 9
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/pulls",
       "title": "/pulls",
-      "count": 21,
-      "uniques": 7
+      "count": 16,
+      "uniques": 6
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/tree/develop/examples",
       "title": "/tree/develop/examples",
-      "count": 11,
-      "uniques": 5
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-aci/issues/1463",
-      "title": "/issues/1463",
-      "count": 7,
-      "uniques": 4
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-aci/pull/1525/changes",
-      "title": "/pull/1525/changes",
-      "count": 7,
-      "uniques": 2
+      "count": 9,
+      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/tree/develop",
@@ -494,22 +492,34 @@
       "uniques": 5
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-aci/issues/188",
-      "title": "/issues/188",
+      "path": "/CiscoDevNet/terraform-provider-aci/issues/1463",
+      "title": "/issues/1463",
       "count": 5,
-      "uniques": 5
+      "uniques": 3
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-aci/releases",
-      "title": "/releases",
-      "count": 5,
+      "path": "/CiscoDevNet/terraform-provider-aci/issues/1171",
+      "title": "/issues/1171",
+      "count": 4,
       "uniques": 4
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-aci/issues/1512",
+      "title": "/issues/1512",
+      "count": 4,
+      "uniques": 4
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-aci/issues/1487",
+      "title": "/issues/1487",
+      "count": 4,
+      "uniques": 3
     }
   ],
   "referrers": [
     {
       "referrer": "Google",
-      "count": 14,
+      "count": 13,
       "uniques": 8
     },
     {
@@ -519,8 +529,8 @@
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 5,
-      "uniques": 5
+      "count": 6,
+      "uniques": 6
     },
     {
       "referrer": "Bing",
@@ -544,28 +554,28 @@
     }
   ],
   "totals": {
-    "clones": 25564,
-    "uniqueClonerDays": 3199,
+    "clones": 25633,
+    "uniqueClonerDays": 3242,
     "peakDailyClones": 7893,
     "peakDailyUniqueCloners": 1138,
-    "views": 2178,
-    "uniqueVisitorDays": 1064,
+    "views": 2196,
+    "uniqueVisitorDays": 1080,
     "peakDailyViews": 425,
     "peakDailyUniqueVisitors": 201,
-    "daysTracked": 44,
+    "daysTracked": 45,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-21T00:00:00Z"
+    "lastDay": "2026-12-22T00:00:00Z"
   },
-  "lastUpdated": "2026-12-22T09:09:11.889Z",
+  "lastUpdated": "2026-12-23T08:54:00.303Z",
   "snapshot14d": {
-    "polled_at": "2026-12-22T09:09:11.888Z",
+    "polled_at": "2026-12-23T08:54:00.303Z",
     "views": {
-      "count": 987,
-      "uniques": 489
+      "count": 938,
+      "uniques": 480
     },
     "clones": {
-      "count": 1522,
-      "uniques": 367
+      "count": 1520,
+      "uniques": 366
     }
   }
 }

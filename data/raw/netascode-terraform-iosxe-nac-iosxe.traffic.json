@@ -324,6 +324,11 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 324,
       "uniques": 56
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 129,
+      "uniques": 24
     }
   ],
   "views": [
@@ -651,14 +656,19 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe",
       "title": "Overview",
-      "count": 79,
-      "uniques": 44
+      "count": 75,
+      "uniques": 41
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/pulls",
@@ -675,7 +685,7 @@
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main/nac",
       "title": "/tree/main/nac",
-      "count": 8,
+      "count": 7,
       "uniques": 6
     },
     {
@@ -718,13 +728,13 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 22,
-      "uniques": 15
+      "count": 19,
+      "uniques": 13
     },
     {
       "referrer": "netascode.cisco.com",
       "count": 12,
-      "uniques": 9
+      "uniques": 8
     },
     {
       "referrer": "Google",
@@ -738,29 +748,29 @@
     }
   ],
   "totals": {
-    "clones": 10455,
-    "uniqueClonerDays": 1540,
+    "clones": 10584,
+    "uniqueClonerDays": 1564,
     "peakDailyClones": 2516,
     "peakDailyUniqueCloners": 98,
-    "views": 1719,
-    "uniqueVisitorDays": 404,
+    "views": 1721,
+    "uniqueVisitorDays": 406,
     "peakDailyViews": 148,
     "peakDailyUniqueVisitors": 18,
-    "daysTracked": 65,
+    "daysTracked": 66,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-21T00:00:00Z"
+    "lastDay": "2026-12-22T00:00:00Z"
   },
-  "lastUpdated": "2026-12-22T09:09:07.845Z",
+  "lastUpdated": "2026-12-23T08:53:57.597Z",
   "repo": "netascode/terraform-iosxe-nac-iosxe",
   "snapshot14d": {
-    "polled_at": "2026-12-22T09:09:07.844Z",
+    "polled_at": "2026-12-23T08:53:57.597Z",
     "views": {
-      "count": 229,
-      "uniques": 60
+      "count": 222,
+      "uniques": 57
     },
     "clones": {
-      "count": 6535,
-      "uniques": 483
+      "count": 6512,
+      "uniques": 473
     }
   }
 }

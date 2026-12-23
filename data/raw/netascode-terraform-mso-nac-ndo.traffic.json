@@ -265,6 +265,11 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 53,
       "uniques": 17
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 24,
+      "uniques": 8
     }
   ],
   "views": [
@@ -532,32 +537,31 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-mso-nac-ndo/pulls",
       "title": "/pulls",
-      "count": 45,
+      "count": 40,
       "uniques": 3
     },
     {
       "path": "/netascode/terraform-mso-nac-ndo",
       "title": "Overview",
-      "count": 37,
-      "uniques": 9
+      "count": 33,
+      "uniques": 8
     },
     {
       "path": "/netascode/terraform-mso-nac-ndo/pull/98",
       "title": "/pull/98",
-      "count": 20,
+      "count": 15,
       "uniques": 3
-    },
-    {
-      "path": "/netascode/terraform-mso-nac-ndo/issues",
-      "title": "/issues",
-      "count": 10,
-      "uniques": 8
     },
     {
       "path": "/netascode/terraform-mso-nac-ndo/pull/101",
@@ -566,14 +570,14 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-mso-nac-ndo/pull/101/changes",
-      "title": "/pull/101/changes",
+      "path": "/netascode/terraform-mso-nac-ndo/issues",
+      "title": "/issues",
       "count": 9,
-      "uniques": 2
+      "uniques": 7
     },
     {
-      "path": "/netascode/terraform-mso-nac-ndo/pull/98/changes",
-      "title": "/pull/98/changes",
+      "path": "/netascode/terraform-mso-nac-ndo/pull/101/changes",
+      "title": "/pull/101/changes",
       "count": 9,
       "uniques": 2
     },
@@ -582,6 +586,12 @@
       "title": "/issues/49",
       "count": 6,
       "uniques": 3
+    },
+    {
+      "path": "/netascode/terraform-mso-nac-ndo/pull/98/changes",
+      "title": "/pull/98/changes",
+      "count": 5,
+      "uniques": 2
     },
     {
       "path": "/netascode/terraform-mso-nac-ndo/issues/48",
@@ -598,19 +608,19 @@
   ],
   "referrers": [
     {
-      "referrer": "Bing",
-      "count": 5,
-      "uniques": 1
-    },
-    {
       "referrer": "Google",
       "count": 3,
       "uniques": 2
     },
     {
+      "referrer": "Bing",
+      "count": 3,
+      "uniques": 1
+    },
+    {
       "referrer": "github.com",
-      "count": 2,
-      "uniques": 2
+      "count": 1,
+      "uniques": 1
     },
     {
       "referrer": "teams.public.onecdn.static.microsoft",
@@ -619,28 +629,28 @@
     }
   ],
   "totals": {
-    "clones": 3618,
-    "uniqueClonerDays": 651,
+    "clones": 3642,
+    "uniqueClonerDays": 659,
     "peakDailyClones": 290,
     "peakDailyUniqueCloners": 48,
     "views": 569,
     "uniqueVisitorDays": 150,
     "peakDailyViews": 45,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 53,
+    "daysTracked": 54,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-21T00:00:00Z"
+    "lastDay": "2026-12-22T00:00:00Z"
   },
-  "lastUpdated": "2026-12-22T09:09:08.669Z",
+  "lastUpdated": "2026-12-23T08:53:58.132Z",
   "snapshot14d": {
-    "polled_at": "2026-12-22T09:09:08.669Z",
+    "polled_at": "2026-12-23T08:53:58.132Z",
     "views": {
-      "count": 197,
-      "uniques": 23
+      "count": 178,
+      "uniques": 21
     },
     "clones": {
-      "count": 1279,
-      "uniques": 191
+      "count": 1082,
+      "uniques": 160
     }
   }
 }

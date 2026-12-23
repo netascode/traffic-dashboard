@@ -324,6 +324,11 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 105,
       "uniques": 14
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 104,
+      "uniques": 18
     }
   ],
   "views": [
@@ -651,19 +656,24 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 13,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 10,
+      "uniques": 3
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pulls",
       "title": "/pulls",
-      "count": 88,
+      "count": 86,
       "uniques": 6
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter",
       "title": "Overview",
-      "count": 86,
+      "count": 85,
       "uniques": 19
     },
     {
@@ -718,7 +728,7 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 20,
+      "count": 22,
       "uniques": 12
     },
     {
@@ -743,29 +753,29 @@
     }
   ],
   "totals": {
-    "clones": 7255,
-    "uniqueClonerDays": 1261,
+    "clones": 7359,
+    "uniqueClonerDays": 1279,
     "peakDailyClones": 404,
     "peakDailyUniqueCloners": 60,
-    "views": 2274,
-    "uniqueVisitorDays": 372,
+    "views": 2284,
+    "uniqueVisitorDays": 375,
     "peakDailyViews": 127,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 65,
+    "daysTracked": 66,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-21T00:00:00Z"
+    "lastDay": "2026-12-22T00:00:00Z"
   },
-  "lastUpdated": "2026-12-22T09:09:08.106Z",
+  "lastUpdated": "2026-12-23T08:53:57.775Z",
   "repo": "netascode/terraform-catalystcenter-nac-catalystcenter",
   "snapshot14d": {
-    "polled_at": "2026-12-22T09:09:08.105Z",
+    "polled_at": "2026-12-23T08:53:57.774Z",
     "views": {
-      "count": 477,
-      "uniques": 28
+      "count": 479,
+      "uniques": 29
     },
     "clones": {
-      "count": 1990,
-      "uniques": 194
+      "count": 1746,
+      "uniques": 190
     }
   }
 }

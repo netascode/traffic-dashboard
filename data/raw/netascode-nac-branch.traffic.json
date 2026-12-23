@@ -354,6 +354,11 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 4,
+      "uniques": 2
     }
   ],
   "views": [
@@ -711,28 +716,33 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 8,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "totals": {
-    "clones": 136,
-    "uniqueClonerDays": 96,
+    "clones": 140,
+    "uniqueClonerDays": 98,
     "peakDailyClones": 23,
     "peakDailyUniqueCloners": 7,
-    "views": 379,
-    "uniqueVisitorDays": 169,
+    "views": 381,
+    "uniqueVisitorDays": 171,
     "peakDailyViews": 43,
     "peakDailyUniqueVisitors": 15,
-    "daysTracked": 71,
+    "daysTracked": 72,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-21T00:00:00Z"
+    "lastDay": "2026-12-22T00:00:00Z"
   },
-  "lastUpdated": "2026-12-22T09:09:06.499Z",
+  "lastUpdated": "2026-12-23T08:53:56.735Z",
   "popularPaths": [
     {
       "path": "/netascode/nac-branch",
       "title": "Overview",
-      "count": 44,
-      "uniques": 38
+      "count": 41,
+      "uniques": 36
     },
     {
       "path": "/netascode/nac-branch/blob/main/data/pods_variables.nac.yaml",
@@ -747,15 +757,15 @@
       "uniques": 2
     },
     {
+      "path": "/netascode/nac-branch/blob/main/data/templates-internet-policies.nac.yaml",
+      "title": "/blob/main/data/templates-internet-policies.nac.yaml",
+      "count": 3,
+      "uniques": 2
+    },
+    {
       "path": "/netascode/nac-branch/tree/main",
       "title": "/tree/main",
       "count": 2,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-branch/blob/main/data/templates-internet-policies.nac.yaml",
-      "title": "/blob/main/data/templates-internet-policies.nac.yaml",
-      "count": 1,
       "uniques": 1
     },
     {
@@ -791,11 +801,6 @@
   ],
   "referrers": [
     {
-      "referrer": "Google",
-      "count": 5,
-      "uniques": 3
-    },
-    {
       "referrer": "cisco.com",
       "count": 4,
       "uniques": 3
@@ -806,6 +811,11 @@
       "uniques": 1
     },
     {
+      "referrer": "Google",
+      "count": 3,
+      "uniques": 2
+    },
+    {
       "referrer": "github.com",
       "count": 1,
       "uniques": 1
@@ -813,14 +823,14 @@
   ],
   "repo": "netascode/nac-branch",
   "snapshot14d": {
-    "polled_at": "2026-12-22T09:09:06.498Z",
+    "polled_at": "2026-12-23T08:53:56.734Z",
     "views": {
-      "count": 64,
-      "uniques": 43
+      "count": 63,
+      "uniques": 42
     },
     "clones": {
-      "count": 56,
-      "uniques": 36
+      "count": 57,
+      "uniques": 35
     }
   }
 }
