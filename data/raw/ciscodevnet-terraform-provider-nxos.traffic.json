@@ -215,6 +215,11 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 16,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 180,
+      "uniques": 53
     }
   ],
   "views": [
@@ -432,26 +437,49 @@
       "timestamp": "2026-12-21T00:00:00Z",
       "count": 11,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-22T00:00:00Z",
+      "count": 85,
+      "uniques": 16
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-nxos",
       "title": "Overview",
-      "count": 37,
-      "uniques": 18
+      "count": 50,
+      "uniques": 23
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/pulls",
       "title": "/pulls",
-      "count": 13,
+      "count": 24,
       "uniques": 1
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/issues",
       "title": "/issues",
+      "count": 15,
+      "uniques": 7
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-nxos/pull/567",
+      "title": "/pull/567",
+      "count": 13,
+      "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-nxos/releases",
+      "title": "/releases",
+      "count": 8,
+      "uniques": 4
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-nxos/actions",
+      "title": "/actions",
       "count": 7,
-      "uniques": 6
+      "uniques": 1
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CHANGELOG.md",
@@ -460,10 +488,10 @@
       "uniques": 5
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-nxos/actions",
-      "title": "/actions",
-      "count": 6,
-      "uniques": 1
+      "path": "/CiscoDevNet/terraform-provider-nxos/releases/tag/v0.24.2",
+      "title": "/releases/tag/v0.24.2",
+      "count": 5,
+      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/commits/main",
@@ -472,34 +500,16 @@
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-nxos/issues/339",
-      "title": "/issues/339",
-      "count": 3,
-      "uniques": 3
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-nxos/issues/539",
-      "title": "/issues/539",
-      "count": 3,
-      "uniques": 3
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-nxos/tree/main",
-      "title": "/tree/main",
-      "count": 3,
-      "uniques": 3
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-nxos/pull/555",
-      "title": "/pull/555",
-      "count": 3,
+      "path": "/CiscoDevNet/terraform-provider-nxos/issues/562",
+      "title": "/issues/562",
+      "count": 5,
       "uniques": 2
     }
   ],
   "referrers": [
     {
       "referrer": "Google",
-      "count": 9,
+      "count": 10,
       "uniques": 4
     },
     {
@@ -508,39 +518,39 @@
       "uniques": 2
     },
     {
-      "referrer": "github.com",
-      "count": 1,
-      "uniques": 1
+      "referrer": "netascode.cisco.com",
+      "count": 2,
+      "uniques": 2
     },
     {
-      "referrer": "netascode.cisco.com",
+      "referrer": "github.com",
       "count": 1,
       "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1643,
-    "uniqueClonerDays": 668,
+    "clones": 1823,
+    "uniqueClonerDays": 721,
     "peakDailyClones": 273,
     "peakDailyUniqueCloners": 80,
-    "views": 717,
-    "uniqueVisitorDays": 285,
-    "peakDailyViews": 82,
-    "peakDailyUniqueVisitors": 14,
-    "daysTracked": 43,
+    "views": 802,
+    "uniqueVisitorDays": 301,
+    "peakDailyViews": 85,
+    "peakDailyUniqueVisitors": 16,
+    "daysTracked": 44,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-21T00:00:00Z"
+    "lastDay": "2026-12-22T00:00:00Z"
   },
-  "lastUpdated": "2026-12-22T09:09:13.243Z",
+  "lastUpdated": "2026-12-24T08:59:12.822Z",
   "snapshot14d": {
-    "polled_at": "2026-12-22T09:09:13.243Z",
+    "polled_at": "2026-12-24T08:59:12.822Z",
     "views": {
-      "count": 235,
-      "uniques": 111
+      "count": 310,
+      "uniques": 120
     },
     "clones": {
-      "count": 842,
-      "uniques": 315
+      "count": 997,
+      "uniques": 338
     }
   }
 }
