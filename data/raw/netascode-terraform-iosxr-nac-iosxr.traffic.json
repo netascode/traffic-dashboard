@@ -265,6 +265,11 @@
       "timestamp": "2026-12-23T00:00:00Z",
       "count": 9,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 15,
+      "uniques": 11
     }
   ],
   "views": [
@@ -532,25 +537,24 @@
       "timestamp": "2026-12-23T00:00:00Z",
       "count": 7,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 9,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr",
       "title": "Overview",
-      "count": 37,
-      "uniques": 13
+      "count": 39,
+      "uniques": 10
     },
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr/pulls",
       "title": "/pulls",
-      "count": 5,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/215",
-      "title": "/pull/215",
-      "count": 3,
+      "count": 4,
       "uniques": 2
     },
     {
@@ -566,32 +570,38 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/182",
-      "title": "/pull/182",
+      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/215",
+      "title": "/pull/215",
       "count": 2,
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/actions/runs/23719172590/job/69091178812",
-      "title": "/actions/runs/23719172590/job/69091178812",
+      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_router_bgp_address_family.tf",
+      "title": "/blob/main/iosxr_router_bgp_address_family.tf",
       "count": 1,
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_lacp.tf",
-      "title": "/blob/main/iosxr_lacp.tf",
+      "path": "/netascode/terraform-iosxr-nac-iosxr/branches",
+      "title": "/branches",
       "count": 1,
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_lldp.tf",
-      "title": "/blob/main/iosxr_lldp.tf",
+      "path": "/netascode/terraform-iosxr-nac-iosxr/commits/main/README.md",
+      "title": "/commits/main/README.md",
       "count": 1,
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_router_bgp.tf",
-      "title": "/blob/main/iosxr_router_bgp.tf",
+      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/218",
+      "title": "/pull/218",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/218/changes",
+      "title": "/pull/218/changes",
       "count": 1,
       "uniques": 1
     }
@@ -599,8 +609,8 @@
   "referrers": [
     {
       "referrer": "wwwin-github.cisco.com",
-      "count": 7,
-      "uniques": 2
+      "count": 6,
+      "uniques": 1
     },
     {
       "referrer": "netascode.cisco.com",
@@ -609,8 +619,8 @@
     },
     {
       "referrer": "Google",
-      "count": 2,
-      "uniques": 2
+      "count": 1,
+      "uniques": 1
     },
     {
       "referrer": "github.com",
@@ -619,28 +629,28 @@
     }
   ],
   "totals": {
-    "clones": 974,
-    "uniqueClonerDays": 523,
+    "clones": 989,
+    "uniqueClonerDays": 534,
     "peakDailyClones": 97,
     "peakDailyUniqueCloners": 39,
-    "views": 935,
-    "uniqueVisitorDays": 182,
+    "views": 944,
+    "uniqueVisitorDays": 184,
     "peakDailyViews": 95,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 53,
+    "daysTracked": 54,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-23T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-24T08:59:10.420Z",
+  "lastUpdated": "2026-12-25T09:11:19.634Z",
   "snapshot14d": {
-    "polled_at": "2026-12-24T08:59:10.419Z",
+    "polled_at": "2026-12-25T09:11:19.634Z",
     "views": {
-      "count": 59,
-      "uniques": 15
+      "count": 55,
+      "uniques": 13
     },
     "clones": {
-      "count": 105,
-      "uniques": 38
+      "count": 113,
+      "uniques": 44
     }
   }
 }

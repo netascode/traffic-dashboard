@@ -265,6 +265,11 @@
       "timestamp": "2026-12-23T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 3,
+      "uniques": 2
     }
   ],
   "views": [
@@ -532,14 +537,19 @@
       "timestamp": "2026-12-23T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 7,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-meraki-example",
       "title": "Overview",
-      "count": 8,
-      "uniques": 5
+      "count": 9,
+      "uniques": 6
     },
     {
       "path": "/netascode/nac-meraki-example/blob/main/main.tf",
@@ -566,6 +576,12 @@
       "uniques": 2
     },
     {
+      "path": "/netascode/nac-meraki-example/tree/main/data",
+      "title": "/tree/main/data",
+      "count": 2,
+      "uniques": 2
+    },
+    {
       "path": "/netascode/nac-meraki-example/tree/main/scripts",
       "title": "/tree/main/scripts",
       "count": 2,
@@ -588,19 +604,13 @@
       "title": "/blob/main/.gitlab-ci.yml",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-meraki-example/blob/main/LICENSE",
-      "title": "/blob/main/LICENSE",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 4,
-      "uniques": 2
+      "count": 5,
+      "uniques": 3
     },
     {
       "referrer": "DuckDuckGo",
@@ -609,28 +619,28 @@
     }
   ],
   "totals": {
-    "clones": 35,
-    "uniqueClonerDays": 32,
+    "clones": 38,
+    "uniqueClonerDays": 34,
     "peakDailyClones": 5,
     "peakDailyUniqueCloners": 4,
-    "views": 141,
-    "uniqueVisitorDays": 46,
+    "views": 148,
+    "uniqueVisitorDays": 47,
     "peakDailyViews": 45,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 53,
+    "daysTracked": 54,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-23T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-24T08:59:11.245Z",
+  "lastUpdated": "2026-12-25T09:11:20.368Z",
   "snapshot14d": {
-    "polled_at": "2026-12-24T08:59:11.245Z",
+    "polled_at": "2026-12-25T09:11:20.368Z",
     "views": {
-      "count": 33,
-      "uniques": 5
+      "count": 40,
+      "uniques": 6
     },
     "clones": {
-      "count": 11,
-      "uniques": 9
+      "count": 14,
+      "uniques": 11
     }
   }
 }

@@ -220,6 +220,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 180,
       "uniques": 53
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 196,
+      "uniques": 59
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 63,
+      "uniques": 27
     }
   ],
   "views": [
@@ -442,6 +452,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 85,
       "uniques": 16
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 29,
+      "uniques": 20
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 12,
+      "uniques": 11
     }
   ],
   "popularPaths": [
@@ -449,12 +469,12 @@
       "path": "/CiscoDevNet/terraform-provider-nxos",
       "title": "Overview",
       "count": 50,
-      "uniques": 23
+      "uniques": 25
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/pulls",
       "title": "/pulls",
-      "count": 24,
+      "count": 18,
       "uniques": 1
     },
     {
@@ -472,14 +492,20 @@
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/releases",
       "title": "/releases",
-      "count": 8,
-      "uniques": 4
+      "count": 9,
+      "uniques": 5
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-nxos/actions",
-      "title": "/actions",
+      "path": "/CiscoDevNet/terraform-provider-nxos/releases/tag/v0.24.2",
+      "title": "/releases/tag/v0.24.2",
       "count": 7,
-      "uniques": 1
+      "uniques": 5
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-nxos/issues/562",
+      "title": "/issues/562",
+      "count": 7,
+      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CHANGELOG.md",
@@ -488,28 +514,22 @@
       "uniques": 5
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-nxos/releases/tag/v0.24.2",
-      "title": "/releases/tag/v0.24.2",
-      "count": 5,
-      "uniques": 3
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-nxos/commits/main",
       "title": "/commits/main",
       "count": 5,
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-nxos/issues/562",
-      "title": "/issues/562",
+      "path": "/CiscoDevNet/terraform-provider-nxos/actions",
+      "title": "/actions",
       "count": 5,
-      "uniques": 2
+      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "Google",
-      "count": 10,
+      "count": 7,
       "uniques": 4
     },
     {
@@ -529,28 +549,28 @@
     }
   ],
   "totals": {
-    "clones": 1823,
-    "uniqueClonerDays": 721,
+    "clones": 2082,
+    "uniqueClonerDays": 807,
     "peakDailyClones": 273,
     "peakDailyUniqueCloners": 80,
-    "views": 802,
-    "uniqueVisitorDays": 301,
+    "views": 843,
+    "uniqueVisitorDays": 332,
     "peakDailyViews": 85,
-    "peakDailyUniqueVisitors": 16,
-    "daysTracked": 44,
+    "peakDailyUniqueVisitors": 20,
+    "daysTracked": 46,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-22T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-24T08:59:12.822Z",
+  "lastUpdated": "2026-12-25T09:11:21.770Z",
   "snapshot14d": {
-    "polled_at": "2026-12-24T08:59:12.822Z",
+    "polled_at": "2026-12-25T09:11:21.769Z",
     "views": {
-      "count": 310,
-      "uniques": 120
+      "count": 305,
+      "uniques": 137
     },
     "clones": {
-      "count": 997,
-      "uniques": 338
+      "count": 1121,
+      "uniques": 349
     }
   }
 }

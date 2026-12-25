@@ -270,6 +270,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 62,
       "uniques": 17
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 64,
+      "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 21,
+      "uniques": 13
     }
   ],
   "views": [
@@ -542,20 +552,24 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 17,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 10,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan",
       "title": "Overview",
-      "count": 72,
-      "uniques": 36
-    },
-    {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main/nac",
-      "title": "/tree/main/nac",
-      "count": 14,
-      "uniques": 11
+      "count": 60,
+      "uniques": 31
     },
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan/tags",
@@ -564,21 +578,15 @@
       "uniques": 8
     },
     {
+      "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main/nac",
+      "title": "/tree/main/nac",
+      "count": 11,
+      "uniques": 8
+    },
+    {
       "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main",
       "title": "/tree/main",
       "count": 11,
-      "uniques": 4
-    },
-    {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/blob/main/main.tf",
-      "title": "/blob/main/main.tf",
-      "count": 9,
-      "uniques": 4
-    },
-    {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/releases",
-      "title": "/releases",
-      "count": 9,
       "uniques": 4
     },
     {
@@ -594,38 +602,45 @@
       "uniques": 4
     },
     {
+      "path": "/netascode/terraform-sdwan-nac-sdwan/pulls",
+      "title": "/pulls",
+      "count": 7,
+      "uniques": 5
+    },
+    {
+      "path": "/netascode/terraform-sdwan-nac-sdwan/releases",
+      "title": "/releases",
+      "count": 7,
+      "uniques": 3
+    },
+    {
       "path": "/netascode/terraform-sdwan-nac-sdwan/blob/main/sdwan_configuration_groups.tf",
       "title": "/blob/main/sdwan_configuration_groups.tf",
       "count": 7,
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/blob/main/defaults/defaults.yaml",
-      "title": "/blob/main/defaults/defaults.yaml",
+      "path": "/netascode/terraform-sdwan-nac-sdwan/commit/f497cc773f268b2205aa80946200caac04cb9039",
+      "title": "/commit/f497cc773f268b2205aa80946200caac04cb9039",
       "count": 6,
-      "uniques": 6
+      "uniques": 2
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 29,
-      "uniques": 15
+      "count": 23,
+      "uniques": 10
     },
     {
       "referrer": "Google",
-      "count": 14,
-      "uniques": 8
+      "count": 9,
+      "uniques": 6
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 7,
-      "uniques": 5
-    },
-    {
-      "referrer": "developer.cisco.com",
-      "count": 2,
-      "uniques": 2
+      "count": 6,
+      "uniques": 4
     },
     {
       "referrer": "wwwin-github.cisco.com",
@@ -633,39 +648,34 @@
       "uniques": 2
     },
     {
-      "referrer": "circuit.cisco.com",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "referrer": "ciscolive.com",
+      "referrer": "developer.cisco.com",
       "count": 1,
       "uniques": 1
     }
   ],
   "totals": {
-    "clones": 5028,
-    "uniqueClonerDays": 1272,
+    "clones": 5113,
+    "uniqueClonerDays": 1294,
     "peakDailyClones": 341,
     "peakDailyUniqueCloners": 113,
-    "views": 1400,
-    "uniqueVisitorDays": 354,
+    "views": 1413,
+    "uniqueVisitorDays": 359,
     "peakDailyViews": 108,
     "peakDailyUniqueVisitors": 17,
-    "daysTracked": 54,
+    "daysTracked": 56,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-22T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-23T08:53:58.333Z",
+  "lastUpdated": "2026-12-25T09:11:18.661Z",
   "snapshot14d": {
-    "polled_at": "2026-12-23T08:53:58.333Z",
+    "polled_at": "2026-12-25T09:11:18.661Z",
     "views": {
-      "count": 295,
-      "uniques": 53
+      "count": 253,
+      "uniques": 47
     },
     "clones": {
-      "count": 1502,
-      "uniques": 143
+      "count": 1070,
+      "uniques": 123
     }
   }
 }

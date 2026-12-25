@@ -334,6 +334,11 @@
       "timestamp": "2026-12-23T00:00:00Z",
       "count": 172,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 86,
+      "uniques": 11
     }
   ],
   "views": [
@@ -671,20 +676,25 @@
       "timestamp": "2026-12-23T00:00:00Z",
       "count": 5,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pulls",
       "title": "/pulls",
-      "count": 85,
+      "count": 82,
       "uniques": 6
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter",
       "title": "Overview",
-      "count": 82,
-      "uniques": 18
+      "count": 78,
+      "uniques": 16
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/224",
@@ -701,7 +711,7 @@
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/222",
       "title": "/pull/222",
-      "count": 20,
+      "count": 19,
       "uniques": 2
     },
     {
@@ -711,16 +721,16 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/220",
-      "title": "/pull/220",
-      "count": 13,
-      "uniques": 2
-    },
-    {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/225",
       "title": "/pull/225",
       "count": 11,
       "uniques": 4
+    },
+    {
+      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/220",
+      "title": "/pull/220",
+      "count": 11,
+      "uniques": 2
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/tree/main/nac",
@@ -738,8 +748,8 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 22,
-      "uniques": 12
+      "count": 20,
+      "uniques": 10
     },
     {
       "referrer": "wwwin-github.cisco.com",
@@ -763,28 +773,28 @@
     }
   ],
   "totals": {
-    "clones": 7531,
-    "uniqueClonerDays": 1286,
+    "clones": 7617,
+    "uniqueClonerDays": 1297,
     "peakDailyClones": 404,
     "peakDailyUniqueCloners": 60,
     "views": 2289,
     "uniqueVisitorDays": 378,
     "peakDailyViews": 127,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 67,
+    "daysTracked": 68,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-23T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-24T08:59:08.757Z",
+  "lastUpdated": "2026-12-25T09:11:18.084Z",
   "repo": "netascode/terraform-catalystcenter-nac-catalystcenter",
   "snapshot14d": {
-    "polled_at": "2026-12-24T08:59:08.757Z",
+    "polled_at": "2026-12-25T09:11:18.084Z",
     "views": {
-      "count": 471,
-      "uniques": 26
+      "count": 455,
+      "uniques": 24
     },
     "clones": {
-      "count": 1797,
+      "count": 1742,
       "uniques": 180
     }
   }

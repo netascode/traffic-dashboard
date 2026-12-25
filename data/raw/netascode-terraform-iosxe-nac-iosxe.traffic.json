@@ -334,6 +334,11 @@
       "timestamp": "2026-12-23T00:00:00Z",
       "count": 54,
       "uniques": 15
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 88,
+      "uniques": 23
     }
   ],
   "views": [
@@ -671,14 +676,19 @@
       "timestamp": "2026-12-23T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe",
       "title": "Overview",
-      "count": 73,
-      "uniques": 39
+      "count": 70,
+      "uniques": 37
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/pulls",
@@ -695,14 +705,14 @@
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main",
       "title": "/tree/main",
-      "count": 7,
-      "uniques": 5
+      "count": 6,
+      "uniques": 4
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main/nac",
       "title": "/tree/main/nac",
-      "count": 6,
-      "uniques": 5
+      "count": 5,
+      "uniques": 4
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/releases",
@@ -738,13 +748,13 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 19,
-      "uniques": 13
+      "count": 17,
+      "uniques": 12
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 12,
-      "uniques": 8
+      "count": 11,
+      "uniques": 7
     },
     {
       "referrer": "Google",
@@ -758,29 +768,29 @@
     }
   ],
   "totals": {
-    "clones": 10638,
-    "uniqueClonerDays": 1579,
+    "clones": 10726,
+    "uniqueClonerDays": 1602,
     "peakDailyClones": 2516,
     "peakDailyUniqueCloners": 98,
     "views": 1722,
     "uniqueVisitorDays": 407,
     "peakDailyViews": 148,
     "peakDailyUniqueVisitors": 18,
-    "daysTracked": 67,
+    "daysTracked": 68,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-23T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-24T08:59:08.568Z",
+  "lastUpdated": "2026-12-25T09:11:17.892Z",
   "repo": "netascode/terraform-iosxe-nac-iosxe",
   "snapshot14d": {
-    "polled_at": "2026-12-24T08:59:08.568Z",
+    "polled_at": "2026-12-25T09:11:17.892Z",
     "views": {
-      "count": 214,
-      "uniques": 54
+      "count": 204,
+      "uniques": 51
     },
     "clones": {
-      "count": 6471,
-      "uniques": 473
+      "count": 6063,
+      "uniques": 456
     }
   }
 }

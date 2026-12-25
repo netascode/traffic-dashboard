@@ -215,6 +215,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 13,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 11,
+      "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 14,
+      "uniques": 4
     }
   ],
   "views": [
@@ -432,6 +442,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 8,
+      "uniques": 8
     }
   ],
   "popularPaths": [
@@ -444,20 +464,14 @@
     {
       "path": "/CiscoDevNet/terraform-provider-intersight",
       "title": "Overview",
-      "count": 23,
-      "uniques": 16
+      "count": 17,
+      "uniques": 13
     },
     {
       "path": "/CiscoDevNet/terraform-provider-intersight/pulls",
       "title": "/pulls",
       "count": 7,
       "uniques": 5
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-intersight/issues/327",
-      "title": "/issues/327",
-      "count": 6,
-      "uniques": 4
     },
     {
       "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/README.md",
@@ -478,16 +492,22 @@
       "uniques": 4
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-intersight/graphs/contributors",
-      "title": "/graphs/contributors",
-      "count": 5,
-      "uniques": 2
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-intersight/commits/main",
       "title": "/commits/main",
       "count": 4,
       "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-intersight/issues/327",
+      "title": "/issues/327",
+      "count": 4,
+      "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-intersight/graphs/contributors",
+      "title": "/graphs/contributors",
+      "count": 4,
+      "uniques": 1
     },
     {
       "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/USERGUIDE.md",
@@ -499,8 +519,8 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 11,
-      "uniques": 6
+      "count": 7,
+      "uniques": 4
     },
     {
       "referrer": "intersight.com",
@@ -519,28 +539,28 @@
     }
   ],
   "totals": {
-    "clones": 1204,
-    "uniqueClonerDays": 332,
+    "clones": 1229,
+    "uniqueClonerDays": 340,
     "peakDailyClones": 152,
     "peakDailyUniqueCloners": 22,
-    "views": 564,
-    "uniqueVisitorDays": 266,
+    "views": 574,
+    "uniqueVisitorDays": 276,
     "peakDailyViews": 36,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 43,
+    "daysTracked": 45,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-22T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-23T08:54:02.262Z",
+  "lastUpdated": "2026-12-25T09:11:22.746Z",
   "snapshot14d": {
-    "polled_at": "2026-12-23T08:54:02.262Z",
+    "polled_at": "2026-12-25T09:11:22.746Z",
     "views": {
-      "count": 200,
-      "uniques": 93
+      "count": 182,
+      "uniques": 95
     },
     "clones": {
-      "count": 375,
-      "uniques": 74
+      "count": 246,
+      "uniques": 60
     }
   }
 }

@@ -260,6 +260,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 4,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 2,
+      "uniques": 1
     }
   ],
   "views": [
@@ -522,31 +532,35 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 14,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-sdwan-example/tree/main/data",
       "title": "/tree/main/data",
-      "count": 26,
+      "count": 21,
       "uniques": 7
     },
     {
       "path": "/netascode/nac-sdwan-example",
       "title": "Overview",
-      "count": 23,
-      "uniques": 12
+      "count": 19,
+      "uniques": 10
     },
     {
       "path": "/netascode/nac-sdwan-example/blob/main/data/centralized_policies.nac.yaml",
       "title": "/blob/main/data/centralized_policies.nac.yaml",
       "count": 11,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/nac-sdwan-example/tree/main",
-      "title": "/tree/main",
-      "count": 9,
       "uniques": 2
     },
     {
@@ -556,22 +570,28 @@
       "uniques": 3
     },
     {
+      "path": "/netascode/nac-sdwan-example/tree/main",
+      "title": "/tree/main",
+      "count": 8,
+      "uniques": 2
+    },
+    {
       "path": "/netascode/nac-sdwan-example/blob/main/data/localized_policies.nac.yaml",
       "title": "/blob/main/data/localized_policies.nac.yaml",
-      "count": 8,
+      "count": 7,
       "uniques": 2
     },
     {
       "path": "/netascode/nac-sdwan-example/blob/main/data/policy_objects.nac.yaml",
       "title": "/blob/main/data/policy_objects.nac.yaml",
-      "count": 8,
+      "count": 6,
       "uniques": 2
     },
     {
       "path": "/netascode/nac-sdwan-example/blob/main/main.tf",
       "title": "/blob/main/main.tf",
-      "count": 6,
-      "uniques": 4
+      "count": 5,
+      "uniques": 3
     },
     {
       "path": "/netascode/nac-sdwan-example/blob/main/data/edge_feature_templates.nac.yaml",
@@ -589,48 +609,43 @@
   "referrers": [
     {
       "referrer": "netascode.cisco.com",
-      "count": 9,
-      "uniques": 7
+      "count": 8,
+      "uniques": 6
     },
     {
       "referrer": "github.com",
-      "count": 5,
-      "uniques": 3
+      "count": 3,
+      "uniques": 2
     },
     {
       "referrer": "teams.public.onecdn.static.microsoft",
       "count": 2,
       "uniques": 1
-    },
-    {
-      "referrer": "Google",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 48,
-    "uniqueClonerDays": 40,
+    "clones": 50,
+    "uniqueClonerDays": 41,
     "peakDailyClones": 4,
     "peakDailyUniqueCloners": 3,
-    "views": 328,
-    "uniqueVisitorDays": 97,
+    "views": 329,
+    "uniqueVisitorDays": 98,
     "peakDailyViews": 75,
     "peakDailyUniqueVisitors": 5,
-    "daysTracked": 52,
+    "daysTracked": 54,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-22T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-23T08:53:59.761Z",
+  "lastUpdated": "2026-12-25T09:11:20.177Z",
   "snapshot14d": {
-    "polled_at": "2026-12-23T08:53:59.760Z",
+    "polled_at": "2026-12-25T09:11:20.177Z",
     "views": {
-      "count": 134,
-      "uniques": 15
+      "count": 118,
+      "uniques": 13
     },
     "clones": {
-      "count": 20,
-      "uniques": 16
+      "count": 18,
+      "uniques": 14
     }
   }
 }

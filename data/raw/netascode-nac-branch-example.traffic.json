@@ -290,6 +290,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 5,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 2,
+      "uniques": 1
     }
   ],
   "views": [
@@ -582,6 +592,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
@@ -604,36 +624,30 @@
       "uniques": 1
     }
   ],
-  "referrers": [
-    {
-      "referrer": "github.com",
-      "count": 1,
-      "uniques": 1
-    }
-  ],
+  "referrers": [],
   "totals": {
-    "clones": 45,
-    "uniqueClonerDays": 39,
+    "clones": 48,
+    "uniqueClonerDays": 41,
     "peakDailyClones": 5,
     "peakDailyUniqueCloners": 5,
-    "views": 45,
-    "uniqueVisitorDays": 29,
+    "views": 46,
+    "uniqueVisitorDays": 30,
     "peakDailyViews": 15,
     "peakDailyUniqueVisitors": 3,
-    "daysTracked": 58,
+    "daysTracked": 60,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-22T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-23T08:54:00.124Z",
+  "lastUpdated": "2026-12-25T09:11:20.550Z",
   "snapshot14d": {
-    "polled_at": "2026-12-23T08:54:00.124Z",
+    "polled_at": "2026-12-25T09:11:20.550Z",
     "views": {
       "count": 4,
       "uniques": 4
     },
     "clones": {
       "count": 16,
-      "uniques": 14
+      "uniques": 13
     }
   }
 }

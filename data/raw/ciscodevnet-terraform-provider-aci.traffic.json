@@ -225,6 +225,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 69,
       "uniques": 43
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 803,
+      "uniques": 43
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 45,
+      "uniques": 26
     }
   ],
   "views": [
@@ -452,14 +462,24 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 18,
       "uniques": 16
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 24,
+      "uniques": 23
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 47,
+      "uniques": 45
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-aci",
       "title": "Overview",
-      "count": 78,
-      "uniques": 49
+      "count": 64,
+      "uniques": 37
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/issues",
@@ -468,21 +488,15 @@
       "uniques": 24
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-aci/pull/1525",
-      "title": "/pull/1525",
-      "count": 18,
-      "uniques": 9
+      "path": "/CiscoDevNet/terraform-provider-aci/tree/develop/examples",
+      "title": "/tree/develop/examples",
+      "count": 9,
+      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/pulls",
       "title": "/pulls",
-      "count": 16,
-      "uniques": 6
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-aci/tree/develop/examples",
-      "title": "/tree/develop/examples",
-      "count": 9,
+      "count": 7,
       "uniques": 3
     },
     {
@@ -492,27 +506,33 @@
       "uniques": 5
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-aci/issues/1463",
-      "title": "/issues/1463",
-      "count": 5,
+      "path": "/CiscoDevNet/terraform-provider-aci/pull/1525",
+      "title": "/pull/1525",
+      "count": 6,
       "uniques": 3
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-aci/issues/1171",
-      "title": "/issues/1171",
-      "count": 4,
-      "uniques": 4
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-aci/issues/1512",
-      "title": "/issues/1512",
-      "count": 4,
-      "uniques": 4
+      "path": "/CiscoDevNet/terraform-provider-aci/issues/954",
+      "title": "/issues/954",
+      "count": 5,
+      "uniques": 5
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/issues/1487",
       "title": "/issues/1487",
       "count": 4,
+      "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-aci/releases",
+      "title": "/releases",
+      "count": 4,
+      "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-aci/issues/1131",
+      "title": "/issues/1131",
+      "count": 3,
       "uniques": 3
     }
   ],
@@ -523,14 +543,14 @@
       "uniques": 8
     },
     {
-      "referrer": "github.com",
-      "count": 7,
-      "uniques": 5
-    },
-    {
       "referrer": "netascode.cisco.com",
       "count": 6,
       "uniques": 6
+    },
+    {
+      "referrer": "github.com",
+      "count": 5,
+      "uniques": 4
     },
     {
       "referrer": "Bing",
@@ -546,36 +566,31 @@
       "referrer": "docs.lab",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "referrer": "teams.public.onecdn.static.microsoft",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 25633,
-    "uniqueClonerDays": 3242,
+    "clones": 26481,
+    "uniqueClonerDays": 3311,
     "peakDailyClones": 7893,
     "peakDailyUniqueCloners": 1138,
-    "views": 2196,
-    "uniqueVisitorDays": 1080,
+    "views": 2267,
+    "uniqueVisitorDays": 1148,
     "peakDailyViews": 425,
     "peakDailyUniqueVisitors": 201,
-    "daysTracked": 45,
+    "daysTracked": 47,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-22T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-23T08:54:00.303Z",
+  "lastUpdated": "2026-12-25T09:11:20.809Z",
   "snapshot14d": {
-    "polled_at": "2026-12-23T08:54:00.303Z",
+    "polled_at": "2026-12-25T09:11:20.809Z",
     "views": {
-      "count": 938,
-      "uniques": 480
+      "count": 928,
+      "uniques": 509
     },
     "clones": {
-      "count": 1520,
-      "uniques": 366
+      "count": 2238,
+      "uniques": 383
     }
   }
 }

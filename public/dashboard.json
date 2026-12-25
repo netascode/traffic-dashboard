@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T08:59:38.004Z",
+  "generatedAt": "2026-12-25T09:11:45.923Z",
   "tokenHealth": {
-    "checkedAt": "2026-12-24T08:59:00.156Z",
+    "checkedAt": "2026-12-25T09:11:10.076Z",
     "healthy": true,
     "alerts": []
   },
@@ -11,7 +11,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:53:56.735Z",
+      "lastUpdated": "2026-12-25T09:11:17.060Z",
       "clones": [
         {
           "timestamp": "2026-07-15T00:00:00Z",
@@ -372,6 +372,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 4,
           "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 5,
+          "uniques": 4
         }
       ],
       "views": [
@@ -734,6 +744,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 2,
           "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
       "popularPaths": [
@@ -750,22 +770,10 @@
           "uniques": 3
         },
         {
-          "path": "/netascode/nac-branch/tree/main/data",
-          "title": "/tree/main/data",
-          "count": 5,
-          "uniques": 2
-        },
-        {
           "path": "/netascode/nac-branch/blob/main/data/templates-internet-policies.nac.yaml",
           "title": "/blob/main/data/templates-internet-policies.nac.yaml",
           "count": 3,
           "uniques": 2
-        },
-        {
-          "path": "/netascode/nac-branch/tree/main",
-          "title": "/tree/main",
-          "count": 2,
-          "uniques": 1
         },
         {
           "path": "/netascode/nac-branch/blob/main/data/templates-wan-connectivity.nac.yaml",
@@ -796,6 +804,18 @@
           "title": "/blob/main/docs/Device_Onboarding_Flow.md",
           "count": 1,
           "uniques": 1
+        },
+        {
+          "path": "/netascode/nac-branch/blob/main/docs/Readme.md",
+          "title": "/blob/main/docs/Readme.md",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/netascode/nac-branch/blob/main/docs/as_code_defintions.md",
+          "title": "/blob/main/docs/as_code_defintions.md",
+          "count": 1,
+          "uniques": 1
         }
       ],
       "referrers": [
@@ -821,27 +841,27 @@
         }
       ],
       "totals": {
-        "clones": 140,
-        "uniqueClonerDays": 98,
+        "clones": 145,
+        "uniqueClonerDays": 102,
         "peakDailyClones": 23,
         "peakDailyUniqueCloners": 7,
-        "views": 381,
-        "uniqueVisitorDays": 171,
+        "views": 383,
+        "uniqueVisitorDays": 173,
         "peakDailyViews": 43,
         "peakDailyUniqueVisitors": 15,
-        "daysTracked": 72,
+        "daysTracked": 74,
         "firstDay": "2026-07-15T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:53:56.734Z",
+        "polled_at": "2026-12-25T09:11:17.059Z",
         "views": {
-          "count": 63,
-          "uniques": 42
+          "count": 58,
+          "uniques": 41
         },
         "clones": {
-          "count": 57,
-          "uniques": 35
+          "count": 38,
+          "uniques": 31
         }
       }
     },
@@ -850,7 +870,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:53:57.010Z",
+      "lastUpdated": "2026-12-25T09:11:17.263Z",
       "clones": [
         {
           "timestamp": "2026-07-14T00:00:00Z",
@@ -1186,6 +1206,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 344,
           "uniques": 141
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 1025,
+          "uniques": 155
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 209,
+          "uniques": 129
         }
       ],
       "views": [
@@ -1523,99 +1553,109 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 24,
           "uniques": 12
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 192,
+          "uniques": 15
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 18,
+          "uniques": 11
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/terraform-aci-nac-aci",
           "title": "Overview",
-          "count": 114,
+          "count": 140,
           "uniques": 54
         },
         {
           "path": "/netascode/terraform-aci-nac-aci/issues",
           "title": "/issues",
-          "count": 46,
-          "uniques": 8
+          "count": 61,
+          "uniques": 10
         },
         {
           "path": "/netascode/terraform-aci-nac-aci/tags",
           "title": "/tags",
-          "count": 36,
-          "uniques": 6
+          "count": 49,
+          "uniques": 8
         },
         {
           "path": "/netascode/terraform-aci-nac-aci/pulls",
           "title": "/pulls",
-          "count": 35,
-          "uniques": 12
+          "count": 44,
+          "uniques": 13
+        },
+        {
+          "path": "/netascode/terraform-aci-nac-aci/issues/468",
+          "title": "/issues/468",
+          "count": 24,
+          "uniques": 6
         },
         {
           "path": "/netascode/terraform-aci-nac-aci/blob/main/defaults/defaults.yaml",
           "title": "/blob/main/defaults/defaults.yaml",
-          "count": 24,
+          "count": 23,
           "uniques": 7
         },
         {
           "path": "/netascode/terraform-aci-nac-aci/issues/451",
           "title": "/issues/451",
-          "count": 19,
+          "count": 20,
           "uniques": 5
         },
         {
-          "path": "/netascode/terraform-aci-nac-aci/tree/main/nac",
-          "title": "/tree/main/nac",
-          "count": 13,
-          "uniques": 6
+          "path": "/netascode/terraform-aci-nac-aci/tree/4c17b02abba1b257768bf8193d0dff7e6190c04d",
+          "title": "/tree/4c17b02abba1b257768bf8193d0dff7e6190c04d",
+          "count": 17,
+          "uniques": 3
         },
         {
           "path": "/netascode/terraform-aci-nac-aci/blob/main/nac/schema.yaml",
           "title": "/blob/main/nac/schema.yaml",
-          "count": 12,
+          "count": 14,
           "uniques": 8
         },
         {
-          "path": "/netascode/terraform-aci-nac-aci/tree/main/modules",
-          "title": "/tree/main/modules",
-          "count": 11,
-          "uniques": 8
-        },
-        {
-          "path": "/netascode/terraform-aci-nac-aci/tree/main",
-          "title": "/tree/main",
-          "count": 10,
-          "uniques": 5
+          "path": "/netascode/terraform-aci-nac-aci/tree/main/nac",
+          "title": "/tree/main/nac",
+          "count": 14,
+          "uniques": 6
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 42,
+          "count": 40,
           "uniques": 18
         },
         {
           "referrer": "Google",
-          "count": 7,
-          "uniques": 6
-        },
-        {
-          "referrer": "teams.public.onecdn.static.microsoft",
           "count": 5,
           "uniques": 4
         },
         {
-          "referrer": "ciscolive.com",
-          "count": 4,
-          "uniques": 1
-        },
-        {
           "referrer": "netascode.cisco.com",
-          "count": 3,
-          "uniques": 2
+          "count": 4,
+          "uniques": 3
         },
         {
-          "referrer": "wwwin-github.cisco.com",
+          "referrer": "ntteast-nejihon.atlassian.net",
           "count": 3,
+          "uniques": 3
+        },
+        {
+          "referrer": "teams.public.onecdn.static.microsoft",
+          "count": 3,
+          "uniques": 3
+        },
+        {
+          "referrer": "ciscolive.com",
+          "count": 2,
           "uniques": 1
         },
         {
@@ -1640,27 +1680,27 @@
         }
       ],
       "totals": {
-        "clones": 26734,
-        "uniqueClonerDays": 4054,
+        "clones": 27968,
+        "uniqueClonerDays": 4338,
         "peakDailyClones": 1741,
         "peakDailyUniqueCloners": 161,
-        "views": 3292,
-        "uniqueVisitorDays": 875,
-        "peakDailyViews": 160,
+        "views": 3502,
+        "uniqueVisitorDays": 901,
+        "peakDailyViews": 192,
         "peakDailyUniqueVisitors": 29,
-        "daysTracked": 67,
+        "daysTracked": 69,
         "firstDay": "2026-07-14T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:53:57.010Z",
+        "polled_at": "2026-12-25T09:11:17.262Z",
         "views": {
-          "count": 620,
-          "uniques": 141
+          "count": 763,
+          "uniques": 144
         },
         "clones": {
-          "count": 6057,
-          "uniques": 1214
+          "count": 5712,
+          "uniques": 1262
         }
       }
     },
@@ -1669,7 +1709,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-24T08:59:08.177Z",
+      "lastUpdated": "2026-12-25T09:11:17.447Z",
       "clones": [
         {
           "timestamp": "2026-07-15T00:00:00Z",
@@ -2000,6 +2040,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 42,
           "uniques": 13
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 27,
+          "uniques": 9
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 22,
+          "uniques": 9
         }
       ],
       "views": [
@@ -2332,20 +2382,24 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 1,
+          "uniques": 1
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/terraform-fmc-nac-fmc",
           "title": "Overview",
-          "count": 19,
-          "uniques": 10
-        },
-        {
-          "path": "/netascode/terraform-fmc-nac-fmc/pulls",
-          "title": "/pulls",
-          "count": 4,
-          "uniques": 4
+          "count": 15,
+          "uniques": 7
         },
         {
           "path": "/netascode/terraform-fmc-nac-fmc/blob/main/nac/manifest.yaml",
@@ -2360,20 +2414,14 @@
           "uniques": 1
         },
         {
-          "path": "/netascode/terraform-fmc-nac-fmc/commits/main",
-          "title": "/commits/main",
+          "path": "/netascode/terraform-fmc-nac-fmc/pulls",
+          "title": "/pulls",
           "count": 3,
-          "uniques": 2
+          "uniques": 3
         },
         {
           "path": "/netascode/terraform-fmc-nac-fmc/issues",
           "title": "/issues",
-          "count": 3,
-          "uniques": 2
-        },
-        {
-          "path": "/netascode/terraform-fmc-nac-fmc/blob/main/fmc_devices_resolved.tf",
-          "title": "/blob/main/fmc_devices_resolved.tf",
           "count": 2,
           "uniques": 2
         },
@@ -2394,16 +2442,23 @@
           "title": "/actions/runs/50756812222/job/156626298112",
           "count": 2,
           "uniques": 1
+        },
+        {
+          "path": "/netascode/terraform-fmc-nac-fmc/commit/8f7a31c0510d718fb68d9da5edf2a664a40bbbea",
+          "title": "/commit/8f7a31c0510d718fb68d9da5edf2a664a40bbbea",
+          "count": 2,
+          "uniques": 1
+        },
+        {
+          "path": "/netascode/terraform-fmc-nac-fmc/commits/main",
+          "title": "/commits/main",
+          "count": 2,
+          "uniques": 1
         }
       ],
       "referrers": [
         {
           "referrer": "Google",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "referrer": "github.com",
           "count": 1,
           "uniques": 1
         },
@@ -2414,27 +2469,27 @@
         }
       ],
       "totals": {
-        "clones": 2094,
-        "uniqueClonerDays": 497,
+        "clones": 2143,
+        "uniqueClonerDays": 515,
         "peakDailyClones": 133,
         "peakDailyUniqueCloners": 26,
-        "views": 291,
-        "uniqueVisitorDays": 100,
+        "views": 292,
+        "uniqueVisitorDays": 101,
         "peakDailyViews": 29,
         "peakDailyUniqueVisitors": 6,
-        "daysTracked": 66,
+        "daysTracked": 68,
         "firstDay": "2026-07-15T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-24T08:59:08.176Z",
+        "polled_at": "2026-12-25T09:11:17.446Z",
         "views": {
-          "count": 61,
-          "uniques": 19
+          "count": 47,
+          "uniques": 15
         },
         "clones": {
-          "count": 359,
-          "uniques": 67
+          "count": 367,
+          "uniques": 69
         }
       }
     },
@@ -2443,7 +2498,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:53:57.395Z",
+      "lastUpdated": "2026-12-25T09:11:17.661Z",
       "clones": [
         {
           "timestamp": "2026-07-15T00:00:00Z",
@@ -2803,6 +2858,16 @@
         {
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 97,
+          "uniques": 42
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 49,
+          "uniques": 35
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 48,
           "uniques": 42
         }
       ],
@@ -3166,26 +3231,36 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 15,
           "uniques": 6
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 52,
+          "uniques": 11
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/terraform-meraki-nac-meraki",
           "title": "Overview",
-          "count": 37,
-          "uniques": 16
+          "count": 42,
+          "uniques": 17
         },
         {
           "path": "/netascode/terraform-meraki-nac-meraki/pulls",
           "title": "/pulls",
-          "count": 26,
-          "uniques": 3
+          "count": 32,
+          "uniques": 6
         },
         {
           "path": "/netascode/terraform-meraki-nac-meraki/issues",
           "title": "/issues",
-          "count": 19,
-          "uniques": 7
+          "count": 18,
+          "uniques": 9
         },
         {
           "path": "/netascode/terraform-meraki-nac-meraki/pull/248",
@@ -3194,26 +3269,32 @@
           "uniques": 1
         },
         {
-          "path": "/netascode/terraform-meraki-nac-meraki/issues/245",
-          "title": "/issues/245",
-          "count": 6,
-          "uniques": 2
-        },
-        {
-          "path": "/netascode/terraform-meraki-nac-meraki/releases/tag/v0.13.0",
-          "title": "/releases/tag/v0.13.0",
-          "count": 6,
+          "path": "/netascode/terraform-meraki-nac-meraki/pull/250",
+          "title": "/pull/250",
+          "count": 7,
           "uniques": 1
         },
         {
           "path": "/netascode/terraform-meraki-nac-meraki/pull/247",
           "title": "/pull/247",
-          "count": 5,
-          "uniques": 3
+          "count": 6,
+          "uniques": 4
         },
         {
-          "path": "/netascode/terraform-meraki-nac-meraki/blob/main/CHANGELOG.md",
-          "title": "/blob/main/CHANGELOG.md",
+          "path": "/netascode/terraform-meraki-nac-meraki/issues/245",
+          "title": "/issues/245",
+          "count": 5,
+          "uniques": 2
+        },
+        {
+          "path": "/netascode/terraform-meraki-nac-meraki/releases/tag/v0.13.0",
+          "title": "/releases/tag/v0.13.0",
+          "count": 5,
+          "uniques": 1
+        },
+        {
+          "path": "/netascode/terraform-meraki-nac-meraki/tree/main/nac",
+          "title": "/tree/main/nac",
           "count": 4,
           "uniques": 4
         },
@@ -3222,24 +3303,18 @@
           "title": "/blob/main/modules/model/variables.tf",
           "count": 4,
           "uniques": 2
-        },
-        {
-          "path": "/netascode/terraform-meraki-nac-meraki/pull/246",
-          "title": "/pull/246",
-          "count": 4,
-          "uniques": 2
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 10,
-          "uniques": 8
+          "count": 14,
+          "uniques": 10
         },
         {
           "referrer": "Google",
-          "count": 4,
-          "uniques": 3
+          "count": 2,
+          "uniques": 2
         },
         {
           "referrer": "DuckDuckGo",
@@ -3253,27 +3328,27 @@
         }
       ],
       "totals": {
-        "clones": 14037,
-        "uniqueClonerDays": 4070,
+        "clones": 14134,
+        "uniqueClonerDays": 4147,
         "peakDailyClones": 1851,
         "peakDailyUniqueCloners": 441,
-        "views": 1055,
-        "uniqueVisitorDays": 258,
+        "views": 1109,
+        "uniqueVisitorDays": 271,
         "peakDailyViews": 109,
-        "peakDailyUniqueVisitors": 10,
-        "daysTracked": 72,
+        "peakDailyUniqueVisitors": 11,
+        "daysTracked": 74,
         "firstDay": "2026-07-15T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:53:57.395Z",
+        "polled_at": "2026-12-25T09:11:17.660Z",
         "views": {
-          "count": 190,
-          "uniques": 39
+          "count": 221,
+          "uniques": 47
         },
         "clones": {
-          "count": 3304,
-          "uniques": 664
+          "count": 2687,
+          "uniques": 599
         }
       }
     },
@@ -3282,7 +3357,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-24T08:59:08.568Z",
+      "lastUpdated": "2026-12-25T09:11:17.892Z",
       "clones": [
         {
           "timestamp": "2026-07-15T00:00:00Z",
@@ -3618,6 +3693,11 @@
           "timestamp": "2026-12-23T00:00:00Z",
           "count": 54,
           "uniques": 15
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 88,
+          "uniques": 23
         }
       ],
       "views": [
@@ -3955,14 +4035,19 @@
           "timestamp": "2026-12-23T00:00:00Z",
           "count": 1,
           "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/terraform-iosxe-nac-iosxe",
           "title": "Overview",
-          "count": 73,
-          "uniques": 39
+          "count": 70,
+          "uniques": 37
         },
         {
           "path": "/netascode/terraform-iosxe-nac-iosxe/pulls",
@@ -3979,14 +4064,14 @@
         {
           "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main",
           "title": "/tree/main",
-          "count": 7,
-          "uniques": 5
+          "count": 6,
+          "uniques": 4
         },
         {
           "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main/nac",
           "title": "/tree/main/nac",
-          "count": 6,
-          "uniques": 5
+          "count": 5,
+          "uniques": 4
         },
         {
           "path": "/netascode/terraform-iosxe-nac-iosxe/releases",
@@ -4022,13 +4107,13 @@
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 19,
-          "uniques": 13
+          "count": 17,
+          "uniques": 12
         },
         {
           "referrer": "netascode.cisco.com",
-          "count": 12,
-          "uniques": 8
+          "count": 11,
+          "uniques": 7
         },
         {
           "referrer": "Google",
@@ -4042,27 +4127,27 @@
         }
       ],
       "totals": {
-        "clones": 10638,
-        "uniqueClonerDays": 1579,
+        "clones": 10726,
+        "uniqueClonerDays": 1602,
         "peakDailyClones": 2516,
         "peakDailyUniqueCloners": 98,
         "views": 1722,
         "uniqueVisitorDays": 407,
         "peakDailyViews": 148,
         "peakDailyUniqueVisitors": 18,
-        "daysTracked": 67,
+        "daysTracked": 68,
         "firstDay": "2026-07-15T00:00:00Z",
-        "lastDay": "2026-12-23T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-24T08:59:08.568Z",
+        "polled_at": "2026-12-25T09:11:17.892Z",
         "views": {
-          "count": 214,
-          "uniques": 54
+          "count": 204,
+          "uniques": 51
         },
         "clones": {
-          "count": 6471,
-          "uniques": 473
+          "count": 6063,
+          "uniques": 456
         }
       }
     },
@@ -4071,7 +4156,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-24T08:59:08.757Z",
+      "lastUpdated": "2026-12-25T09:11:18.084Z",
       "clones": [
         {
           "timestamp": "2026-07-15T00:00:00Z",
@@ -4407,6 +4492,11 @@
           "timestamp": "2026-12-23T00:00:00Z",
           "count": 172,
           "uniques": 7
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 86,
+          "uniques": 11
         }
       ],
       "views": [
@@ -4744,20 +4834,25 @@
           "timestamp": "2026-12-23T00:00:00Z",
           "count": 5,
           "uniques": 3
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pulls",
           "title": "/pulls",
-          "count": 85,
+          "count": 82,
           "uniques": 6
         },
         {
           "path": "/netascode/terraform-catalystcenter-nac-catalystcenter",
           "title": "Overview",
-          "count": 82,
-          "uniques": 18
+          "count": 78,
+          "uniques": 16
         },
         {
           "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/224",
@@ -4774,7 +4869,7 @@
         {
           "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/222",
           "title": "/pull/222",
-          "count": 20,
+          "count": 19,
           "uniques": 2
         },
         {
@@ -4784,16 +4879,16 @@
           "uniques": 3
         },
         {
-          "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/220",
-          "title": "/pull/220",
-          "count": 13,
-          "uniques": 2
-        },
-        {
           "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/225",
           "title": "/pull/225",
           "count": 11,
           "uniques": 4
+        },
+        {
+          "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/220",
+          "title": "/pull/220",
+          "count": 11,
+          "uniques": 2
         },
         {
           "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/tree/main/nac",
@@ -4811,8 +4906,8 @@
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 22,
-          "uniques": 12
+          "count": 20,
+          "uniques": 10
         },
         {
           "referrer": "wwwin-github.cisco.com",
@@ -4836,26 +4931,26 @@
         }
       ],
       "totals": {
-        "clones": 7531,
-        "uniqueClonerDays": 1286,
+        "clones": 7617,
+        "uniqueClonerDays": 1297,
         "peakDailyClones": 404,
         "peakDailyUniqueCloners": 60,
         "views": 2289,
         "uniqueVisitorDays": 378,
         "peakDailyViews": 127,
         "peakDailyUniqueVisitors": 14,
-        "daysTracked": 67,
+        "daysTracked": 68,
         "firstDay": "2026-07-15T00:00:00Z",
-        "lastDay": "2026-12-23T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-24T08:59:08.757Z",
+        "polled_at": "2026-12-25T09:11:18.084Z",
         "views": {
-          "count": 471,
-          "uniques": 26
+          "count": 455,
+          "uniques": 24
         },
         "clones": {
-          "count": 1797,
+          "count": 1742,
           "uniques": 180
         }
       }
@@ -4865,7 +4960,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:53:57.956Z",
+      "lastUpdated": "2026-12-25T09:11:18.272Z",
       "clones": [
         {
           "timestamp": "2026-07-27T00:00:00Z",
@@ -5136,6 +5231,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 34,
           "uniques": 15
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 51,
+          "uniques": 32
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 40,
+          "uniques": 26
         }
       ],
       "views": [
@@ -5408,26 +5513,30 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 17,
           "uniques": 5
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 3,
+          "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 4,
+          "uniques": 2
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/terraform-nxos-nac-nxos",
           "title": "Overview",
-          "count": 58,
-          "uniques": 33
+          "count": 49,
+          "uniques": 27
         },
         {
           "path": "/netascode/terraform-nxos-nac-nxos/tree/main/nac",
           "title": "/tree/main/nac",
-          "count": 15,
-          "uniques": 8
-        },
-        {
-          "path": "/netascode/terraform-nxos-nac-nxos/issues",
-          "title": "/issues",
           "count": 12,
-          "uniques": 8
+          "uniques": 7
         },
         {
           "path": "/netascode/terraform-nxos-nac-nxos/blob/main/nac/schema.yaml",
@@ -5436,21 +5545,9 @@
           "uniques": 5
         },
         {
-          "path": "/netascode/terraform-nxos-nac-nxos/blob/main/nac/manifest.yaml",
-          "title": "/blob/main/nac/manifest.yaml",
-          "count": 6,
-          "uniques": 3
-        },
-        {
-          "path": "/netascode/terraform-nxos-nac-nxos/tree/main/nac/tests/templates",
-          "title": "/tree/main/nac/tests/templates",
-          "count": 6,
-          "uniques": 1
-        },
-        {
-          "path": "/netascode/terraform-nxos-nac-nxos/issues/192",
-          "title": "/issues/192",
-          "count": 5,
+          "path": "/netascode/terraform-nxos-nac-nxos/issues",
+          "title": "/issues",
+          "count": 7,
           "uniques": 5
         },
         {
@@ -5460,57 +5557,75 @@
           "uniques": 4
         },
         {
-          "path": "/netascode/terraform-nxos-nac-nxos/tree/main",
-          "title": "/tree/main",
+          "path": "/netascode/terraform-nxos-nac-nxos/issues/193",
+          "title": "/issues/193",
           "count": 5,
+          "uniques": 2
+        },
+        {
+          "path": "/netascode/terraform-nxos-nac-nxos/issues/192",
+          "title": "/issues/192",
+          "count": 4,
           "uniques": 4
         },
         {
-          "path": "/netascode/terraform-nxos-nac-nxos/tree/main/nac/rules",
-          "title": "/tree/main/nac/rules",
+          "path": "/netascode/terraform-nxos-nac-nxos/blob/main/nac/manifest.yaml",
+          "title": "/blob/main/nac/manifest.yaml",
           "count": 4,
           "uniques": 3
+        },
+        {
+          "path": "/netascode/terraform-nxos-nac-nxos/tree/main",
+          "title": "/tree/main",
+          "count": 4,
+          "uniques": 3
+        },
+        {
+          "path": "/netascode/terraform-nxos-nac-nxos/tree/main/nac/tests/templates",
+          "title": "/tree/main/nac/tests/templates",
+          "count": 4,
+          "uniques": 1
         }
       ],
       "referrers": [
         {
-          "referrer": "Google",
-          "count": 11,
-          "uniques": 9
-        },
-        {
           "referrer": "netascode.cisco.com",
-          "count": 10,
+          "count": 13,
           "uniques": 4
         },
         {
+          "referrer": "Google",
+          "count": 9,
+          "uniques": 7
+        },
+        {
           "referrer": "github.com",
-          "count": 5,
-          "uniques": 5
+          "count": 4,
+          "uniques": 4
         }
       ],
       "totals": {
-        "clones": 2646,
-        "uniqueClonerDays": 825,
+        "clones": 2737,
+        "uniqueClonerDays": 883,
         "peakDailyClones": 262,
         "peakDailyUniqueCloners": 50,
-        "views": 731,
-        "uniqueVisitorDays": 224,
+        "views": 738,
+        "uniqueVisitorDays": 227,
         "peakDailyViews": 55,
         "peakDailyUniqueVisitors": 12,
-        "daysTracked": 54,
+        "daysTracked": 56,
         "firstDay": "2026-07-27T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:53:57.956Z",
+        "polled_at": "2026-12-25T09:11:18.272Z",
         "views": {
-          "count": 178,
-          "uniques": 45
+          "count": 146,
+          "uniques": 37
         },
         "clones": {
-          "count": 1091,
-          "uniques": 189
+          "count": 754,
+          "uniques": 175
         }
       }
     },
@@ -5519,7 +5634,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:53:58.132Z",
+      "lastUpdated": "2026-12-25T09:11:18.459Z",
       "clones": [
         {
           "timestamp": "2026-07-27T00:00:00Z",
@@ -5790,6 +5905,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 24,
           "uniques": 8
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 24,
+          "uniques": 8
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 62,
+          "uniques": 9
         }
       ],
       "views": [
@@ -6062,25 +6187,35 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 8,
+          "uniques": 3
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 1,
+          "uniques": 1
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/terraform-mso-nac-ndo/pulls",
           "title": "/pulls",
-          "count": 40,
+          "count": 36,
           "uniques": 3
         },
         {
           "path": "/netascode/terraform-mso-nac-ndo",
           "title": "Overview",
-          "count": 33,
-          "uniques": 8
+          "count": 31,
+          "uniques": 6
         },
         {
           "path": "/netascode/terraform-mso-nac-ndo/pull/98",
           "title": "/pull/98",
-          "count": 15,
+          "count": 12,
           "uniques": 3
         },
         {
@@ -6098,7 +6233,7 @@
         {
           "path": "/netascode/terraform-mso-nac-ndo/pull/101/changes",
           "title": "/pull/101/changes",
-          "count": 9,
+          "count": 8,
           "uniques": 2
         },
         {
@@ -6108,8 +6243,8 @@
           "uniques": 3
         },
         {
-          "path": "/netascode/terraform-mso-nac-ndo/pull/98/changes",
-          "title": "/pull/98/changes",
+          "path": "/netascode/terraform-mso-nac-ndo/tags",
+          "title": "/tags",
           "count": 5,
           "uniques": 2
         },
@@ -6129,12 +6264,7 @@
       "referrers": [
         {
           "referrer": "Google",
-          "count": 3,
-          "uniques": 2
-        },
-        {
-          "referrer": "Bing",
-          "count": 3,
+          "count": 2,
           "uniques": 1
         },
         {
@@ -6149,27 +6279,27 @@
         }
       ],
       "totals": {
-        "clones": 3642,
-        "uniqueClonerDays": 659,
+        "clones": 3728,
+        "uniqueClonerDays": 676,
         "peakDailyClones": 290,
         "peakDailyUniqueCloners": 48,
-        "views": 569,
-        "uniqueVisitorDays": 150,
+        "views": 578,
+        "uniqueVisitorDays": 154,
         "peakDailyViews": 45,
         "peakDailyUniqueVisitors": 7,
-        "daysTracked": 54,
+        "daysTracked": 56,
         "firstDay": "2026-07-27T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:53:58.132Z",
+        "polled_at": "2026-12-25T09:11:18.458Z",
         "views": {
-          "count": 178,
-          "uniques": 21
+          "count": 169,
+          "uniques": 20
         },
         "clones": {
-          "count": 1082,
-          "uniques": 160
+          "count": 879,
+          "uniques": 146
         }
       }
     },
@@ -6178,7 +6308,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:53:58.333Z",
+      "lastUpdated": "2026-12-25T09:11:18.661Z",
       "clones": [
         {
           "timestamp": "2026-07-27T00:00:00Z",
@@ -6449,6 +6579,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 62,
           "uniques": 17
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 64,
+          "uniques": 9
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 21,
+          "uniques": 13
         }
       ],
       "views": [
@@ -6721,20 +6861,24 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 17,
           "uniques": 6
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 3,
+          "uniques": 3
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 10,
+          "uniques": 2
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/terraform-sdwan-nac-sdwan",
           "title": "Overview",
-          "count": 72,
-          "uniques": 36
-        },
-        {
-          "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main/nac",
-          "title": "/tree/main/nac",
-          "count": 14,
-          "uniques": 11
+          "count": 60,
+          "uniques": 31
         },
         {
           "path": "/netascode/terraform-sdwan-nac-sdwan/tags",
@@ -6743,21 +6887,15 @@
           "uniques": 8
         },
         {
+          "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main/nac",
+          "title": "/tree/main/nac",
+          "count": 11,
+          "uniques": 8
+        },
+        {
           "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main",
           "title": "/tree/main",
           "count": 11,
-          "uniques": 4
-        },
-        {
-          "path": "/netascode/terraform-sdwan-nac-sdwan/blob/main/main.tf",
-          "title": "/blob/main/main.tf",
-          "count": 9,
-          "uniques": 4
-        },
-        {
-          "path": "/netascode/terraform-sdwan-nac-sdwan/releases",
-          "title": "/releases",
-          "count": 9,
           "uniques": 4
         },
         {
@@ -6773,38 +6911,45 @@
           "uniques": 4
         },
         {
+          "path": "/netascode/terraform-sdwan-nac-sdwan/pulls",
+          "title": "/pulls",
+          "count": 7,
+          "uniques": 5
+        },
+        {
+          "path": "/netascode/terraform-sdwan-nac-sdwan/releases",
+          "title": "/releases",
+          "count": 7,
+          "uniques": 3
+        },
+        {
           "path": "/netascode/terraform-sdwan-nac-sdwan/blob/main/sdwan_configuration_groups.tf",
           "title": "/blob/main/sdwan_configuration_groups.tf",
           "count": 7,
           "uniques": 2
         },
         {
-          "path": "/netascode/terraform-sdwan-nac-sdwan/blob/main/defaults/defaults.yaml",
-          "title": "/blob/main/defaults/defaults.yaml",
+          "path": "/netascode/terraform-sdwan-nac-sdwan/commit/f497cc773f268b2205aa80946200caac04cb9039",
+          "title": "/commit/f497cc773f268b2205aa80946200caac04cb9039",
           "count": 6,
-          "uniques": 6
+          "uniques": 2
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 29,
-          "uniques": 15
+          "count": 23,
+          "uniques": 10
         },
         {
           "referrer": "Google",
-          "count": 14,
-          "uniques": 8
+          "count": 9,
+          "uniques": 6
         },
         {
           "referrer": "netascode.cisco.com",
-          "count": 7,
-          "uniques": 5
-        },
-        {
-          "referrer": "developer.cisco.com",
-          "count": 2,
-          "uniques": 2
+          "count": 6,
+          "uniques": 4
         },
         {
           "referrer": "wwwin-github.cisco.com",
@@ -6812,38 +6957,33 @@
           "uniques": 2
         },
         {
-          "referrer": "circuit.cisco.com",
-          "count": 1,
-          "uniques": 1
-        },
-        {
-          "referrer": "ciscolive.com",
+          "referrer": "developer.cisco.com",
           "count": 1,
           "uniques": 1
         }
       ],
       "totals": {
-        "clones": 5028,
-        "uniqueClonerDays": 1272,
+        "clones": 5113,
+        "uniqueClonerDays": 1294,
         "peakDailyClones": 341,
         "peakDailyUniqueCloners": 113,
-        "views": 1400,
-        "uniqueVisitorDays": 354,
+        "views": 1413,
+        "uniqueVisitorDays": 359,
         "peakDailyViews": 108,
         "peakDailyUniqueVisitors": 17,
-        "daysTracked": 54,
+        "daysTracked": 56,
         "firstDay": "2026-07-27T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:53:58.333Z",
+        "polled_at": "2026-12-25T09:11:18.661Z",
         "views": {
-          "count": 295,
-          "uniques": 53
+          "count": 253,
+          "uniques": 47
         },
         "clones": {
-          "count": 1502,
-          "uniques": 143
+          "count": 1070,
+          "uniques": 123
         }
       }
     },
@@ -6852,7 +6992,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:53:58.520Z",
+      "lastUpdated": "2026-12-25T09:11:18.849Z",
       "clones": [
         {
           "timestamp": "2026-07-27T00:00:00Z",
@@ -7123,6 +7263,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 52,
           "uniques": 20
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 39,
+          "uniques": 11
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 20,
+          "uniques": 9
         }
       ],
       "views": [
@@ -7395,14 +7545,24 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 1,
           "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 1,
+          "uniques": 1
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/terraform-ise-nac-ise",
           "title": "Overview",
-          "count": 16,
-          "uniques": 8
+          "count": 13,
+          "uniques": 6
         },
         {
           "path": "/netascode/terraform-ise-nac-ise/pulls",
@@ -7411,16 +7571,10 @@
           "uniques": 3
         },
         {
-          "path": "/netascode/terraform-ise-nac-ise/tags",
-          "title": "/tags",
-          "count": 4,
-          "uniques": 2
-        },
-        {
-          "path": "/netascode/terraform-ise-nac-ise/tree/main/nac",
-          "title": "/tree/main/nac",
+          "path": "/netascode/terraform-ise-nac-ise/issues",
+          "title": "/issues",
           "count": 3,
-          "uniques": 3
+          "uniques": 2
         },
         {
           "path": "/netascode/terraform-ise-nac-ise/blob/main/ise_network_access.tf",
@@ -7435,14 +7589,14 @@
           "uniques": 2
         },
         {
-          "path": "/netascode/terraform-ise-nac-ise/blob/main/main.tf",
-          "title": "/blob/main/main.tf",
+          "path": "/netascode/terraform-ise-nac-ise/tree/main/nac",
+          "title": "/tree/main/nac",
           "count": 2,
-          "uniques": 1
+          "uniques": 2
         },
         {
-          "path": "/netascode/terraform-ise-nac-ise/issues",
-          "title": "/issues",
+          "path": "/netascode/terraform-ise-nac-ise/tags",
+          "title": "/tags",
           "count": 2,
           "uniques": 1
         },
@@ -7457,6 +7611,12 @@
           "title": "/blob/main/CHANGELOG.md",
           "count": 1,
           "uniques": 1
+        },
+        {
+          "path": "/netascode/terraform-ise-nac-ise/blob/main/nac/manifest.yaml",
+          "title": "/blob/main/nac/manifest.yaml",
+          "count": 1,
+          "uniques": 1
         }
       ],
       "referrers": [
@@ -7467,32 +7627,32 @@
         },
         {
           "referrer": "github.com",
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
         }
       ],
       "totals": {
-        "clones": 2108,
-        "uniqueClonerDays": 658,
+        "clones": 2167,
+        "uniqueClonerDays": 678,
         "peakDailyClones": 194,
         "peakDailyUniqueCloners": 35,
-        "views": 369,
-        "uniqueVisitorDays": 138,
+        "views": 370,
+        "uniqueVisitorDays": 139,
         "peakDailyViews": 39,
         "peakDailyUniqueVisitors": 7,
-        "daysTracked": 54,
+        "daysTracked": 56,
         "firstDay": "2026-07-27T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:53:58.520Z",
+        "polled_at": "2026-12-25T09:11:18.849Z",
         "views": {
-          "count": 50,
-          "uniques": 15
+          "count": 39,
+          "uniques": 14
         },
         "clones": {
-          "count": 762,
-          "uniques": 117
+          "count": 582,
+          "uniques": 111
         }
       }
     },
@@ -7501,7 +7661,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:53:58.678Z",
+      "lastUpdated": "2026-12-25T09:11:19.042Z",
       "clones": [
         {
           "timestamp": "2026-07-29T00:00:00Z",
@@ -7762,6 +7922,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 9,
           "uniques": 5
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 13,
+          "uniques": 6
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 18,
+          "uniques": 10
         }
       ],
       "views": [
@@ -8024,20 +8194,48 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 13,
           "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 32,
+          "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 2,
+          "uniques": 1
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/terraform-intersight-nac-compute",
           "title": "Overview",
-          "count": 13,
-          "uniques": 4
+          "count": 16,
+          "uniques": 5
+        },
+        {
+          "path": "/netascode/terraform-intersight-nac-compute/issues",
+          "title": "/issues",
+          "count": 12,
+          "uniques": 3
         },
         {
           "path": "/netascode/terraform-intersight-nac-compute/pulls",
           "title": "/pulls",
+          "count": 7,
+          "uniques": 4
+        },
+        {
+          "path": "/netascode/terraform-intersight-nac-compute/issues/82",
+          "title": "/issues/82",
           "count": 4,
-          "uniques": 2
+          "uniques": 1
+        },
+        {
+          "path": "/netascode/terraform-intersight-nac-compute/pull/81",
+          "title": "/pull/81",
+          "count": 3,
+          "uniques": 3
         },
         {
           "path": "/netascode/terraform-intersight-nac-compute/pull/79",
@@ -8046,26 +8244,8 @@
           "uniques": 1
         },
         {
-          "path": "/netascode/terraform-intersight-nac-compute/pull/81",
-          "title": "/pull/81",
-          "count": 2,
-          "uniques": 2
-        },
-        {
           "path": "/netascode/terraform-intersight-nac-compute/actions",
           "title": "/actions",
-          "count": 2,
-          "uniques": 1
-        },
-        {
-          "path": "/netascode/terraform-intersight-nac-compute/branches",
-          "title": "/branches",
-          "count": 2,
-          "uniques": 1
-        },
-        {
-          "path": "/netascode/terraform-intersight-nac-compute/commits/main",
-          "title": "/commits/main",
           "count": 2,
           "uniques": 1
         },
@@ -8076,47 +8256,52 @@
           "uniques": 1
         },
         {
-          "path": "/netascode/terraform-intersight-nac-compute/pull/79/changes",
-          "title": "/pull/79/changes",
+          "path": "/netascode/terraform-intersight-nac-compute/issues/83",
+          "title": "/issues/83",
           "count": 2,
           "uniques": 1
         },
         {
-          "path": "/netascode/terraform-intersight-nac-compute/actions/runs/50317058524",
-          "title": "/actions/runs/50317058524",
-          "count": 1,
+          "path": "/netascode/terraform-intersight-nac-compute/issues/new",
+          "title": "/issues/new",
+          "count": 2,
           "uniques": 1
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 7,
+          "count": 6,
           "uniques": 3
+        },
+        {
+          "referrer": "netascode.cisco.com",
+          "count": 1,
+          "uniques": 1
         }
       ],
       "totals": {
-        "clones": 919,
-        "uniqueClonerDays": 383,
+        "clones": 950,
+        "uniqueClonerDays": 399,
         "peakDailyClones": 104,
         "peakDailyUniqueCloners": 34,
-        "views": 555,
-        "uniqueVisitorDays": 47,
+        "views": 589,
+        "uniqueVisitorDays": 50,
         "peakDailyViews": 119,
         "peakDailyUniqueVisitors": 4,
-        "daysTracked": 52,
+        "daysTracked": 54,
         "firstDay": "2026-07-29T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:53:58.678Z",
+        "polled_at": "2026-12-25T09:11:19.042Z",
         "views": {
-          "count": 43,
-          "uniques": 6
+          "count": 69,
+          "uniques": 7
         },
         "clones": {
-          "count": 174,
-          "uniques": 49
+          "count": 192,
+          "uniques": 57
         }
       }
     },
@@ -8125,7 +8310,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:53:58.833Z",
+      "lastUpdated": "2026-12-25T09:11:19.256Z",
       "clones": [
         {
           "timestamp": "2026-07-29T00:00:00Z",
@@ -8386,6 +8571,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 13,
           "uniques": 8
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 11,
+          "uniques": 8
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 16,
+          "uniques": 9
         }
       ],
       "views": [
@@ -8648,14 +8843,24 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 5,
           "uniques": 4
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 3,
+          "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 7,
+          "uniques": 4
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/nac-collector",
           "title": "Overview",
-          "count": 55,
-          "uniques": 41
+          "count": 50,
+          "uniques": 36
         },
         {
           "path": "/netascode/nac-collector/pulls",
@@ -8672,8 +8877,8 @@
         {
           "path": "/netascode/nac-collector/issues",
           "title": "/issues",
-          "count": 7,
-          "uniques": 4
+          "count": 8,
+          "uniques": 5
         },
         {
           "path": "/netascode/nac-collector/pull/347",
@@ -8682,80 +8887,75 @@
           "uniques": 2
         },
         {
+          "path": "/netascode/nac-collector/issues/343",
+          "title": "/issues/343",
+          "count": 7,
+          "uniques": 1
+        },
+        {
           "path": "/netascode/nac-collector/pull/253",
           "title": "/pull/253",
           "count": 5,
           "uniques": 2
         },
         {
-          "path": "/netascode/nac-collector/blob/main/nac_collector/resources/endpoints/catalystcenter.yaml",
-          "title": "/blob/main/nac_collector/resources/endpoints/catalystcenter.yaml",
-          "count": 5,
-          "uniques": 1
+          "path": "/netascode/nac-collector/blob/main/README.md",
+          "title": "/blob/main/README.md",
+          "count": 4,
+          "uniques": 4
         },
         {
-          "path": "/netascode/nac-collector/issues/343",
-          "title": "/issues/343",
-          "count": 5,
-          "uniques": 1
+          "path": "/netascode/nac-collector/pull/347/changes",
+          "title": "/pull/347/changes",
+          "count": 3,
+          "uniques": 2
         },
         {
           "path": "/netascode/nac-collector/tree/main/nac_collector",
           "title": "/tree/main/nac_collector",
-          "count": 4,
-          "uniques": 3
-        },
-        {
-          "path": "/netascode/nac-collector/blob/main/README.md",
-          "title": "/blob/main/README.md",
           "count": 3,
-          "uniques": 3
+          "uniques": 2
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 17,
-          "uniques": 11
+          "count": 16,
+          "uniques": 10
         },
         {
           "referrer": "Google",
-          "count": 9,
-          "uniques": 7
+          "count": 12,
+          "uniques": 8
         },
         {
           "referrer": "netascode.cisco.com",
-          "count": 3,
-          "uniques": 2
-        },
-        {
-          "referrer": "teams.public.onecdn.static.microsoft",
-          "count": 1,
+          "count": 2,
           "uniques": 1
         }
       ],
       "totals": {
-        "clones": 1825,
-        "uniqueClonerDays": 556,
+        "clones": 1852,
+        "uniqueClonerDays": 573,
         "peakDailyClones": 395,
         "peakDailyUniqueCloners": 39,
-        "views": 1270,
-        "uniqueVisitorDays": 381,
+        "views": 1280,
+        "uniqueVisitorDays": 387,
         "peakDailyViews": 124,
         "peakDailyUniqueVisitors": 16,
-        "daysTracked": 52,
+        "daysTracked": 54,
         "firstDay": "2026-07-29T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:53:58.833Z",
+        "polled_at": "2026-12-25T09:11:19.256Z",
         "views": {
-          "count": 147,
-          "uniques": 54
+          "count": 138,
+          "uniques": 49
         },
         "clones": {
-          "count": 698,
-          "uniques": 122
+          "count": 275,
+          "uniques": 111
         }
       }
     },
@@ -8764,7 +8964,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:53:59.042Z",
+      "lastUpdated": "2026-12-25T09:11:19.429Z",
       "clones": [
         {
           "timestamp": "2026-07-29T00:00:00Z",
@@ -9025,6 +9225,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 44,
           "uniques": 8
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 15,
+          "uniques": 11
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 12,
+          "uniques": 7
         }
       ],
       "views": [
@@ -9287,38 +9497,42 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 35,
           "uniques": 13
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 6,
+          "uniques": 6
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 11,
+          "uniques": 8
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/ansible-dc-vxlan",
           "title": "Overview",
-          "count": 149,
-          "uniques": 54
+          "count": 129,
+          "uniques": 47
         },
         {
           "path": "/netascode/ansible-dc-vxlan/pulls",
           "title": "/pulls",
-          "count": 88,
-          "uniques": 12
+          "count": 81,
+          "uniques": 10
         },
         {
           "path": "/netascode/ansible-dc-vxlan/pull/901",
           "title": "/pull/901",
-          "count": 65,
-          "uniques": 10
+          "count": 59,
+          "uniques": 8
         },
         {
           "path": "/netascode/ansible-dc-vxlan/issues",
           "title": "/issues",
           "count": 55,
           "uniques": 13
-        },
-        {
-          "path": "/netascode/ansible-dc-vxlan/pull/917",
-          "title": "/pull/917",
-          "count": 17,
-          "uniques": 6
         },
         {
           "path": "/netascode/ansible-dc-vxlan/pull/920",
@@ -9333,10 +9547,10 @@
           "uniques": 13
         },
         {
-          "path": "/netascode/ansible-dc-vxlan/tree/develop",
-          "title": "/tree/develop",
+          "path": "/netascode/ansible-dc-vxlan/pull/917",
+          "title": "/pull/917",
           "count": 13,
-          "uniques": 8
+          "uniques": 5
         },
         {
           "path": "/netascode/ansible-dc-vxlan/releases/tag/0.10.0",
@@ -9345,36 +9559,42 @@
           "uniques": 6
         },
         {
-          "path": "/netascode/ansible-dc-vxlan/tree/develop/docs",
-          "title": "/tree/develop/docs",
+          "path": "/netascode/ansible-dc-vxlan/tree/develop",
+          "title": "/tree/develop",
           "count": 11,
-          "uniques": 6
+          "uniques": 8
+        },
+        {
+          "path": "/netascode/ansible-dc-vxlan/tags",
+          "title": "/tags",
+          "count": 11,
+          "uniques": 5
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 32,
-          "uniques": 18
-        },
-        {
-          "referrer": "Google",
-          "count": 28,
-          "uniques": 11
+          "count": 27,
+          "uniques": 16
         },
         {
           "referrer": "wwwin-github.cisco.com",
-          "count": 26,
+          "count": 25,
           "uniques": 5
         },
         {
+          "referrer": "Google",
+          "count": 20,
+          "uniques": 9
+        },
+        {
           "referrer": "netascode.cisco.com",
-          "count": 23,
-          "uniques": 18
+          "count": 19,
+          "uniques": 13
         },
         {
           "referrer": "developer.cisco.com",
-          "count": 7,
+          "count": 5,
           "uniques": 3
         },
         {
@@ -9399,27 +9619,27 @@
         }
       ],
       "totals": {
-        "clones": 4356,
-        "uniqueClonerDays": 1093,
+        "clones": 4383,
+        "uniqueClonerDays": 1111,
         "peakDailyClones": 414,
         "peakDailyUniqueCloners": 142,
-        "views": 4826,
-        "uniqueVisitorDays": 919,
+        "views": 4843,
+        "uniqueVisitorDays": 933,
         "peakDailyViews": 341,
         "peakDailyUniqueVisitors": 40,
-        "daysTracked": 52,
+        "daysTracked": 54,
         "firstDay": "2026-07-29T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:53:59.042Z",
+        "polled_at": "2026-12-25T09:11:19.429Z",
         "views": {
-          "count": 957,
-          "uniques": 149
+          "count": 850,
+          "uniques": 140
         },
         "clones": {
-          "count": 931,
-          "uniques": 224
+          "count": 736,
+          "uniques": 203
         }
       }
     },
@@ -9428,7 +9648,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-24T08:59:10.420Z",
+      "lastUpdated": "2026-12-25T09:11:19.634Z",
       "clones": [
         {
           "timestamp": "2026-07-29T00:00:00Z",
@@ -9694,6 +9914,11 @@
           "timestamp": "2026-12-23T00:00:00Z",
           "count": 9,
           "uniques": 5
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 15,
+          "uniques": 11
         }
       ],
       "views": [
@@ -9961,25 +10186,24 @@
           "timestamp": "2026-12-23T00:00:00Z",
           "count": 7,
           "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 9,
+          "uniques": 2
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/terraform-iosxr-nac-iosxr",
           "title": "Overview",
-          "count": 37,
-          "uniques": 13
+          "count": 39,
+          "uniques": 10
         },
         {
           "path": "/netascode/terraform-iosxr-nac-iosxr/pulls",
           "title": "/pulls",
-          "count": 5,
-          "uniques": 2
-        },
-        {
-          "path": "/netascode/terraform-iosxr-nac-iosxr/pull/215",
-          "title": "/pull/215",
-          "count": 3,
+          "count": 4,
           "uniques": 2
         },
         {
@@ -9995,32 +10219,38 @@
           "uniques": 1
         },
         {
-          "path": "/netascode/terraform-iosxr-nac-iosxr/pull/182",
-          "title": "/pull/182",
+          "path": "/netascode/terraform-iosxr-nac-iosxr/pull/215",
+          "title": "/pull/215",
           "count": 2,
           "uniques": 1
         },
         {
-          "path": "/netascode/terraform-iosxr-nac-iosxr/actions/runs/23719172590/job/69091178812",
-          "title": "/actions/runs/23719172590/job/69091178812",
+          "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_router_bgp_address_family.tf",
+          "title": "/blob/main/iosxr_router_bgp_address_family.tf",
           "count": 1,
           "uniques": 1
         },
         {
-          "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_lacp.tf",
-          "title": "/blob/main/iosxr_lacp.tf",
+          "path": "/netascode/terraform-iosxr-nac-iosxr/branches",
+          "title": "/branches",
           "count": 1,
           "uniques": 1
         },
         {
-          "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_lldp.tf",
-          "title": "/blob/main/iosxr_lldp.tf",
+          "path": "/netascode/terraform-iosxr-nac-iosxr/commits/main/README.md",
+          "title": "/commits/main/README.md",
           "count": 1,
           "uniques": 1
         },
         {
-          "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_router_bgp.tf",
-          "title": "/blob/main/iosxr_router_bgp.tf",
+          "path": "/netascode/terraform-iosxr-nac-iosxr/pull/218",
+          "title": "/pull/218",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "path": "/netascode/terraform-iosxr-nac-iosxr/pull/218/changes",
+          "title": "/pull/218/changes",
           "count": 1,
           "uniques": 1
         }
@@ -10028,8 +10258,8 @@
       "referrers": [
         {
           "referrer": "wwwin-github.cisco.com",
-          "count": 7,
-          "uniques": 2
+          "count": 6,
+          "uniques": 1
         },
         {
           "referrer": "netascode.cisco.com",
@@ -10038,8 +10268,8 @@
         },
         {
           "referrer": "Google",
-          "count": 2,
-          "uniques": 2
+          "count": 1,
+          "uniques": 1
         },
         {
           "referrer": "github.com",
@@ -10048,27 +10278,27 @@
         }
       ],
       "totals": {
-        "clones": 974,
-        "uniqueClonerDays": 523,
+        "clones": 989,
+        "uniqueClonerDays": 534,
         "peakDailyClones": 97,
         "peakDailyUniqueCloners": 39,
-        "views": 935,
-        "uniqueVisitorDays": 182,
+        "views": 944,
+        "uniqueVisitorDays": 184,
         "peakDailyViews": 95,
         "peakDailyUniqueVisitors": 10,
-        "daysTracked": 53,
+        "daysTracked": 54,
         "firstDay": "2026-07-29T00:00:00Z",
-        "lastDay": "2026-12-23T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-24T08:59:10.419Z",
+        "polled_at": "2026-12-25T09:11:19.634Z",
         "views": {
-          "count": 59,
-          "uniques": 15
+          "count": 55,
+          "uniques": 13
         },
         "clones": {
-          "count": 105,
-          "uniques": 38
+          "count": 113,
+          "uniques": 44
         }
       }
     },
@@ -10077,7 +10307,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-24T08:59:10.618Z",
+      "lastUpdated": "2026-12-25T09:11:19.821Z",
       "clones": [
         {
           "timestamp": "2026-07-29T00:00:00Z",
@@ -10343,6 +10573,11 @@
           "timestamp": "2026-12-23T00:00:00Z",
           "count": 11,
           "uniques": 9
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 113,
+          "uniques": 19
         }
       ],
       "views": [
@@ -10610,6 +10845,11 @@
           "timestamp": "2026-12-23T00:00:00Z",
           "count": 1,
           "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 4,
+          "uniques": 3
         }
       ],
       "popularPaths": [
@@ -10632,6 +10872,12 @@
           "uniques": 2
         },
         {
+          "path": "/netascode/nac-test/tags",
+          "title": "/tags",
+          "count": 3,
+          "uniques": 3
+        },
+        {
           "path": "/netascode/nac-test/blob/main/pyproject.toml",
           "title": "/blob/main/pyproject.toml",
           "count": 2,
@@ -10644,20 +10890,8 @@
           "uniques": 2
         },
         {
-          "path": "/netascode/nac-test/tags",
-          "title": "/tags",
-          "count": 2,
-          "uniques": 2
-        },
-        {
           "path": "/netascode/nac-test/tree/main/dev-docs",
           "title": "/tree/main/dev-docs",
-          "count": 2,
-          "uniques": 2
-        },
-        {
-          "path": "/netascode/nac-test/tree/main/tests",
-          "title": "/tree/main/tests",
           "count": 2,
           "uniques": 2
         },
@@ -10672,13 +10906,19 @@
           "title": "/tree/main",
           "count": 2,
           "uniques": 1
+        },
+        {
+          "path": "/netascode/nac-test/tree/main/nac_test",
+          "title": "/tree/main/nac_test",
+          "count": 2,
+          "uniques": 1
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 16,
-          "uniques": 9
+          "count": 15,
+          "uniques": 8
         },
         {
           "referrer": "Google",
@@ -10702,27 +10942,27 @@
         }
       ],
       "totals": {
-        "clones": 3226,
-        "uniqueClonerDays": 769,
+        "clones": 3339,
+        "uniqueClonerDays": 788,
         "peakDailyClones": 371,
         "peakDailyUniqueCloners": 130,
-        "views": 796,
-        "uniqueVisitorDays": 279,
+        "views": 800,
+        "uniqueVisitorDays": 282,
         "peakDailyViews": 85,
         "peakDailyUniqueVisitors": 13,
-        "daysTracked": 53,
+        "daysTracked": 54,
         "firstDay": "2026-07-29T00:00:00Z",
-        "lastDay": "2026-12-23T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-24T08:59:10.617Z",
+        "polled_at": "2026-12-25T09:11:19.821Z",
         "views": {
-          "count": 99,
-          "uniques": 57
+          "count": 101,
+          "uniques": 59
         },
         "clones": {
-          "count": 187,
-          "uniques": 123
+          "count": 292,
+          "uniques": 136
         }
       }
     },
@@ -11385,7 +11625,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:53:59.761Z",
+      "lastUpdated": "2026-12-25T09:11:20.177Z",
       "clones": [
         {
           "timestamp": "2026-07-29T00:00:00Z",
@@ -11646,6 +11886,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 4,
           "uniques": 3
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 2,
+          "uniques": 1
         }
       ],
       "views": [
@@ -11908,31 +12158,35 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 14,
           "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 1,
+          "uniques": 1
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/nac-sdwan-example/tree/main/data",
           "title": "/tree/main/data",
-          "count": 26,
+          "count": 21,
           "uniques": 7
         },
         {
           "path": "/netascode/nac-sdwan-example",
           "title": "Overview",
-          "count": 23,
-          "uniques": 12
+          "count": 19,
+          "uniques": 10
         },
         {
           "path": "/netascode/nac-sdwan-example/blob/main/data/centralized_policies.nac.yaml",
           "title": "/blob/main/data/centralized_policies.nac.yaml",
           "count": 11,
-          "uniques": 2
-        },
-        {
-          "path": "/netascode/nac-sdwan-example/tree/main",
-          "title": "/tree/main",
-          "count": 9,
           "uniques": 2
         },
         {
@@ -11942,22 +12196,28 @@
           "uniques": 3
         },
         {
+          "path": "/netascode/nac-sdwan-example/tree/main",
+          "title": "/tree/main",
+          "count": 8,
+          "uniques": 2
+        },
+        {
           "path": "/netascode/nac-sdwan-example/blob/main/data/localized_policies.nac.yaml",
           "title": "/blob/main/data/localized_policies.nac.yaml",
-          "count": 8,
+          "count": 7,
           "uniques": 2
         },
         {
           "path": "/netascode/nac-sdwan-example/blob/main/data/policy_objects.nac.yaml",
           "title": "/blob/main/data/policy_objects.nac.yaml",
-          "count": 8,
+          "count": 6,
           "uniques": 2
         },
         {
           "path": "/netascode/nac-sdwan-example/blob/main/main.tf",
           "title": "/blob/main/main.tf",
-          "count": 6,
-          "uniques": 4
+          "count": 5,
+          "uniques": 3
         },
         {
           "path": "/netascode/nac-sdwan-example/blob/main/data/edge_feature_templates.nac.yaml",
@@ -11975,47 +12235,42 @@
       "referrers": [
         {
           "referrer": "netascode.cisco.com",
-          "count": 9,
-          "uniques": 7
+          "count": 8,
+          "uniques": 6
         },
         {
           "referrer": "github.com",
-          "count": 5,
-          "uniques": 3
+          "count": 3,
+          "uniques": 2
         },
         {
           "referrer": "teams.public.onecdn.static.microsoft",
           "count": 2,
           "uniques": 1
-        },
-        {
-          "referrer": "Google",
-          "count": 1,
-          "uniques": 1
         }
       ],
       "totals": {
-        "clones": 48,
-        "uniqueClonerDays": 40,
+        "clones": 50,
+        "uniqueClonerDays": 41,
         "peakDailyClones": 4,
         "peakDailyUniqueCloners": 3,
-        "views": 328,
-        "uniqueVisitorDays": 97,
+        "views": 329,
+        "uniqueVisitorDays": 98,
         "peakDailyViews": 75,
         "peakDailyUniqueVisitors": 5,
-        "daysTracked": 52,
+        "daysTracked": 54,
         "firstDay": "2026-07-29T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:53:59.760Z",
+        "polled_at": "2026-12-25T09:11:20.177Z",
         "views": {
-          "count": 134,
-          "uniques": 15
+          "count": 118,
+          "uniques": 13
         },
         "clones": {
-          "count": 20,
-          "uniques": 16
+          "count": 18,
+          "uniques": 14
         }
       }
     },
@@ -12024,7 +12279,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-24T08:59:11.245Z",
+      "lastUpdated": "2026-12-25T09:11:20.368Z",
       "clones": [
         {
           "timestamp": "2026-07-29T00:00:00Z",
@@ -12290,6 +12545,11 @@
           "timestamp": "2026-12-23T00:00:00Z",
           "count": 1,
           "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 3,
+          "uniques": 2
         }
       ],
       "views": [
@@ -12557,14 +12817,19 @@
           "timestamp": "2026-12-23T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 7,
+          "uniques": 1
         }
       ],
       "popularPaths": [
         {
           "path": "/netascode/nac-meraki-example",
           "title": "Overview",
-          "count": 8,
-          "uniques": 5
+          "count": 9,
+          "uniques": 6
         },
         {
           "path": "/netascode/nac-meraki-example/blob/main/main.tf",
@@ -12591,6 +12856,12 @@
           "uniques": 2
         },
         {
+          "path": "/netascode/nac-meraki-example/tree/main/data",
+          "title": "/tree/main/data",
+          "count": 2,
+          "uniques": 2
+        },
+        {
           "path": "/netascode/nac-meraki-example/tree/main/scripts",
           "title": "/tree/main/scripts",
           "count": 2,
@@ -12613,19 +12884,13 @@
           "title": "/blob/main/.gitlab-ci.yml",
           "count": 1,
           "uniques": 1
-        },
-        {
-          "path": "/netascode/nac-meraki-example/blob/main/LICENSE",
-          "title": "/blob/main/LICENSE",
-          "count": 1,
-          "uniques": 1
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 4,
-          "uniques": 2
+          "count": 5,
+          "uniques": 3
         },
         {
           "referrer": "DuckDuckGo",
@@ -12634,27 +12899,27 @@
         }
       ],
       "totals": {
-        "clones": 35,
-        "uniqueClonerDays": 32,
+        "clones": 38,
+        "uniqueClonerDays": 34,
         "peakDailyClones": 5,
         "peakDailyUniqueCloners": 4,
-        "views": 141,
-        "uniqueVisitorDays": 46,
+        "views": 148,
+        "uniqueVisitorDays": 47,
         "peakDailyViews": 45,
         "peakDailyUniqueVisitors": 7,
-        "daysTracked": 53,
+        "daysTracked": 54,
         "firstDay": "2026-07-29T00:00:00Z",
-        "lastDay": "2026-12-23T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-24T08:59:11.245Z",
+        "polled_at": "2026-12-25T09:11:20.368Z",
         "views": {
-          "count": 33,
-          "uniques": 5
+          "count": 40,
+          "uniques": 6
         },
         "clones": {
-          "count": 11,
-          "uniques": 9
+          "count": 14,
+          "uniques": 11
         }
       }
     },
@@ -12663,7 +12928,7 @@
       "group": "modules",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:54:00.124Z",
+      "lastUpdated": "2026-12-25T09:11:20.550Z",
       "clones": [
         {
           "timestamp": "2026-07-29T00:00:00Z",
@@ -12954,6 +13219,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 5,
           "uniques": 3
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 2,
+          "uniques": 1
         }
       ],
       "views": [
@@ -13246,6 +13521,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 1,
+          "uniques": 1
         }
       ],
       "popularPaths": [
@@ -13268,35 +13553,29 @@
           "uniques": 1
         }
       ],
-      "referrers": [
-        {
-          "referrer": "github.com",
-          "count": 1,
-          "uniques": 1
-        }
-      ],
+      "referrers": [],
       "totals": {
-        "clones": 45,
-        "uniqueClonerDays": 39,
+        "clones": 48,
+        "uniqueClonerDays": 41,
         "peakDailyClones": 5,
         "peakDailyUniqueCloners": 5,
-        "views": 45,
-        "uniqueVisitorDays": 29,
+        "views": 46,
+        "uniqueVisitorDays": 30,
         "peakDailyViews": 15,
         "peakDailyUniqueVisitors": 3,
-        "daysTracked": 58,
+        "daysTracked": 60,
         "firstDay": "2026-07-29T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:54:00.124Z",
+        "polled_at": "2026-12-25T09:11:20.550Z",
         "views": {
           "count": 4,
           "uniques": 4
         },
         "clones": {
           "count": 16,
-          "uniques": 14
+          "uniques": 13
         }
       }
     },
@@ -13305,7 +13584,7 @@
       "group": "providers",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:54:00.303Z",
+      "lastUpdated": "2026-12-25T09:11:20.809Z",
       "clones": [
         {
           "timestamp": "2026-07-27T00:00:00Z",
@@ -13531,6 +13810,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 69,
           "uniques": 43
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 803,
+          "uniques": 43
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 45,
+          "uniques": 26
         }
       ],
       "views": [
@@ -13758,14 +14047,24 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 18,
           "uniques": 16
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 24,
+          "uniques": 23
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 47,
+          "uniques": 45
         }
       ],
       "popularPaths": [
         {
           "path": "/CiscoDevNet/terraform-provider-aci",
           "title": "Overview",
-          "count": 78,
-          "uniques": 49
+          "count": 64,
+          "uniques": 37
         },
         {
           "path": "/CiscoDevNet/terraform-provider-aci/issues",
@@ -13774,21 +14073,15 @@
           "uniques": 24
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-aci/pull/1525",
-          "title": "/pull/1525",
-          "count": 18,
-          "uniques": 9
+          "path": "/CiscoDevNet/terraform-provider-aci/tree/develop/examples",
+          "title": "/tree/develop/examples",
+          "count": 9,
+          "uniques": 3
         },
         {
           "path": "/CiscoDevNet/terraform-provider-aci/pulls",
           "title": "/pulls",
-          "count": 16,
-          "uniques": 6
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-aci/tree/develop/examples",
-          "title": "/tree/develop/examples",
-          "count": 9,
+          "count": 7,
           "uniques": 3
         },
         {
@@ -13798,27 +14091,33 @@
           "uniques": 5
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-aci/issues/1463",
-          "title": "/issues/1463",
-          "count": 5,
+          "path": "/CiscoDevNet/terraform-provider-aci/pull/1525",
+          "title": "/pull/1525",
+          "count": 6,
           "uniques": 3
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-aci/issues/1171",
-          "title": "/issues/1171",
-          "count": 4,
-          "uniques": 4
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-aci/issues/1512",
-          "title": "/issues/1512",
-          "count": 4,
-          "uniques": 4
+          "path": "/CiscoDevNet/terraform-provider-aci/issues/954",
+          "title": "/issues/954",
+          "count": 5,
+          "uniques": 5
         },
         {
           "path": "/CiscoDevNet/terraform-provider-aci/issues/1487",
           "title": "/issues/1487",
           "count": 4,
+          "uniques": 3
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-aci/releases",
+          "title": "/releases",
+          "count": 4,
+          "uniques": 3
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-aci/issues/1131",
+          "title": "/issues/1131",
+          "count": 3,
           "uniques": 3
         }
       ],
@@ -13829,14 +14128,14 @@
           "uniques": 8
         },
         {
-          "referrer": "github.com",
-          "count": 7,
-          "uniques": 5
-        },
-        {
           "referrer": "netascode.cisco.com",
           "count": 6,
           "uniques": 6
+        },
+        {
+          "referrer": "github.com",
+          "count": 5,
+          "uniques": 4
         },
         {
           "referrer": "Bing",
@@ -13852,35 +14151,30 @@
           "referrer": "docs.lab",
           "count": 1,
           "uniques": 1
-        },
-        {
-          "referrer": "teams.public.onecdn.static.microsoft",
-          "count": 1,
-          "uniques": 1
         }
       ],
       "totals": {
-        "clones": 25633,
-        "uniqueClonerDays": 3242,
+        "clones": 26481,
+        "uniqueClonerDays": 3311,
         "peakDailyClones": 7893,
         "peakDailyUniqueCloners": 1138,
-        "views": 2196,
-        "uniqueVisitorDays": 1080,
+        "views": 2267,
+        "uniqueVisitorDays": 1148,
         "peakDailyViews": 425,
         "peakDailyUniqueVisitors": 201,
-        "daysTracked": 45,
+        "daysTracked": 47,
         "firstDay": "2026-07-27T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:54:00.303Z",
+        "polled_at": "2026-12-25T09:11:20.809Z",
         "views": {
-          "count": 938,
-          "uniques": 480
+          "count": 928,
+          "uniques": 509
         },
         "clones": {
-          "count": 1520,
-          "uniques": 366
+          "count": 2238,
+          "uniques": 383
         }
       }
     },
@@ -13889,7 +14183,7 @@
       "group": "providers",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:54:00.489Z",
+      "lastUpdated": "2026-12-25T09:11:20.996Z",
       "clones": [
         {
           "timestamp": "2026-07-28T00:00:00Z",
@@ -14110,6 +14404,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 14,
           "uniques": 11
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 59,
+          "uniques": 25
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 39,
+          "uniques": 25
         }
       ],
       "views": [
@@ -14332,38 +14636,66 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 13,
           "uniques": 9
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 23,
+          "uniques": 13
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 13,
+          "uniques": 6
         }
       ],
       "popularPaths": [
         {
+          "path": "/CiscoDevNet/terraform-provider-fmc/pulls",
+          "title": "/pulls",
+          "count": 24,
+          "uniques": 6
+        },
+        {
           "path": "/CiscoDevNet/terraform-provider-fmc/pull/433",
           "title": "/pull/433",
-          "count": 26,
+          "count": 19,
           "uniques": 3
         },
         {
           "path": "/CiscoDevNet/terraform-provider-fmc",
           "title": "Overview",
-          "count": 24,
-          "uniques": 15
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-fmc/pulls",
-          "title": "/pulls",
-          "count": 22,
-          "uniques": 5
+          "count": 18,
+          "uniques": 13
         },
         {
           "path": "/CiscoDevNet/terraform-provider-fmc/issues",
           "title": "/issues",
-          "count": 11,
-          "uniques": 11
+          "count": 9,
+          "uniques": 9
         },
         {
           "path": "/CiscoDevNet/terraform-provider-fmc/blob/main/CHANGELOG.md",
           "title": "/blob/main/CHANGELOG.md",
-          "count": 6,
-          "uniques": 6
+          "count": 5,
+          "uniques": 5
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-fmc/pull/478",
+          "title": "/pull/478",
+          "count": 5,
+          "uniques": 2
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-fmc/pull/468",
+          "title": "/pull/468",
+          "count": 4,
+          "uniques": 2
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-fmc/blob/main/README.md",
+          "title": "/blob/main/README.md",
+          "count": 3,
+          "uniques": 3
         },
         {
           "path": "/CiscoDevNet/terraform-provider-fmc/pull/433/changes",
@@ -14372,40 +14704,22 @@
           "uniques": 2
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-fmc/pull/468",
-          "title": "/pull/468",
+          "path": "/CiscoDevNet/terraform-provider-fmc/tags",
+          "title": "/tags",
           "count": 3,
-          "uniques": 2
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-fmc/blob/main/CONTRIBUTING.md",
-          "title": "/blob/main/CONTRIBUTING.md",
-          "count": 2,
-          "uniques": 2
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-fmc/blob/main/README.md",
-          "title": "/blob/main/README.md",
-          "count": 2,
-          "uniques": 2
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-fmc/commits/main/CHANGELOG.md",
-          "title": "/commits/main/CHANGELOG.md",
-          "count": 2,
-          "uniques": 2
+          "uniques": 1
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 17,
+          "count": 10,
           "uniques": 3
         },
         {
           "referrer": "Google",
-          "count": 6,
-          "uniques": 5
+          "count": 5,
+          "uniques": 4
         },
         {
           "referrer": "netascode.cisco.com",
@@ -14414,27 +14728,27 @@
         }
       ],
       "totals": {
-        "clones": 55062,
-        "uniqueClonerDays": 492,
+        "clones": 55160,
+        "uniqueClonerDays": 542,
         "peakDailyClones": 3856,
         "peakDailyUniqueCloners": 26,
-        "views": 658,
-        "uniqueVisitorDays": 269,
+        "views": 694,
+        "uniqueVisitorDays": 288,
         "peakDailyViews": 50,
         "peakDailyUniqueVisitors": 16,
-        "daysTracked": 44,
+        "daysTracked": 46,
         "firstDay": "2026-07-28T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:54:00.489Z",
+        "polled_at": "2026-12-25T09:11:20.996Z",
         "views": {
-          "count": 158,
-          "uniques": 69
+          "count": 154,
+          "uniques": 72
         },
         "clones": {
-          "count": 1996,
-          "uniques": 128
+          "count": 2041,
+          "uniques": 146
         }
       }
     },
@@ -14443,7 +14757,7 @@
       "group": "providers",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:54:00.665Z",
+      "lastUpdated": "2026-12-25T09:11:21.188Z",
       "clones": [
         {
           "timestamp": "2026-07-28T00:00:00Z",
@@ -14664,6 +14978,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 23,
           "uniques": 21
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 44,
+          "uniques": 21
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 42,
+          "uniques": 27
         }
       ],
       "views": [
@@ -14886,25 +15210,29 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 9,
           "uniques": 3
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 7,
+          "uniques": 3
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 7,
+          "uniques": 3
         }
       ],
       "popularPaths": [
         {
           "path": "/CiscoDevNet/terraform-provider-meraki",
           "title": "Overview",
-          "count": 38,
-          "uniques": 26
+          "count": 35,
+          "uniques": 25
         },
         {
           "path": "/CiscoDevNet/terraform-provider-meraki/pulls",
           "title": "/pulls",
-          "count": 32,
-          "uniques": 6
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-meraki/issues",
-          "title": "/issues",
-          "count": 10,
+          "count": 25,
           "uniques": 5
         },
         {
@@ -14920,22 +15248,16 @@
           "uniques": 5
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-meraki/commits/main",
-          "title": "/commits/main",
-          "count": 5,
-          "uniques": 4
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-meraki/pull/334",
-          "title": "/pull/334",
-          "count": 5,
-          "uniques": 3
-        },
-        {
           "path": "/CiscoDevNet/terraform-provider-meraki/blob/main/CHANGELOG.md",
           "title": "/blob/main/CHANGELOG.md",
           "count": 4,
           "uniques": 4
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-meraki/commits/main",
+          "title": "/commits/main",
+          "count": 4,
+          "uniques": 3
         },
         {
           "path": "/CiscoDevNet/terraform-provider-meraki/tags",
@@ -14944,10 +15266,22 @@
           "uniques": 3
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-meraki/pull/341",
-          "title": "/pull/341",
+          "path": "/CiscoDevNet/terraform-provider-meraki/issues",
+          "title": "/issues",
           "count": 4,
           "uniques": 2
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-meraki/pull/345",
+          "title": "/pull/345",
+          "count": 4,
+          "uniques": 2
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-meraki/pull/344",
+          "title": "/pull/344",
+          "count": 4,
+          "uniques": 1
         }
       ],
       "referrers": [
@@ -14958,8 +15292,8 @@
         },
         {
           "referrer": "Google",
-          "count": 3,
-          "uniques": 3
+          "count": 2,
+          "uniques": 2
         },
         {
           "referrer": "registry.terraform.io",
@@ -14978,27 +15312,27 @@
         }
       ],
       "totals": {
-        "clones": 2419,
-        "uniqueClonerDays": 884,
+        "clones": 2505,
+        "uniqueClonerDays": 932,
         "peakDailyClones": 284,
         "peakDailyUniqueCloners": 62,
-        "views": 1054,
-        "uniqueVisitorDays": 250,
+        "views": 1068,
+        "uniqueVisitorDays": 256,
         "peakDailyViews": 95,
         "peakDailyUniqueVisitors": 13,
-        "daysTracked": 44,
+        "daysTracked": 46,
         "firstDay": "2026-07-28T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:54:00.665Z",
+        "polled_at": "2026-12-25T09:11:21.187Z",
         "views": {
-          "count": 234,
-          "uniques": 57
+          "count": 184,
+          "uniques": 56
         },
         "clones": {
-          "count": 1015,
-          "uniques": 319
+          "count": 971,
+          "uniques": 315
         }
       }
     },
@@ -15007,7 +15341,7 @@
       "group": "providers",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:54:00.850Z",
+      "lastUpdated": "2026-12-25T09:11:21.370Z",
       "clones": [
         {
           "timestamp": "2026-07-28T00:00:00Z",
@@ -15228,6 +15562,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 41,
           "uniques": 18
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 47,
+          "uniques": 25
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 72,
+          "uniques": 34
         }
       ],
       "views": [
@@ -15450,62 +15794,72 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 109,
           "uniques": 83
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 24,
+          "uniques": 16
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 25,
+          "uniques": 16
         }
       ],
       "popularPaths": [
         {
           "path": "/CiscoDevNet/terraform-provider-iosxe",
           "title": "Overview",
-          "count": 137,
+          "count": 134,
           "uniques": 52
         },
         {
           "path": "/CiscoDevNet/terraform-provider-iosxe/issues",
           "title": "/issues",
-          "count": 74,
-          "uniques": 28
+          "count": 62,
+          "uniques": 25
         },
         {
           "path": "/CiscoDevNet/terraform-provider-iosxe/pulls",
           "title": "/pulls",
-          "count": 56,
+          "count": 55,
           "uniques": 10
         },
         {
           "path": "/CiscoDevNet/terraform-provider-iosxe/commits/main",
           "title": "/commits/main",
-          "count": 33,
-          "uniques": 4
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-iosxe/tree/main/templates",
-          "title": "/tree/main/templates",
-          "count": 24,
-          "uniques": 8
+          "count": 31,
+          "uniques": 3
         },
         {
           "path": "/CiscoDevNet/terraform-provider-iosxe/blob/main/CHANGELOG.md",
           "title": "/blob/main/CHANGELOG.md",
-          "count": 23,
+          "count": 20,
           "uniques": 11
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-iosxe/issues/755",
-          "title": "/issues/755",
-          "count": 15,
-          "uniques": 5
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-iosxe/pull/625",
-          "title": "/pull/625",
-          "count": 12,
-          "uniques": 1
+          "path": "/CiscoDevNet/terraform-provider-iosxe/tree/main/templates",
+          "title": "/tree/main/templates",
+          "count": 19,
+          "uniques": 7
         },
         {
           "path": "/CiscoDevNet/terraform-provider-iosxe/releases",
           "title": "/releases",
-          "count": 9,
-          "uniques": 4
+          "count": 11,
+          "uniques": 6
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-iosxe/compare/main...hordenengineering:terraform-provider-iosxe:fix/write-only",
+          "title": "/compare/main...hordenengineering:terraform-provider-iosxe:fix/write-only",
+          "count": 11,
+          "uniques": 3
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-iosxe/issues/755",
+          "title": "/issues/755",
+          "count": 11,
+          "uniques": 3
         },
         {
           "path": "/CiscoDevNet/terraform-provider-iosxe/tree/main",
@@ -15517,13 +15871,13 @@
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 41,
-          "uniques": 14
+          "count": 43,
+          "uniques": 17
         },
         {
           "referrer": "Google",
-          "count": 16,
-          "uniques": 16
+          "count": 15,
+          "uniques": 14
         },
         {
           "referrer": "netascode.cisco.com",
@@ -15547,27 +15901,27 @@
         }
       ],
       "totals": {
-        "clones": 8862,
-        "uniqueClonerDays": 1959,
+        "clones": 8981,
+        "uniqueClonerDays": 2018,
         "peakDailyClones": 1884,
         "peakDailyUniqueCloners": 789,
-        "views": 1871,
-        "uniqueVisitorDays": 565,
+        "views": 1920,
+        "uniqueVisitorDays": 597,
         "peakDailyViews": 128,
         "peakDailyUniqueVisitors": 83,
-        "daysTracked": 44,
+        "daysTracked": 46,
         "firstDay": "2026-07-28T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:54:00.850Z",
+        "polled_at": "2026-12-25T09:11:21.370Z",
         "views": {
-          "count": 773,
-          "uniques": 221
+          "count": 722,
+          "uniques": 223
         },
         "clones": {
-          "count": 2583,
-          "uniques": 408
+          "count": 2141,
+          "uniques": 418
         }
       }
     },
@@ -15576,7 +15930,7 @@
       "group": "providers",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:54:01.030Z",
+      "lastUpdated": "2026-12-25T09:11:21.573Z",
       "clones": [
         {
           "timestamp": "2026-07-28T00:00:00Z",
@@ -15797,6 +16151,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 41,
           "uniques": 17
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 36,
+          "uniques": 15
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 30,
+          "uniques": 19
         }
       ],
       "views": [
@@ -16019,89 +16383,94 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 8,
           "uniques": 3
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 16,
+          "uniques": 9
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 6,
+          "uniques": 6
         }
       ],
       "popularPaths": [
         {
           "path": "/CiscoDevNet/terraform-provider-catalystcenter",
           "title": "Overview",
-          "count": 90,
+          "count": 63,
           "uniques": 17
         },
         {
           "path": "/CiscoDevNet/terraform-provider-catalystcenter/pulls",
           "title": "/pulls",
-          "count": 65,
-          "uniques": 8
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-catalystcenter/pull/568",
-          "title": "/pull/568",
-          "count": 17,
-          "uniques": 4
+          "count": 28,
+          "uniques": 11
         },
         {
           "path": "/CiscoDevNet/terraform-provider-catalystcenter/issues",
           "title": "/issues",
-          "count": 16,
-          "uniques": 11
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-catalystcenter/pull/564",
-          "title": "/pull/564",
-          "count": 16,
-          "uniques": 3
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-catalystcenter/pull/565",
-          "title": "/pull/565",
-          "count": 12,
-          "uniques": 2
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-catalystcenter/commits/main",
-          "title": "/commits/main",
-          "count": 11,
-          "uniques": 3
+          "count": 17,
+          "uniques": 13
         },
         {
           "path": "/CiscoDevNet/terraform-provider-catalystcenter/pull/572",
           "title": "/pull/572",
-          "count": 10,
+          "count": 11,
+          "uniques": 4
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-catalystcenter/commits/main",
+          "title": "/commits/main",
+          "count": 8,
           "uniques": 3
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-catalystcenter/pull/559",
-          "title": "/pull/559",
-          "count": 10,
+          "path": "/CiscoDevNet/terraform-provider-catalystcenter/graphs/contributors",
+          "title": "/graphs/contributors",
+          "count": 7,
           "uniques": 2
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-catalystcenter/pull/568/changes",
-          "title": "/pull/568/changes",
-          "count": 8,
-          "uniques": 3
+          "path": "/CiscoDevNet/terraform-provider-catalystcenter/tree/main",
+          "title": "/tree/main",
+          "count": 6,
+          "uniques": 5
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-catalystcenter/releases/tag/v0.6.11",
+          "title": "/releases/tag/v0.6.11",
+          "count": 5,
+          "uniques": 4
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-catalystcenter/pull/564",
+          "title": "/pull/564",
+          "count": 4,
+          "uniques": 2
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-catalystcenter/pull/568",
+          "title": "/pull/568",
+          "count": 4,
+          "uniques": 1
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 21,
-          "uniques": 5
+          "count": 17,
+          "uniques": 4
         },
         {
           "referrer": "Google",
-          "count": 9,
+          "count": 8,
           "uniques": 3
         },
         {
           "referrer": "wwwin-github.cisco.com",
-          "count": 7,
-          "uniques": 2
-        },
-        {
-          "referrer": "DuckDuckGo",
-          "count": 1,
+          "count": 5,
           "uniques": 1
         },
         {
@@ -16111,27 +16480,27 @@
         }
       ],
       "totals": {
-        "clones": 29038,
-        "uniqueClonerDays": 818,
+        "clones": 29104,
+        "uniqueClonerDays": 852,
         "peakDailyClones": 2396,
         "peakDailyUniqueCloners": 48,
-        "views": 1663,
-        "uniqueVisitorDays": 249,
+        "views": 1685,
+        "uniqueVisitorDays": 264,
         "peakDailyViews": 308,
         "peakDailyUniqueVisitors": 19,
-        "daysTracked": 44,
+        "daysTracked": 46,
         "firstDay": "2026-07-28T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:54:01.029Z",
+        "polled_at": "2026-12-25T09:11:21.573Z",
         "views": {
-          "count": 439,
-          "uniques": 52
+          "count": 274,
+          "uniques": 61
         },
         "clones": {
-          "count": 501,
-          "uniques": 247
+          "count": 430,
+          "uniques": 218
         }
       }
     },
@@ -16140,7 +16509,7 @@
       "group": "providers",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-24T08:59:12.822Z",
+      "lastUpdated": "2026-12-25T09:11:21.770Z",
       "clones": [
         {
           "timestamp": "2026-07-28T00:00:00Z",
@@ -16361,6 +16730,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 180,
           "uniques": 53
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 196,
+          "uniques": 59
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 63,
+          "uniques": 27
         }
       ],
       "views": [
@@ -16583,6 +16962,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 85,
           "uniques": 16
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 29,
+          "uniques": 20
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 12,
+          "uniques": 11
         }
       ],
       "popularPaths": [
@@ -16590,12 +16979,12 @@
           "path": "/CiscoDevNet/terraform-provider-nxos",
           "title": "Overview",
           "count": 50,
-          "uniques": 23
+          "uniques": 25
         },
         {
           "path": "/CiscoDevNet/terraform-provider-nxos/pulls",
           "title": "/pulls",
-          "count": 24,
+          "count": 18,
           "uniques": 1
         },
         {
@@ -16613,14 +17002,20 @@
         {
           "path": "/CiscoDevNet/terraform-provider-nxos/releases",
           "title": "/releases",
-          "count": 8,
-          "uniques": 4
+          "count": 9,
+          "uniques": 5
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-nxos/actions",
-          "title": "/actions",
+          "path": "/CiscoDevNet/terraform-provider-nxos/releases/tag/v0.24.2",
+          "title": "/releases/tag/v0.24.2",
           "count": 7,
-          "uniques": 1
+          "uniques": 5
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-nxos/issues/562",
+          "title": "/issues/562",
+          "count": 7,
+          "uniques": 3
         },
         {
           "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CHANGELOG.md",
@@ -16629,28 +17024,22 @@
           "uniques": 5
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-nxos/releases/tag/v0.24.2",
-          "title": "/releases/tag/v0.24.2",
-          "count": 5,
-          "uniques": 3
-        },
-        {
           "path": "/CiscoDevNet/terraform-provider-nxos/commits/main",
           "title": "/commits/main",
           "count": 5,
           "uniques": 2
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-nxos/issues/562",
-          "title": "/issues/562",
+          "path": "/CiscoDevNet/terraform-provider-nxos/actions",
+          "title": "/actions",
           "count": 5,
-          "uniques": 2
+          "uniques": 1
         }
       ],
       "referrers": [
         {
           "referrer": "Google",
-          "count": 10,
+          "count": 7,
           "uniques": 4
         },
         {
@@ -16670,27 +17059,27 @@
         }
       ],
       "totals": {
-        "clones": 1823,
-        "uniqueClonerDays": 721,
+        "clones": 2082,
+        "uniqueClonerDays": 807,
         "peakDailyClones": 273,
         "peakDailyUniqueCloners": 80,
-        "views": 802,
-        "uniqueVisitorDays": 301,
+        "views": 843,
+        "uniqueVisitorDays": 332,
         "peakDailyViews": 85,
-        "peakDailyUniqueVisitors": 16,
-        "daysTracked": 44,
+        "peakDailyUniqueVisitors": 20,
+        "daysTracked": 46,
         "firstDay": "2026-07-28T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-24T08:59:12.822Z",
+        "polled_at": "2026-12-25T09:11:21.769Z",
         "views": {
-          "count": 310,
-          "uniques": 120
+          "count": 305,
+          "uniques": 137
         },
         "clones": {
-          "count": 997,
-          "uniques": 338
+          "count": 1121,
+          "uniques": 349
         }
       }
     },
@@ -16699,7 +17088,7 @@
       "group": "providers",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:54:01.462Z",
+      "lastUpdated": "2026-12-25T09:11:21.956Z",
       "clones": [
         {
           "timestamp": "2026-07-28T00:00:00Z",
@@ -16920,6 +17309,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 13,
           "uniques": 7
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 14,
+          "uniques": 7
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 21,
+          "uniques": 10
         }
       ],
       "views": [
@@ -17142,75 +17541,85 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 3,
           "uniques": 3
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 8,
+          "uniques": 8
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 4,
+          "uniques": 4
         }
       ],
       "popularPaths": [
         {
-          "path": "/CiscoDevNet/terraform-provider-mso/pulls",
-          "title": "/pulls",
-          "count": 29,
-          "uniques": 5
-        },
-        {
           "path": "/CiscoDevNet/terraform-provider-mso",
           "title": "Overview",
-          "count": 28,
-          "uniques": 10
+          "count": 18,
+          "uniques": 9
         },
         {
           "path": "/CiscoDevNet/terraform-provider-mso/issues",
           "title": "/issues",
-          "count": 20,
-          "uniques": 9
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-mso/pull/598",
-          "title": "/pull/598",
           "count": 12,
-          "uniques": 2
+          "uniques": 6
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-mso/issues/597",
-          "title": "/issues/597",
-          "count": 10,
-          "uniques": 5
+          "path": "/CiscoDevNet/terraform-provider-mso/pulls",
+          "title": "/pulls",
+          "count": 12,
+          "uniques": 3
         },
         {
           "path": "/CiscoDevNet/terraform-provider-mso/tree/develop/mso",
           "title": "/tree/develop/mso",
-          "count": 8,
-          "uniques": 2
+          "count": 7,
+          "uniques": 1
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-mso/pull/598",
+          "title": "/pull/598",
+          "count": 5,
+          "uniques": 1
         },
         {
           "path": "/CiscoDevNet/terraform-provider-mso/blob/develop/README.md",
           "title": "/blob/develop/README.md",
-          "count": 4,
-          "uniques": 4
+          "count": 3,
+          "uniques": 3
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-mso/issues/597",
+          "title": "/issues/597",
+          "count": 3,
+          "uniques": 3
         },
         {
           "path": "/CiscoDevNet/terraform-provider-mso/pull/598/changes",
           "title": "/pull/598/changes",
-          "count": 4,
+          "count": 3,
+          "uniques": 1
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-mso/pull/604/changes",
+          "title": "/pull/604/changes",
+          "count": 3,
+          "uniques": 1
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-mso/compare/v1.4.0...master",
+          "title": "/compare/v1.4.0...master",
+          "count": 2,
           "uniques": 2
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-mso/pull/595",
-          "title": "/pull/595",
-          "count": 4,
-          "uniques": 1
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-mso/pull/596",
-          "title": "/pull/596",
-          "count": 4,
-          "uniques": 1
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 4,
-          "uniques": 4
+          "count": 2,
+          "uniques": 2
         },
         {
           "referrer": "developer.cisco.com",
@@ -17221,30 +17630,35 @@
           "referrer": "Google",
           "count": 1,
           "uniques": 1
+        },
+        {
+          "referrer": "registry.terraform.io",
+          "count": 1,
+          "uniques": 1
         }
       ],
       "totals": {
-        "clones": 1748,
-        "uniqueClonerDays": 617,
+        "clones": 1783,
+        "uniqueClonerDays": 634,
         "peakDailyClones": 271,
         "peakDailyUniqueCloners": 40,
-        "views": 1091,
-        "uniqueVisitorDays": 278,
+        "views": 1103,
+        "uniqueVisitorDays": 290,
         "peakDailyViews": 212,
         "peakDailyUniqueVisitors": 16,
-        "daysTracked": 44,
+        "daysTracked": 46,
         "firstDay": "2026-07-28T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:54:01.462Z",
+        "polled_at": "2026-12-25T09:11:21.956Z",
         "views": {
-          "count": 231,
-          "uniques": 80
+          "count": 150,
+          "uniques": 78
         },
         "clones": {
-          "count": 426,
-          "uniques": 159
+          "count": 356,
+          "uniques": 133
         }
       }
     },
@@ -17253,7 +17667,7 @@
       "group": "providers",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:54:01.679Z",
+      "lastUpdated": "2026-12-25T09:11:22.156Z",
       "clones": [
         {
           "timestamp": "2026-07-28T00:00:00Z",
@@ -17474,6 +17888,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 62,
           "uniques": 57
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 90,
+          "uniques": 60
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 139,
+          "uniques": 106
         }
       ],
       "views": [
@@ -17696,19 +18120,29 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 25,
           "uniques": 10
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 35,
+          "uniques": 14
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 18,
+          "uniques": 13
         }
       ],
       "popularPaths": [
         {
           "path": "/CiscoDevNet/terraform-provider-sdwan",
           "title": "Overview",
-          "count": 89,
-          "uniques": 33
+          "count": 75,
+          "uniques": 32
         },
         {
           "path": "/CiscoDevNet/terraform-provider-sdwan/pulls",
           "title": "/pulls",
-          "count": 35,
+          "count": 30,
           "uniques": 9
         },
         {
@@ -17720,25 +18154,7 @@
         {
           "path": "/CiscoDevNet/terraform-provider-sdwan/pull/837",
           "title": "/pull/837",
-          "count": 24,
-          "uniques": 2
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-sdwan/pull/846",
-          "title": "/pull/846",
-          "count": 20,
-          "uniques": 2
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-sdwan/pull/839",
-          "title": "/pull/839",
-          "count": 18,
-          "uniques": 2
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-sdwan/pull/838",
-          "title": "/pull/838",
-          "count": 17,
+          "count": 21,
           "uniques": 2
         },
         {
@@ -17748,33 +18164,51 @@
           "uniques": 2
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-sdwan/pull/842",
-          "title": "/pull/842",
+          "path": "/CiscoDevNet/terraform-provider-sdwan/pull/848",
+          "title": "/pull/848",
           "count": 16,
           "uniques": 2
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-sdwan/pull/848",
-          "title": "/pull/848",
-          "count": 16,
+          "path": "/CiscoDevNet/terraform-provider-sdwan/pull/838",
+          "title": "/pull/838",
+          "count": 15,
+          "uniques": 2
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-sdwan/pull/845",
+          "title": "/pull/845",
+          "count": 15,
+          "uniques": 2
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-sdwan/pull/839",
+          "title": "/pull/839",
+          "count": 14,
+          "uniques": 2
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-sdwan/pull/842",
+          "title": "/pull/842",
+          "count": 14,
           "uniques": 2
         }
       ],
       "referrers": [
         {
           "referrer": "wwwin-github.cisco.com",
-          "count": 163,
+          "count": 161,
           "uniques": 4
         },
         {
           "referrer": "github.com",
-          "count": 29,
-          "uniques": 10
+          "count": 25,
+          "uniques": 11
         },
         {
           "referrer": "Google",
-          "count": 7,
-          "uniques": 5
+          "count": 5,
+          "uniques": 4
         },
         {
           "referrer": "developer.cisco.com",
@@ -17788,27 +18222,27 @@
         }
       ],
       "totals": {
-        "clones": 71712,
-        "uniqueClonerDays": 2900,
+        "clones": 71941,
+        "uniqueClonerDays": 3066,
         "peakDailyClones": 5602,
         "peakDailyUniqueCloners": 936,
-        "views": 1707,
-        "uniqueVisitorDays": 435,
+        "views": 1760,
+        "uniqueVisitorDays": 462,
         "peakDailyViews": 160,
         "peakDailyUniqueVisitors": 29,
-        "daysTracked": 44,
+        "daysTracked": 46,
         "firstDay": "2026-07-28T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:54:01.679Z",
+        "polled_at": "2026-12-25T09:11:22.156Z",
         "views": {
-          "count": 763,
-          "uniques": 150
+          "count": 716,
+          "uniques": 155
         },
         "clones": {
-          "count": 1245,
-          "uniques": 749
+          "count": 1268,
+          "uniques": 783
         }
       }
     },
@@ -17817,7 +18251,7 @@
       "group": "providers",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:54:01.882Z",
+      "lastUpdated": "2026-12-25T09:11:22.350Z",
       "clones": [
         {
           "timestamp": "2026-07-28T00:00:00Z",
@@ -18038,6 +18472,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 48,
           "uniques": 47
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 83,
+          "uniques": 57
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 151,
+          "uniques": 121
         }
       ],
       "views": [
@@ -18260,43 +18704,59 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 4,
           "uniques": 4
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 12,
+          "uniques": 6
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 6,
+          "uniques": 6
         }
       ],
       "popularPaths": [
         {
-          "path": "/CiscoDevNet/terraform-provider-ise",
-          "title": "Overview",
-          "count": 18,
-          "uniques": 13
-        },
-        {
           "path": "/CiscoDevNet/terraform-provider-ise/pulls",
           "title": "/pulls",
-          "count": 15,
-          "uniques": 3
+          "count": 14,
+          "uniques": 4
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-ise",
+          "title": "Overview",
+          "count": 10,
+          "uniques": 9
         },
         {
           "path": "/CiscoDevNet/terraform-provider-ise/pull/275",
           "title": "/pull/275",
-          "count": 8,
+          "count": 6,
           "uniques": 2
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-ise/pull/315",
+          "title": "/pull/315",
+          "count": 5,
+          "uniques": 2
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-ise/blob/main/SECURITY.md",
+          "title": "/blob/main/SECURITY.md",
+          "count": 4,
+          "uniques": 4
         },
         {
           "path": "/CiscoDevNet/terraform-provider-ise/releases",
           "title": "/releases",
-          "count": 5,
-          "uniques": 5
+          "count": 4,
+          "uniques": 4
         },
         {
           "path": "/CiscoDevNet/terraform-provider-ise/issues",
           "title": "/issues",
           "count": 4,
-          "uniques": 3
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-ise/blob/main/SECURITY.md",
-          "title": "/blob/main/SECURITY.md",
-          "count": 3,
           "uniques": 3
         },
         {
@@ -18306,20 +18766,14 @@
           "uniques": 3
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-ise/tree/3809ed123cfaadddb73a701b747d99ddc7e15841",
-          "title": "/tree/3809ed123cfaadddb73a701b747d99ddc7e15841",
-          "count": 3,
-          "uniques": 3
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-ise/blob/main/CHANGELOG.md",
-          "title": "/blob/main/CHANGELOG.md",
+          "path": "/CiscoDevNet/terraform-provider-ise/pull/313",
+          "title": "/pull/313",
           "count": 3,
           "uniques": 2
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-ise/pull/313",
-          "title": "/pull/313",
+          "path": "/CiscoDevNet/terraform-provider-ise/pull/313/changes",
+          "title": "/pull/313/changes",
           "count": 3,
           "uniques": 2
         }
@@ -18327,32 +18781,32 @@
       "referrers": [
         {
           "referrer": "Google",
-          "count": 5,
-          "uniques": 4
+          "count": 1,
+          "uniques": 1
         }
       ],
       "totals": {
-        "clones": 2907,
-        "uniqueClonerDays": 1748,
+        "clones": 3141,
+        "uniqueClonerDays": 1926,
         "peakDailyClones": 389,
         "peakDailyUniqueCloners": 130,
-        "views": 727,
-        "uniqueVisitorDays": 171,
+        "views": 745,
+        "uniqueVisitorDays": 183,
         "peakDailyViews": 171,
         "peakDailyUniqueVisitors": 10,
-        "daysTracked": 44,
+        "daysTracked": 46,
         "firstDay": "2026-07-28T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:54:01.882Z",
+        "polled_at": "2026-12-25T09:11:22.350Z",
         "views": {
-          "count": 134,
-          "uniques": 68
+          "count": 125,
+          "uniques": 69
         },
         "clones": {
-          "count": 1165,
-          "uniques": 736
+          "count": 1252,
+          "uniques": 791
         }
       }
     },
@@ -18361,7 +18815,7 @@
       "group": "providers",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:54:02.085Z",
+      "lastUpdated": "2026-12-25T09:11:22.535Z",
       "clones": [
         {
           "timestamp": "2026-07-29T00:00:00Z",
@@ -18577,6 +19031,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 4,
           "uniques": 4
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 22,
+          "uniques": 11
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 14,
+          "uniques": 9
         }
       ],
       "views": [
@@ -18794,38 +19258,36 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 6,
           "uniques": 5
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 16,
+          "uniques": 13
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 14,
+          "uniques": 14
         }
       ],
       "popularPaths": [
         {
           "path": "/CiscoDevNet/terraform-provider-iosxr",
           "title": "Overview",
-          "count": 10,
-          "uniques": 10
+          "count": 13,
+          "uniques": 12
         },
         {
           "path": "/CiscoDevNet/terraform-provider-iosxr/issues",
           "title": "/issues",
-          "count": 9,
-          "uniques": 9
+          "count": 8,
+          "uniques": 8
         },
         {
           "path": "/CiscoDevNet/terraform-provider-iosxr/pulls",
           "title": "/pulls",
-          "count": 9,
+          "count": 7,
           "uniques": 4
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-iosxr/pull/374",
-          "title": "/pull/374",
-          "count": 5,
-          "uniques": 1
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-iosxr/tree/main",
-          "title": "/tree/main",
-          "count": 5,
-          "uniques": 1
         },
         {
           "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323",
@@ -18834,8 +19296,32 @@
           "uniques": 2
         },
         {
+          "path": "/CiscoDevNet/terraform-provider-iosxr/pull/374",
+          "title": "/pull/374",
+          "count": 4,
+          "uniques": 1
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-iosxr/tree/main",
+          "title": "/tree/main",
+          "count": 4,
+          "uniques": 1
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-iosxr/pull/379",
+          "title": "/pull/379",
+          "count": 3,
+          "uniques": 1
+        },
+        {
           "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/SECURITY.md",
           "title": "/blob/main/SECURITY.md",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-iosxr/pull/10",
+          "title": "/pull/10",
           "count": 2,
           "uniques": 2
         },
@@ -18844,25 +19330,13 @@
           "title": "/pull/323/changes",
           "count": 2,
           "uniques": 1
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323/commits",
-          "title": "/pull/323/commits",
-          "count": 2,
-          "uniques": 1
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-iosxr/actions/caches",
-          "title": "/actions/caches",
-          "count": 1,
-          "uniques": 1
         }
       ],
       "referrers": [
         {
           "referrer": "github.com",
           "count": 7,
-          "uniques": 4
+          "uniques": 5
         },
         {
           "referrer": "Google",
@@ -18876,27 +19350,27 @@
         }
       ],
       "totals": {
-        "clones": 996,
-        "uniqueClonerDays": 429,
+        "clones": 1032,
+        "uniqueClonerDays": 449,
         "peakDailyClones": 122,
         "peakDailyUniqueCloners": 30,
-        "views": 887,
-        "uniqueVisitorDays": 179,
+        "views": 917,
+        "uniqueVisitorDays": 206,
         "peakDailyViews": 133,
         "peakDailyUniqueVisitors": 16,
-        "daysTracked": 43,
+        "daysTracked": 45,
         "firstDay": "2026-07-29T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:54:02.085Z",
+        "polled_at": "2026-12-25T09:11:22.535Z",
         "views": {
-          "count": 86,
-          "uniques": 62
+          "count": 107,
+          "uniques": 84
         },
         "clones": {
-          "count": 229,
-          "uniques": 95
+          "count": 139,
+          "uniques": 86
         }
       }
     },
@@ -18905,7 +19379,7 @@
       "group": "providers",
       "owner": null,
       "name": null,
-      "lastUpdated": "2026-12-23T08:54:02.262Z",
+      "lastUpdated": "2026-12-25T09:11:22.746Z",
       "clones": [
         {
           "timestamp": "2026-07-29T00:00:00Z",
@@ -19120,6 +19594,16 @@
         {
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 13,
+          "uniques": 4
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 11,
+          "uniques": 4
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 14,
           "uniques": 4
         }
       ],
@@ -19338,6 +19822,16 @@
           "timestamp": "2026-12-22T00:00:00Z",
           "count": 4,
           "uniques": 4
+        },
+        {
+          "timestamp": "2026-12-23T00:00:00Z",
+          "count": 2,
+          "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-24T00:00:00Z",
+          "count": 8,
+          "uniques": 8
         }
       ],
       "popularPaths": [
@@ -19350,20 +19844,14 @@
         {
           "path": "/CiscoDevNet/terraform-provider-intersight",
           "title": "Overview",
-          "count": 23,
-          "uniques": 16
+          "count": 17,
+          "uniques": 13
         },
         {
           "path": "/CiscoDevNet/terraform-provider-intersight/pulls",
           "title": "/pulls",
           "count": 7,
           "uniques": 5
-        },
-        {
-          "path": "/CiscoDevNet/terraform-provider-intersight/issues/327",
-          "title": "/issues/327",
-          "count": 6,
-          "uniques": 4
         },
         {
           "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/README.md",
@@ -19384,16 +19872,22 @@
           "uniques": 4
         },
         {
-          "path": "/CiscoDevNet/terraform-provider-intersight/graphs/contributors",
-          "title": "/graphs/contributors",
-          "count": 5,
-          "uniques": 2
-        },
-        {
           "path": "/CiscoDevNet/terraform-provider-intersight/commits/main",
           "title": "/commits/main",
           "count": 4,
           "uniques": 3
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-intersight/issues/327",
+          "title": "/issues/327",
+          "count": 4,
+          "uniques": 3
+        },
+        {
+          "path": "/CiscoDevNet/terraform-provider-intersight/graphs/contributors",
+          "title": "/graphs/contributors",
+          "count": 4,
+          "uniques": 1
         },
         {
           "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/USERGUIDE.md",
@@ -19405,8 +19899,8 @@
       "referrers": [
         {
           "referrer": "github.com",
-          "count": 11,
-          "uniques": 6
+          "count": 7,
+          "uniques": 4
         },
         {
           "referrer": "intersight.com",
@@ -19425,27 +19919,27 @@
         }
       ],
       "totals": {
-        "clones": 1204,
-        "uniqueClonerDays": 332,
+        "clones": 1229,
+        "uniqueClonerDays": 340,
         "peakDailyClones": 152,
         "peakDailyUniqueCloners": 22,
-        "views": 564,
-        "uniqueVisitorDays": 266,
+        "views": 574,
+        "uniqueVisitorDays": 276,
         "peakDailyViews": 36,
         "peakDailyUniqueVisitors": 16,
-        "daysTracked": 43,
+        "daysTracked": 45,
         "firstDay": "2026-07-29T00:00:00Z",
-        "lastDay": "2026-12-22T00:00:00Z"
+        "lastDay": "2026-12-24T00:00:00Z"
       },
       "snapshot14d": {
-        "polled_at": "2026-12-23T08:54:02.262Z",
+        "polled_at": "2026-12-25T09:11:22.746Z",
         "views": {
-          "count": 200,
-          "uniques": 93
+          "count": 182,
+          "uniques": 95
         },
         "clones": {
-          "count": 375,
-          "uniques": 74
+          "count": 246,
+          "uniques": 60
         }
       }
     }
@@ -19726,6 +20220,10 @@
             {
               "polled_at": "2026-12-24T08:59:14.410Z",
               "total": 8
+            },
+            {
+              "polled_at": "2026-12-25T09:11:23.223Z",
+              "total": 8
             }
           ],
           "totals": {
@@ -19734,7 +20232,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-24T08:59:14.410Z"
+          "lastUpdated": "2026-12-25T09:11:23.223Z"
         },
         "issues": {
           "totals": {
@@ -19822,7 +20320,7 @@
               "closed_at": "2025-11-03T17:57:00Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:25.677Z"
+          "lastPolledAt": "2026-12-25T09:11:34.162Z"
         }
       },
       {
@@ -20319,6 +20817,10 @@
             {
               "polled_at": "2026-12-24T08:59:14.782Z",
               "total": 52
+            },
+            {
+              "polled_at": "2026-12-25T09:11:23.581Z",
+              "total": 52
             }
           ],
           "totals": {
@@ -20327,7 +20829,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-24T08:59:14.782Z"
+          "lastUpdated": "2026-12-25T09:11:23.581Z"
         },
         "issues": {
           "totals": {
@@ -20478,7 +20980,7 @@
               "closed_at": "2026-08-31T15:30:59Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:26.341Z"
+          "lastPolledAt": "2026-12-25T09:11:34.431Z"
         }
       },
       {
@@ -20745,6 +21247,10 @@
             {
               "polled_at": "2026-12-24T08:59:15.107Z",
               "total": 4
+            },
+            {
+              "polled_at": "2026-12-25T09:11:23.971Z",
+              "total": 4
             }
           ],
           "totals": {
@@ -20753,7 +21259,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:15.107Z"
+          "lastUpdated": "2026-12-25T09:11:23.971Z"
         },
         "issues": {
           "totals": {
@@ -20841,7 +21347,7 @@
               "closed_at": "2025-02-26T18:51:24Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:26.535Z"
+          "lastPolledAt": "2026-12-25T09:11:34.696Z"
         }
       },
       {
@@ -21128,6 +21634,10 @@
             {
               "polled_at": "2026-12-24T08:59:15.479Z",
               "total": 9
+            },
+            {
+              "polled_at": "2026-12-25T09:11:24.298Z",
+              "total": 9
             }
           ],
           "totals": {
@@ -21136,7 +21646,7 @@
             "last90d": 1,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:15.479Z"
+          "lastUpdated": "2026-12-25T09:11:24.298Z"
         },
         "issues": {
           "totals": {
@@ -21287,7 +21797,7 @@
               "closed_at": null
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:26.798Z"
+          "lastPolledAt": "2026-12-25T09:11:35.313Z"
         }
       },
       {
@@ -21579,15 +22089,19 @@
             {
               "polled_at": "2026-12-24T08:59:15.839Z",
               "total": 12
+            },
+            {
+              "polled_at": "2026-12-25T09:11:24.628Z",
+              "total": 12
             }
           ],
           "totals": {
             "total": 12,
-            "last30d": 1,
+            "last30d": 0,
             "last90d": 3,
-            "velocity30d": 0.033
+            "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:15.839Z"
+          "lastUpdated": "2026-12-25T09:11:24.628Z"
         },
         "issues": {
           "totals": {
@@ -21738,7 +22252,7 @@
               "closed_at": "2026-06-09T19:43:26Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:27.169Z"
+          "lastPolledAt": "2026-12-25T09:11:35.730Z"
         }
       },
       {
@@ -22030,6 +22544,10 @@
             {
               "polled_at": "2026-12-24T08:59:16.168Z",
               "total": 10
+            },
+            {
+              "polled_at": "2026-12-25T09:11:25.008Z",
+              "total": 10
             }
           ],
           "totals": {
@@ -22038,7 +22556,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-24T08:59:16.168Z"
+          "lastUpdated": "2026-12-25T09:11:25.008Z"
         },
         "issues": {
           "totals": {
@@ -22133,7 +22651,7 @@
               "closed_at": "2025-11-28T08:27:59Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:27.425Z"
+          "lastPolledAt": "2026-12-25T09:11:35.984Z"
         }
       },
       {
@@ -22336,6 +22854,10 @@
             {
               "polled_at": "2026-12-24T08:59:16.534Z",
               "total": 10
+            },
+            {
+              "polled_at": "2026-12-25T09:11:25.331Z",
+              "total": 10
             }
           ],
           "totals": {
@@ -22344,7 +22866,7 @@
             "last90d": 3,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-24T08:59:16.534Z"
+          "lastUpdated": "2026-12-25T09:11:25.331Z"
         },
         "issues": {
           "totals": {
@@ -22460,7 +22982,7 @@
               "closed_at": "2025-04-08T14:20:45Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:27.694Z"
+          "lastPolledAt": "2026-12-25T09:11:36.248Z"
         }
       },
       {
@@ -22663,6 +23185,10 @@
             {
               "polled_at": "2026-12-24T08:59:16.858Z",
               "total": 3
+            },
+            {
+              "polled_at": "2026-12-25T09:11:25.692Z",
+              "total": 3
             }
           ],
           "totals": {
@@ -22671,7 +23197,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:16.858Z"
+          "lastUpdated": "2026-12-25T09:11:25.692Z"
         },
         "issues": {
           "totals": {
@@ -22752,7 +23278,7 @@
               "closed_at": "2024-07-02T05:30:43Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:27.943Z"
+          "lastPolledAt": "2026-12-25T09:11:36.517Z"
         }
       },
       {
@@ -22955,6 +23481,10 @@
             {
               "polled_at": "2026-12-24T08:59:17.222Z",
               "total": 9
+            },
+            {
+              "polled_at": "2026-12-25T09:11:26.006Z",
+              "total": 9
             }
           ],
           "totals": {
@@ -22963,7 +23493,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:17.222Z"
+          "lastUpdated": "2026-12-25T09:11:26.006Z"
         },
         "issues": {
           "totals": {
@@ -23114,7 +23644,7 @@
               "closed_at": "2026-02-19T11:01:49Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:28.531Z"
+          "lastPolledAt": "2026-12-25T09:11:36.923Z"
         }
       },
       {
@@ -23317,6 +23847,10 @@
             {
               "polled_at": "2026-12-24T08:59:17.582Z",
               "total": 6
+            },
+            {
+              "polled_at": "2026-12-25T09:11:26.297Z",
+              "total": 6
             }
           ],
           "totals": {
@@ -23325,7 +23859,7 @@
             "last90d": 1,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:17.582Z"
+          "lastUpdated": "2026-12-25T09:11:26.297Z"
         },
         "issues": {
           "totals": {
@@ -23476,7 +24010,7 @@
               "closed_at": "2025-06-24T21:00:27Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:28.776Z"
+          "lastPolledAt": "2026-12-25T09:11:37.184Z"
         }
       },
       {
@@ -23671,6 +24205,10 @@
             {
               "polled_at": "2026-12-24T08:59:17.941Z",
               "total": 2
+            },
+            {
+              "polled_at": "2026-12-25T09:11:26.629Z",
+              "total": 2
             }
           ],
           "totals": {
@@ -23679,7 +24217,7 @@
             "last90d": 1,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:17.941Z"
+          "lastUpdated": "2026-12-25T09:11:26.629Z"
         },
         "issues": {
           "totals": {
@@ -23711,7 +24249,7 @@
               "closed_at": "2026-11-19T11:08:21Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:29.396Z"
+          "lastPolledAt": "2026-12-25T09:11:37.491Z"
         }
       },
       {
@@ -23906,6 +24444,10 @@
             {
               "polled_at": "2026-12-24T08:59:18.313Z",
               "total": 10
+            },
+            {
+              "polled_at": "2026-12-25T09:11:26.992Z",
+              "total": 10
             }
           ],
           "totals": {
@@ -23914,7 +24456,7 @@
             "last90d": 2,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-24T08:59:18.313Z"
+          "lastUpdated": "2026-12-25T09:11:26.992Z"
         },
         "issues": {
           "totals": {
@@ -24065,7 +24607,7 @@
               "closed_at": null
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:29.649Z"
+          "lastPolledAt": "2026-12-25T09:11:37.742Z"
         }
       },
       {
@@ -24260,6 +24802,10 @@
             {
               "polled_at": "2026-12-24T08:59:18.801Z",
               "total": 23
+            },
+            {
+              "polled_at": "2026-12-25T09:11:27.368Z",
+              "total": 23
             }
           ],
           "totals": {
@@ -24268,12 +24814,12 @@
             "last90d": 1,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:18.801Z"
+          "lastUpdated": "2026-12-25T09:11:27.368Z"
         },
         "issues": {
           "totals": {
             "external_open": 29,
-            "external_new_30d": 5,
+            "external_new_30d": 0,
             "external_closed_30d": 17,
             "external_authors_all_time": 32
           },
@@ -24419,7 +24965,7 @@
               "closed_at": "2026-08-31T15:11:16Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:30.142Z"
+          "lastPolledAt": "2026-12-25T09:11:38.015Z"
         }
       },
       {
@@ -24614,6 +25160,10 @@
             {
               "polled_at": "2026-12-24T08:59:19.121Z",
               "total": 2
+            },
+            {
+              "polled_at": "2026-12-25T09:11:27.676Z",
+              "total": 2
             }
           ],
           "totals": {
@@ -24622,7 +25172,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:19.121Z"
+          "lastUpdated": "2026-12-25T09:11:27.676Z"
         },
         "issues": {
           "totals": {
@@ -24682,7 +25232,7 @@
               "closed_at": "2026-03-07T16:32:05Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:30.418Z"
+          "lastPolledAt": "2026-12-25T09:11:38.654Z"
         }
       },
       {
@@ -24877,6 +25427,10 @@
             {
               "polled_at": "2026-12-24T08:59:19.501Z",
               "total": 10
+            },
+            {
+              "polled_at": "2026-12-25T09:11:28.067Z",
+              "total": 10
             }
           ],
           "totals": {
@@ -24885,7 +25439,7 @@
             "last90d": 1,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:19.501Z"
+          "lastUpdated": "2026-12-25T09:11:28.067Z"
         },
         "issues": {
           "totals": {
@@ -25036,7 +25590,7 @@
               "closed_at": null
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:30.679Z"
+          "lastPolledAt": "2026-12-25T09:11:38.853Z"
         }
       },
       {
@@ -25231,6 +25785,10 @@
             {
               "polled_at": "2026-12-24T08:59:19.830Z",
               "total": 21
+            },
+            {
+              "polled_at": "2026-12-25T09:11:28.370Z",
+              "total": 21
             }
           ],
           "totals": {
@@ -25239,13 +25797,13 @@
             "last90d": 2,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-24T08:59:19.830Z"
+          "lastUpdated": "2026-12-25T09:11:28.370Z"
         },
         "issues": {
           "totals": {
             "external_open": 1,
             "external_new_30d": 1,
-            "external_closed_30d": 1,
+            "external_closed_30d": 0,
             "external_authors_all_time": 11
           },
           "recentExternal": [
@@ -25327,7 +25885,7 @@
               "closed_at": "2022-09-13T11:30:53Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:30.936Z"
+          "lastPolledAt": "2026-12-25T09:11:39.040Z"
         }
       },
       {
@@ -25522,6 +26080,10 @@
             {
               "polled_at": "2026-12-24T08:59:20.217Z",
               "total": 1
+            },
+            {
+              "polled_at": "2026-12-25T09:11:28.675Z",
+              "total": 1
             }
           ],
           "totals": {
@@ -25530,7 +26092,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:20.217Z"
+          "lastUpdated": "2026-12-25T09:11:28.675Z"
         },
         "issues": {
           "totals": {
@@ -25548,7 +26110,7 @@
               "closed_at": null
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:31.196Z"
+          "lastPolledAt": "2026-12-25T09:11:39.298Z"
         }
       },
       {
@@ -25743,6 +26305,10 @@
             {
               "polled_at": "2026-12-24T08:59:20.552Z",
               "total": 1
+            },
+            {
+              "polled_at": "2026-12-25T09:11:29.038Z",
+              "total": 1
             }
           ],
           "totals": {
@@ -25751,7 +26317,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:20.552Z"
+          "lastUpdated": "2026-12-25T09:11:29.038Z"
         },
         "issues": {
           "totals": {
@@ -25761,7 +26327,7 @@
             "external_authors_all_time": 0
           },
           "recentExternal": [],
-          "lastPolledAt": "2026-12-24T08:59:31.377Z"
+          "lastPolledAt": "2026-12-25T09:11:39.553Z"
         }
       },
       {
@@ -25956,6 +26522,10 @@
             {
               "polled_at": "2026-12-24T08:59:20.922Z",
               "total": 2
+            },
+            {
+              "polled_at": "2026-12-25T09:11:29.407Z",
+              "total": 2
             }
           ],
           "totals": {
@@ -25964,7 +26534,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:20.922Z"
+          "lastUpdated": "2026-12-25T09:11:29.407Z"
         },
         "issues": {
           "totals": {
@@ -25989,7 +26559,7 @@
               "closed_at": null
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:31.639Z"
+          "lastPolledAt": "2026-12-25T09:11:39.845Z"
         }
       },
       {
@@ -26176,21 +26746,25 @@
             {
               "polled_at": "2026-12-24T08:59:21.349Z",
               "total": 113
+            },
+            {
+              "polled_at": "2026-12-25T09:11:29.777Z",
+              "total": 114
             }
           ],
           "totals": {
-            "total": 113,
-            "last30d": 0,
-            "last90d": 0,
-            "velocity30d": 0
+            "total": 114,
+            "last30d": 1,
+            "last90d": 1,
+            "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-24T08:59:21.349Z"
+          "lastUpdated": "2026-12-25T09:11:29.777Z"
         },
         "issues": {
           "totals": {
             "external_open": 37,
             "external_new_30d": 0,
-            "external_closed_30d": 1,
+            "external_closed_30d": 0,
             "external_authors_all_time": 163
           },
           "recentExternal": [
@@ -26335,7 +26909,7 @@
               "closed_at": "2025-10-28T10:24:48Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:32.418Z"
+          "lastPolledAt": "2026-12-25T09:11:40.759Z"
         }
       },
       {
@@ -26522,6 +27096,10 @@
             {
               "polled_at": "2026-12-24T08:59:21.703Z",
               "total": 22
+            },
+            {
+              "polled_at": "2026-12-25T09:11:30.224Z",
+              "total": 22
             }
           ],
           "totals": {
@@ -26530,7 +27108,7 @@
             "last90d": -1,
             "velocity30d": -0.033
           },
-          "lastUpdated": "2026-12-24T08:59:21.703Z"
+          "lastUpdated": "2026-12-25T09:11:30.224Z"
         },
         "issues": {
           "totals": {
@@ -26681,7 +27259,7 @@
               "closed_at": "2026-01-23T11:03:53Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:32.844Z"
+          "lastPolledAt": "2026-12-25T09:11:41.045Z"
         }
       },
       {
@@ -26868,6 +27446,10 @@
             {
               "polled_at": "2026-12-24T08:59:22.101Z",
               "total": 12
+            },
+            {
+              "polled_at": "2026-12-25T09:11:30.553Z",
+              "total": 12
             }
           ],
           "totals": {
@@ -26876,7 +27458,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:22.101Z"
+          "lastUpdated": "2026-12-25T09:11:30.553Z"
         },
         "issues": {
           "totals": {
@@ -27027,7 +27609,7 @@
               "closed_at": "2026-07-07T06:58:27Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:33.299Z"
+          "lastPolledAt": "2026-12-25T09:11:41.835Z"
         }
       },
       {
@@ -27214,6 +27796,10 @@
             {
               "polled_at": "2026-12-24T08:59:22.508Z",
               "total": 92
+            },
+            {
+              "polled_at": "2026-12-25T09:11:30.929Z",
+              "total": 92
             }
           ],
           "totals": {
@@ -27222,7 +27808,7 @@
             "last90d": 2,
             "velocity30d": 0.067
           },
-          "lastUpdated": "2026-12-24T08:59:22.508Z"
+          "lastUpdated": "2026-12-25T09:11:30.929Z"
         },
         "issues": {
           "totals": {
@@ -27373,7 +27959,7 @@
               "closed_at": "2026-09-12T21:00:59Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:33.617Z"
+          "lastPolledAt": "2026-12-25T09:11:42.523Z"
         }
       },
       {
@@ -27560,6 +28146,10 @@
             {
               "polled_at": "2026-12-24T08:59:22.845Z",
               "total": 14
+            },
+            {
+              "polled_at": "2026-12-25T09:11:31.273Z",
+              "total": 14
             }
           ],
           "totals": {
@@ -27568,7 +28158,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:22.845Z"
+          "lastUpdated": "2026-12-25T09:11:31.273Z"
         },
         "issues": {
           "totals": {
@@ -27719,7 +28309,7 @@
               "closed_at": "2025-07-02T07:54:08Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:34.026Z"
+          "lastPolledAt": "2026-12-25T09:11:42.857Z"
         }
       },
       {
@@ -27862,6 +28452,10 @@
             {
               "polled_at": "2026-12-24T08:59:23.226Z",
               "total": 19
+            },
+            {
+              "polled_at": "2026-12-25T09:11:31.689Z",
+              "total": 19
             }
           ],
           "totals": {
@@ -27870,7 +28464,7 @@
             "last90d": 1,
             "velocity30d": 0.033
           },
-          "lastUpdated": "2026-12-24T08:59:23.226Z"
+          "lastUpdated": "2026-12-25T09:11:31.689Z"
         },
         "issues": {
           "totals": {
@@ -28021,7 +28615,7 @@
               "closed_at": "2025-04-01T05:23:16Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:34.483Z"
+          "lastPolledAt": "2026-12-25T09:11:43.141Z"
         }
       },
       {
@@ -28164,6 +28758,10 @@
             {
               "polled_at": "2026-12-24T08:59:23.618Z",
               "total": 12
+            },
+            {
+              "polled_at": "2026-12-25T09:11:32.028Z",
+              "total": 12
             }
           ],
           "totals": {
@@ -28172,12 +28770,12 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:23.618Z"
+          "lastUpdated": "2026-12-25T09:11:32.028Z"
         },
         "issues": {
           "totals": {
             "external_open": 37,
-            "external_new_30d": 6,
+            "external_new_30d": 5,
             "external_closed_30d": 4,
             "external_authors_all_time": 56
           },
@@ -28323,7 +28921,7 @@
               "closed_at": "2026-03-14T10:13:42Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:34.893Z"
+          "lastPolledAt": "2026-12-25T09:11:43.543Z"
         }
       },
       {
@@ -28466,6 +29064,10 @@
             {
               "polled_at": "2026-12-24T08:59:23.989Z",
               "total": 30
+            },
+            {
+              "polled_at": "2026-12-25T09:11:32.398Z",
+              "total": 30
             }
           ],
           "totals": {
@@ -28474,7 +29076,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:23.989Z"
+          "lastUpdated": "2026-12-25T09:11:32.398Z"
         },
         "issues": {
           "totals": {
@@ -28625,7 +29227,7 @@
               "closed_at": "2026-09-03T12:46:21Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:35.698Z"
+          "lastPolledAt": "2026-12-25T09:11:43.884Z"
         }
       },
       {
@@ -28768,6 +29370,10 @@
             {
               "polled_at": "2026-12-24T08:59:24.341Z",
               "total": 10
+            },
+            {
+              "polled_at": "2026-12-25T09:11:32.747Z",
+              "total": 10
             }
           ],
           "totals": {
@@ -28776,7 +29382,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:24.341Z"
+          "lastUpdated": "2026-12-25T09:11:32.747Z"
         },
         "issues": {
           "totals": {
@@ -28927,7 +29533,7 @@
               "closed_at": "2026-08-10T14:00:19Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:36.039Z"
+          "lastPolledAt": "2026-12-25T09:11:44.308Z"
         }
       },
       {
@@ -29062,6 +29668,10 @@
             {
               "polled_at": "2026-12-24T08:59:24.687Z",
               "total": 14
+            },
+            {
+              "polled_at": "2026-12-25T09:11:33.117Z",
+              "total": 14
             }
           ],
           "totals": {
@@ -29070,7 +29680,7 @@
             "last90d": 2,
             "velocity30d": 0.067
           },
-          "lastUpdated": "2026-12-24T08:59:24.687Z"
+          "lastUpdated": "2026-12-25T09:11:33.117Z"
         },
         "issues": {
           "totals": {
@@ -29221,7 +29831,7 @@
               "closed_at": "2025-04-15T08:20:14Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:36.503Z"
+          "lastPolledAt": "2026-12-25T09:11:44.564Z"
         }
       },
       {
@@ -29356,6 +29966,10 @@
             {
               "polled_at": "2026-12-24T08:59:25.039Z",
               "total": 25
+            },
+            {
+              "polled_at": "2026-12-25T09:11:33.525Z",
+              "total": 25
             }
           ],
           "totals": {
@@ -29364,7 +29978,7 @@
             "last90d": 0,
             "velocity30d": 0
           },
-          "lastUpdated": "2026-12-24T08:59:25.039Z"
+          "lastUpdated": "2026-12-25T09:11:33.525Z"
         },
         "issues": {
           "totals": {
@@ -29515,7 +30129,7 @@
               "closed_at": "2024-06-08T13:10:18Z"
             }
           ],
-          "lastPolledAt": "2026-12-24T08:59:36.757Z"
+          "lastPolledAt": "2026-12-25T09:11:44.878Z"
         }
       }
     ]
@@ -40450,14 +41064,21 @@
             "year": null,
             "total": 10660166,
             "polled_at": "2026-12-24T08:59:37.525Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 10660524,
+            "polled_at": "2026-12-25T09:11:45.441Z"
           }
         ],
         "totals": {
-          "current_total": 10660166,
+          "current_total": 10660524,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-24T08:59:37.526Z"
+        "lastUpdated": "2026-12-25T09:11:45.442Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-fmc",
@@ -41546,14 +42167,21 @@
             "year": null,
             "total": 227432,
             "polled_at": "2026-12-24T08:59:37.566Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 227555,
+            "polled_at": "2026-12-25T09:11:45.490Z"
           }
         ],
         "totals": {
-          "current_total": 227432,
+          "current_total": 227555,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-24T08:59:37.566Z"
+        "lastUpdated": "2026-12-25T09:11:45.490Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-meraki",
@@ -42649,14 +43277,21 @@
             "year": null,
             "total": 1242939,
             "polled_at": "2026-12-24T08:59:37.601Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 1244016,
+            "polled_at": "2026-12-25T09:11:45.530Z"
           }
         ],
         "totals": {
-          "current_total": 1242939,
+          "current_total": 1244016,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-24T08:59:37.601Z"
+        "lastUpdated": "2026-12-25T09:11:45.530Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-iosxe",
@@ -43745,14 +44380,21 @@
             "year": null,
             "total": 1319780,
             "polled_at": "2026-12-24T08:59:37.649Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 1320132,
+            "polled_at": "2026-12-25T09:11:45.560Z"
           }
         ],
         "totals": {
-          "current_total": 1319780,
+          "current_total": 1320132,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-24T08:59:37.650Z"
+        "lastUpdated": "2026-12-25T09:11:45.560Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-catalystcenter",
@@ -44848,14 +45490,21 @@
             "year": null,
             "total": 224718,
             "polled_at": "2026-12-24T08:59:37.673Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 224884,
+            "polled_at": "2026-12-25T09:11:45.590Z"
           }
         ],
         "totals": {
-          "current_total": 224718,
+          "current_total": 224884,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-24T08:59:37.673Z"
+        "lastUpdated": "2026-12-25T09:11:45.590Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-nxos",
@@ -45853,14 +46502,21 @@
             "year": null,
             "total": 184520,
             "polled_at": "2026-12-24T08:59:37.704Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 184688,
+            "polled_at": "2026-12-25T09:11:45.618Z"
           }
         ],
         "totals": {
-          "current_total": 184520,
+          "current_total": 184688,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-24T08:59:37.705Z"
+        "lastUpdated": "2026-12-25T09:11:45.618Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-mso",
@@ -46858,14 +47514,21 @@
             "year": null,
             "total": 2956199,
             "polled_at": "2026-12-24T08:59:37.728Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 2956290,
+            "polled_at": "2026-12-25T09:11:45.643Z"
           }
         ],
         "totals": {
-          "current_total": 2956199,
+          "current_total": 2956290,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-24T08:59:37.728Z"
+        "lastUpdated": "2026-12-25T09:11:45.643Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-sdwan",
@@ -47863,14 +48526,21 @@
             "year": null,
             "total": 221850,
             "polled_at": "2026-12-24T08:59:37.760Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 221878,
+            "polled_at": "2026-12-25T09:11:45.687Z"
           }
         ],
         "totals": {
-          "current_total": 221850,
+          "current_total": 221878,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-24T08:59:37.760Z"
+        "lastUpdated": "2026-12-25T09:11:45.687Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-ise",
@@ -48868,14 +49538,21 @@
             "year": null,
             "total": 1584857,
             "polled_at": "2026-12-24T08:59:37.786Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 1585047,
+            "polled_at": "2026-12-25T09:11:45.718Z"
           }
         ],
         "totals": {
-          "current_total": 1584857,
+          "current_total": 1585047,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-24T08:59:37.786Z"
+        "lastUpdated": "2026-12-25T09:11:45.719Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-iosxr",
@@ -49845,14 +50522,21 @@
             "year": null,
             "total": 50938,
             "polled_at": "2026-12-24T08:59:37.833Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 50986,
+            "polled_at": "2026-12-25T09:11:45.755Z"
           }
         ],
         "totals": {
-          "current_total": 50938,
+          "current_total": 50986,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-24T08:59:37.833Z"
+        "lastUpdated": "2026-12-25T09:11:45.755Z"
       },
       {
         "repo": "CiscoDevNet/terraform-provider-intersight",
@@ -50822,14 +51506,21 @@
             "year": null,
             "total": 2796948,
             "polled_at": "2026-12-24T08:59:37.936Z"
+          },
+          {
+            "week": null,
+            "month": null,
+            "year": null,
+            "total": 2797308,
+            "polled_at": "2026-12-25T09:11:45.851Z"
           }
         ],
         "totals": {
-          "current_total": 2796948,
+          "current_total": 2797308,
           "week_delta_avg": 0,
           "month_delta_avg": 0
         },
-        "lastUpdated": "2026-12-24T08:59:37.936Z"
+        "lastUpdated": "2026-12-25T09:11:45.852Z"
       }
     ]
   }

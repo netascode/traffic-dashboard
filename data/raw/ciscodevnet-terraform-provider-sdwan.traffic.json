@@ -220,6 +220,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 62,
       "uniques": 57
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 90,
+      "uniques": 60
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 139,
+      "uniques": 106
     }
   ],
   "views": [
@@ -442,19 +452,29 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 25,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 35,
+      "uniques": 14
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 18,
+      "uniques": 13
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan",
       "title": "Overview",
-      "count": 89,
-      "uniques": 33
+      "count": 75,
+      "uniques": 32
     },
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/pulls",
       "title": "/pulls",
-      "count": 35,
+      "count": 30,
       "uniques": 9
     },
     {
@@ -466,25 +486,7 @@
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/pull/837",
       "title": "/pull/837",
-      "count": 24,
-      "uniques": 2
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/846",
-      "title": "/pull/846",
-      "count": 20,
-      "uniques": 2
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/839",
-      "title": "/pull/839",
-      "count": 18,
-      "uniques": 2
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/838",
-      "title": "/pull/838",
-      "count": 17,
+      "count": 21,
       "uniques": 2
     },
     {
@@ -494,33 +496,51 @@
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/842",
-      "title": "/pull/842",
+      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/848",
+      "title": "/pull/848",
       "count": 16,
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/848",
-      "title": "/pull/848",
-      "count": 16,
+      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/838",
+      "title": "/pull/838",
+      "count": 15,
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/845",
+      "title": "/pull/845",
+      "count": 15,
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/839",
+      "title": "/pull/839",
+      "count": 14,
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/842",
+      "title": "/pull/842",
+      "count": 14,
       "uniques": 2
     }
   ],
   "referrers": [
     {
       "referrer": "wwwin-github.cisco.com",
-      "count": 163,
+      "count": 161,
       "uniques": 4
     },
     {
       "referrer": "github.com",
-      "count": 29,
-      "uniques": 10
+      "count": 25,
+      "uniques": 11
     },
     {
       "referrer": "Google",
-      "count": 7,
-      "uniques": 5
+      "count": 5,
+      "uniques": 4
     },
     {
       "referrer": "developer.cisco.com",
@@ -534,28 +554,28 @@
     }
   ],
   "totals": {
-    "clones": 71712,
-    "uniqueClonerDays": 2900,
+    "clones": 71941,
+    "uniqueClonerDays": 3066,
     "peakDailyClones": 5602,
     "peakDailyUniqueCloners": 936,
-    "views": 1707,
-    "uniqueVisitorDays": 435,
+    "views": 1760,
+    "uniqueVisitorDays": 462,
     "peakDailyViews": 160,
     "peakDailyUniqueVisitors": 29,
-    "daysTracked": 44,
+    "daysTracked": 46,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-22T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-23T08:54:01.679Z",
+  "lastUpdated": "2026-12-25T09:11:22.156Z",
   "snapshot14d": {
-    "polled_at": "2026-12-23T08:54:01.679Z",
+    "polled_at": "2026-12-25T09:11:22.156Z",
     "views": {
-      "count": 763,
-      "uniques": 150
+      "count": 716,
+      "uniques": 155
     },
     "clones": {
-      "count": 1245,
-      "uniques": 749
+      "count": 1268,
+      "uniques": 783
     }
   }
 }

@@ -329,6 +329,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 42,
       "uniques": 13
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 27,
+      "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 22,
+      "uniques": 9
     }
   ],
   "views": [
@@ -661,34 +671,38 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 2094,
-    "uniqueClonerDays": 497,
+    "clones": 2143,
+    "uniqueClonerDays": 515,
     "peakDailyClones": 133,
     "peakDailyUniqueCloners": 26,
-    "views": 291,
-    "uniqueVisitorDays": 100,
+    "views": 292,
+    "uniqueVisitorDays": 101,
     "peakDailyViews": 29,
     "peakDailyUniqueVisitors": 6,
-    "daysTracked": 66,
+    "daysTracked": 68,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-22T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-24T08:59:08.177Z",
+  "lastUpdated": "2026-12-25T09:11:17.447Z",
   "popularPaths": [
     {
       "path": "/netascode/terraform-fmc-nac-fmc",
       "title": "Overview",
-      "count": 19,
-      "uniques": 10
-    },
-    {
-      "path": "/netascode/terraform-fmc-nac-fmc/pulls",
-      "title": "/pulls",
-      "count": 4,
-      "uniques": 4
+      "count": 15,
+      "uniques": 7
     },
     {
       "path": "/netascode/terraform-fmc-nac-fmc/blob/main/nac/manifest.yaml",
@@ -703,20 +717,14 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-fmc-nac-fmc/commits/main",
-      "title": "/commits/main",
+      "path": "/netascode/terraform-fmc-nac-fmc/pulls",
+      "title": "/pulls",
       "count": 3,
-      "uniques": 2
+      "uniques": 3
     },
     {
       "path": "/netascode/terraform-fmc-nac-fmc/issues",
       "title": "/issues",
-      "count": 3,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-fmc-nac-fmc/blob/main/fmc_devices_resolved.tf",
-      "title": "/blob/main/fmc_devices_resolved.tf",
       "count": 2,
       "uniques": 2
     },
@@ -737,16 +745,23 @@
       "title": "/actions/runs/50756812222/job/156626298112",
       "count": 2,
       "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-fmc-nac-fmc/commit/8f7a31c0510d718fb68d9da5edf2a664a40bbbea",
+      "title": "/commit/8f7a31c0510d718fb68d9da5edf2a664a40bbbea",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-fmc-nac-fmc/commits/main",
+      "title": "/commits/main",
+      "count": 2,
+      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "Google",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "referrer": "github.com",
       "count": 1,
       "uniques": 1
     },
@@ -758,14 +773,14 @@
   ],
   "repo": "netascode/terraform-fmc-nac-fmc",
   "snapshot14d": {
-    "polled_at": "2026-12-24T08:59:08.176Z",
+    "polled_at": "2026-12-25T09:11:17.446Z",
     "views": {
-      "count": 61,
-      "uniques": 19
+      "count": 47,
+      "uniques": 15
     },
     "clones": {
-      "count": 359,
-      "uniques": 67
+      "count": 367,
+      "uniques": 69
     }
   }
 }

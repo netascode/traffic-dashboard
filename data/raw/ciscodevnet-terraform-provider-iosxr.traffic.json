@@ -215,6 +215,16 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 22,
+      "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 14,
+      "uniques": 9
     }
   ],
   "views": [
@@ -432,38 +442,36 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 6,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 16,
+      "uniques": 13
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 14,
+      "uniques": 14
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr",
       "title": "Overview",
-      "count": 10,
-      "uniques": 10
+      "count": 13,
+      "uniques": 12
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/issues",
       "title": "/issues",
-      "count": 9,
-      "uniques": 9
+      "count": 8,
+      "uniques": 8
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pulls",
       "title": "/pulls",
-      "count": 9,
+      "count": 7,
       "uniques": 4
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/374",
-      "title": "/pull/374",
-      "count": 5,
-      "uniques": 1
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/tree/main",
-      "title": "/tree/main",
-      "count": 5,
-      "uniques": 1
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323",
@@ -472,8 +480,32 @@
       "uniques": 2
     },
     {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/374",
+      "title": "/pull/374",
+      "count": 4,
+      "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/tree/main",
+      "title": "/tree/main",
+      "count": 4,
+      "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/379",
+      "title": "/pull/379",
+      "count": 3,
+      "uniques": 1
+    },
+    {
       "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/SECURITY.md",
       "title": "/blob/main/SECURITY.md",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/10",
+      "title": "/pull/10",
       "count": 2,
       "uniques": 2
     },
@@ -482,25 +514,13 @@
       "title": "/pull/323/changes",
       "count": 2,
       "uniques": 1
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323/commits",
-      "title": "/pull/323/commits",
-      "count": 2,
-      "uniques": 1
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/actions/caches",
-      "title": "/actions/caches",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
       "count": 7,
-      "uniques": 4
+      "uniques": 5
     },
     {
       "referrer": "Google",
@@ -514,28 +534,28 @@
     }
   ],
   "totals": {
-    "clones": 996,
-    "uniqueClonerDays": 429,
+    "clones": 1032,
+    "uniqueClonerDays": 449,
     "peakDailyClones": 122,
     "peakDailyUniqueCloners": 30,
-    "views": 887,
-    "uniqueVisitorDays": 179,
+    "views": 917,
+    "uniqueVisitorDays": 206,
     "peakDailyViews": 133,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 43,
+    "daysTracked": 45,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-22T00:00:00Z"
+    "lastDay": "2026-12-24T00:00:00Z"
   },
-  "lastUpdated": "2026-12-23T08:54:02.085Z",
+  "lastUpdated": "2026-12-25T09:11:22.535Z",
   "snapshot14d": {
-    "polled_at": "2026-12-23T08:54:02.085Z",
+    "polled_at": "2026-12-25T09:11:22.535Z",
     "views": {
-      "count": 86,
-      "uniques": 62
+      "count": 107,
+      "uniques": 84
     },
     "clones": {
-      "count": 229,
-      "uniques": 95
+      "count": 139,
+      "uniques": 86
     }
   }
 }
