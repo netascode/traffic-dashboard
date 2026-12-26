@@ -280,6 +280,11 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 20,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 25,
+      "uniques": 5
     }
   ],
   "views": [
@@ -562,14 +567,19 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-ise-nac-ise",
       "title": "Overview",
-      "count": 13,
-      "uniques": 6
+      "count": 10,
+      "uniques": 5
     },
     {
       "path": "/netascode/terraform-ise-nac-ise/pulls",
@@ -608,14 +618,14 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-ise-nac-ise/activity",
-      "title": "/activity",
+      "path": "/netascode/terraform-ise-nac-ise/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
       "count": 1,
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-ise-nac-ise/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
+      "path": "/netascode/terraform-ise-nac-ise/blob/main/README.md",
+      "title": "/blob/main/README.md",
       "count": 1,
       "uniques": 1
     },
@@ -639,28 +649,28 @@
     }
   ],
   "totals": {
-    "clones": 2167,
-    "uniqueClonerDays": 678,
+    "clones": 2192,
+    "uniqueClonerDays": 683,
     "peakDailyClones": 194,
     "peakDailyUniqueCloners": 35,
-    "views": 370,
-    "uniqueVisitorDays": 139,
+    "views": 372,
+    "uniqueVisitorDays": 141,
     "peakDailyViews": 39,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 56,
+    "daysTracked": 57,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-24T00:00:00Z"
+    "lastDay": "2026-12-25T00:00:00Z"
   },
-  "lastUpdated": "2026-12-25T09:11:18.849Z",
+  "lastUpdated": "2026-12-26T08:47:28.397Z",
   "snapshot14d": {
-    "polled_at": "2026-12-25T09:11:18.849Z",
+    "polled_at": "2026-12-26T08:47:28.397Z",
     "views": {
-      "count": 39,
-      "uniques": 14
+      "count": 37,
+      "uniques": 15
     },
     "clones": {
-      "count": 582,
-      "uniques": 111
+      "count": 581,
+      "uniques": 108
     }
   }
 }

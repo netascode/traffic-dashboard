@@ -369,6 +369,11 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 5,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 4,
+      "uniques": 3
     }
   ],
   "views": [
@@ -741,28 +746,33 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "totals": {
-    "clones": 145,
-    "uniqueClonerDays": 102,
+    "clones": 149,
+    "uniqueClonerDays": 105,
     "peakDailyClones": 23,
     "peakDailyUniqueCloners": 7,
     "views": 383,
     "uniqueVisitorDays": 173,
     "peakDailyViews": 43,
     "peakDailyUniqueVisitors": 15,
-    "daysTracked": 74,
+    "daysTracked": 75,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-24T00:00:00Z"
+    "lastDay": "2026-12-25T00:00:00Z"
   },
-  "lastUpdated": "2026-12-25T09:11:17.060Z",
+  "lastUpdated": "2026-12-26T08:47:27.013Z",
   "popularPaths": [
     {
       "path": "/netascode/nac-branch",
       "title": "Overview",
-      "count": 41,
-      "uniques": 36
+      "count": 39,
+      "uniques": 34
     },
     {
       "path": "/netascode/nac-branch/blob/main/data/pods_variables.nac.yaml",
@@ -834,23 +844,18 @@
       "referrer": "Google",
       "count": 3,
       "uniques": 2
-    },
-    {
-      "referrer": "github.com",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "repo": "netascode/nac-branch",
   "snapshot14d": {
-    "polled_at": "2026-12-25T09:11:17.059Z",
+    "polled_at": "2026-12-26T08:47:27.012Z",
     "views": {
-      "count": 58,
-      "uniques": 41
+      "count": 56,
+      "uniques": 39
     },
     "clones": {
-      "count": 38,
-      "uniques": 31
+      "count": 40,
+      "uniques": 33
     }
   }
 }

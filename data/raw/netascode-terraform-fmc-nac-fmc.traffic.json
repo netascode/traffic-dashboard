@@ -339,6 +339,11 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 22,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 19,
+      "uniques": 6
     }
   ],
   "views": [
@@ -681,27 +686,32 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 2143,
-    "uniqueClonerDays": 515,
+    "clones": 2162,
+    "uniqueClonerDays": 521,
     "peakDailyClones": 133,
     "peakDailyUniqueCloners": 26,
-    "views": 292,
-    "uniqueVisitorDays": 101,
+    "views": 293,
+    "uniqueVisitorDays": 102,
     "peakDailyViews": 29,
     "peakDailyUniqueVisitors": 6,
-    "daysTracked": 68,
+    "daysTracked": 69,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-24T00:00:00Z"
+    "lastDay": "2026-12-25T00:00:00Z"
   },
-  "lastUpdated": "2026-12-25T09:11:17.447Z",
+  "lastUpdated": "2026-12-26T08:47:27.298Z",
   "popularPaths": [
     {
       "path": "/netascode/terraform-fmc-nac-fmc",
       "title": "Overview",
-      "count": 15,
+      "count": 14,
       "uniques": 7
     },
     {
@@ -717,8 +727,8 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-fmc-nac-fmc/pulls",
-      "title": "/pulls",
+      "path": "/netascode/terraform-fmc-nac-fmc/tree/v0.0.2",
+      "title": "/tree/v0.0.2",
       "count": 3,
       "uniques": 3
     },
@@ -735,8 +745,8 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-fmc-nac-fmc/tree/v0.0.2",
-      "title": "/tree/v0.0.2",
+      "path": "/netascode/terraform-fmc-nac-fmc/pulls",
+      "title": "/pulls",
       "count": 2,
       "uniques": 2
     },
@@ -773,14 +783,14 @@
   ],
   "repo": "netascode/terraform-fmc-nac-fmc",
   "snapshot14d": {
-    "polled_at": "2026-12-25T09:11:17.446Z",
+    "polled_at": "2026-12-26T08:47:27.298Z",
     "views": {
-      "count": 47,
+      "count": 46,
       "uniques": 15
     },
     "clones": {
-      "count": 367,
-      "uniques": 69
+      "count": 368,
+      "uniques": 67
     }
   }
 }

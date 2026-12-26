@@ -260,6 +260,21 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 12,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 13,
+      "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 21,
+      "uniques": 15
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 11,
+      "uniques": 7
     }
   ],
   "views": [
@@ -522,31 +537,40 @@
       "timestamp": "2026-12-22T00:00:00Z",
       "count": 11,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 5,
+      "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 3,
+      "uniques": 3
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-validate",
       "title": "Overview",
-      "count": 47,
-      "uniques": 39
+      "count": 40,
+      "uniques": 33
     },
     {
       "path": "/netascode/nac-validate/releases",
       "title": "/releases",
-      "count": 11,
-      "uniques": 4
+      "count": 7,
+      "uniques": 3
     },
     {
       "path": "/netascode/nac-validate/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
-      "count": 9,
-      "uniques": 7
-    },
-    {
-      "path": "/netascode/nac-validate/tree/main/nac_validate",
-      "title": "/tree/main/nac_validate",
-      "count": 5,
+      "count": 6,
       "uniques": 4
     },
     {
@@ -562,12 +586,6 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/nac-validate/pull/419",
-      "title": "/pull/419",
-      "count": 3,
-      "uniques": 1
-    },
-    {
       "path": "/netascode/nac-validate/blob/main/tests/unit/test_cli.py",
       "title": "/blob/main/tests/unit/test_cli.py",
       "count": 2,
@@ -580,17 +598,29 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/nac-validate/pulls",
-      "title": "/pulls",
+      "path": "/netascode/nac-validate/pull/419",
+      "title": "/pull/419",
       "count": 2,
-      "uniques": 2
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-validate/activity",
+      "title": "/activity",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-validate/blob/main/.github/workflows/release.yml",
+      "title": "/blob/main/.github/workflows/release.yml",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 12,
-      "uniques": 11
+      "count": 9,
+      "uniques": 9
     },
     {
       "referrer": "Google",
@@ -624,28 +654,28 @@
     }
   ],
   "totals": {
-    "clones": 1766,
-    "uniqueClonerDays": 596,
+    "clones": 1811,
+    "uniqueClonerDays": 627,
     "peakDailyClones": 564,
     "peakDailyUniqueCloners": 89,
-    "views": 650,
-    "uniqueVisitorDays": 283,
+    "views": 658,
+    "uniqueVisitorDays": 291,
     "peakDailyViews": 66,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 52,
+    "daysTracked": 55,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-22T00:00:00Z"
+    "lastDay": "2026-12-25T00:00:00Z"
   },
-  "lastUpdated": "2026-12-24T08:59:10.837Z",
+  "lastUpdated": "2026-12-26T08:47:29.314Z",
   "snapshot14d": {
-    "polled_at": "2026-12-24T08:59:10.836Z",
+    "polled_at": "2026-12-26T08:47:29.314Z",
     "views": {
-      "count": 110,
-      "uniques": 52
+      "count": 86,
+      "uniques": 44
     },
     "clones": {
-      "count": 264,
-      "uniques": 156
+      "count": 254,
+      "uniques": 148
     }
   }
 }

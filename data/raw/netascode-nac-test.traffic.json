@@ -270,6 +270,11 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 113,
       "uniques": 19
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 48,
+      "uniques": 7
     }
   ],
   "views": [
@@ -542,14 +547,19 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 4,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 5,
+      "uniques": 5
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-test",
       "title": "Overview",
-      "count": 37,
-      "uniques": 28
+      "count": 32,
+      "uniques": 24
     },
     {
       "path": "/netascode/nac-test/pulls",
@@ -566,7 +576,7 @@
     {
       "path": "/netascode/nac-test/tags",
       "title": "/tags",
-      "count": 3,
+      "count": 4,
       "uniques": 3
     },
     {
@@ -582,35 +592,35 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/nac-test/tree/main/dev-docs",
-      "title": "/tree/main/dev-docs",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "path": "/netascode/nac-test/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
       "count": 2,
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-test/tree/main",
-      "title": "/tree/main",
-      "count": 2,
+      "path": "/netascode/nac-test/commits/main",
+      "title": "/commits/main",
+      "count": 1,
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-test/tree/main/nac_test",
-      "title": "/tree/main/nac_test",
-      "count": 2,
+      "path": "/netascode/nac-test/forks",
+      "title": "/forks",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-test/issues",
+      "title": "/issues",
+      "count": 1,
       "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 15,
-      "uniques": 8
+      "count": 12,
+      "uniques": 7
     },
     {
       "referrer": "Google",
@@ -626,36 +636,31 @@
       "referrer": "DuckDuckGo",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "referrer": "powerpoint.officeapps.live.com",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 3339,
-    "uniqueClonerDays": 788,
+    "clones": 3387,
+    "uniqueClonerDays": 795,
     "peakDailyClones": 371,
     "peakDailyUniqueCloners": 130,
-    "views": 800,
-    "uniqueVisitorDays": 282,
+    "views": 805,
+    "uniqueVisitorDays": 287,
     "peakDailyViews": 85,
     "peakDailyUniqueVisitors": 13,
-    "daysTracked": 54,
+    "daysTracked": 55,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-24T00:00:00Z"
+    "lastDay": "2026-12-25T00:00:00Z"
   },
-  "lastUpdated": "2026-12-25T09:11:19.821Z",
+  "lastUpdated": "2026-12-26T08:47:29.169Z",
   "snapshot14d": {
-    "polled_at": "2026-12-25T09:11:19.821Z",
+    "polled_at": "2026-12-26T08:47:29.169Z",
     "views": {
-      "count": 101,
+      "count": 94,
       "uniques": 59
     },
     "clones": {
-      "count": 292,
-      "uniques": 136
+      "count": 326,
+      "uniques": 131
     }
   }
 }

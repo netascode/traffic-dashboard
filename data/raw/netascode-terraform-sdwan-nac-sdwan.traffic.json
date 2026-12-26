@@ -280,6 +280,11 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 21,
       "uniques": 13
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 15,
+      "uniques": 11
     }
   ],
   "views": [
@@ -562,14 +567,19 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 10,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 6,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan",
       "title": "Overview",
-      "count": 60,
-      "uniques": 31
+      "count": 58,
+      "uniques": 30
     },
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan/tags",
@@ -578,16 +588,16 @@
       "uniques": 8
     },
     {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main/nac",
-      "title": "/tree/main/nac",
-      "count": 11,
-      "uniques": 8
-    },
-    {
       "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main",
       "title": "/tree/main",
       "count": 11,
       "uniques": 4
+    },
+    {
+      "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main/nac",
+      "title": "/tree/main/nac",
+      "count": 10,
+      "uniques": 7
     },
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan/tree/v1.6.0",
@@ -629,17 +639,17 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 23,
+      "count": 24,
       "uniques": 10
     },
     {
       "referrer": "Google",
-      "count": 9,
+      "count": 8,
       "uniques": 6
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 6,
+      "count": 5,
       "uniques": 4
     },
     {
@@ -654,27 +664,27 @@
     }
   ],
   "totals": {
-    "clones": 5113,
-    "uniqueClonerDays": 1294,
+    "clones": 5128,
+    "uniqueClonerDays": 1305,
     "peakDailyClones": 341,
     "peakDailyUniqueCloners": 113,
-    "views": 1413,
-    "uniqueVisitorDays": 359,
+    "views": 1419,
+    "uniqueVisitorDays": 361,
     "peakDailyViews": 108,
     "peakDailyUniqueVisitors": 17,
-    "daysTracked": 56,
+    "daysTracked": 57,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-24T00:00:00Z"
+    "lastDay": "2026-12-25T00:00:00Z"
   },
-  "lastUpdated": "2026-12-25T09:11:18.661Z",
+  "lastUpdated": "2026-12-26T08:47:28.250Z",
   "snapshot14d": {
-    "polled_at": "2026-12-25T09:11:18.661Z",
+    "polled_at": "2026-12-26T08:47:28.250Z",
     "views": {
-      "count": 253,
-      "uniques": 47
+      "count": 249,
+      "uniques": 43
     },
     "clones": {
-      "count": 1070,
+      "count": 994,
       "uniques": 123
     }
   }

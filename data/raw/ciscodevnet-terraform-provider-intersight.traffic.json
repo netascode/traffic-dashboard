@@ -225,6 +225,11 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 14,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 24,
+      "uniques": 11
     }
   ],
   "views": [
@@ -452,31 +457,30 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 8,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 4,
+      "uniques": 4
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-intersight/issues",
       "title": "/issues",
-      "count": 32,
-      "uniques": 13
+      "count": 31,
+      "uniques": 12
     },
     {
       "path": "/CiscoDevNet/terraform-provider-intersight",
       "title": "Overview",
-      "count": 17,
-      "uniques": 13
+      "count": 16,
+      "uniques": 12
     },
     {
       "path": "/CiscoDevNet/terraform-provider-intersight/pulls",
       "title": "/pulls",
       "count": 7,
-      "uniques": 5
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/README.md",
-      "title": "/blob/main/README.md",
-      "count": 5,
       "uniques": 5
     },
     {
@@ -486,9 +490,9 @@
       "uniques": 4
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-intersight/releases/tag/v1.0.82",
-      "title": "/releases/tag/v1.0.82",
-      "count": 5,
+      "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/README.md",
+      "title": "/blob/main/README.md",
+      "count": 4,
       "uniques": 4
     },
     {
@@ -510,16 +514,22 @@
       "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/USERGUIDE.md",
-      "title": "/blob/main/USERGUIDE.md",
+      "path": "/CiscoDevNet/terraform-provider-intersight/blob/c814df9fe5393c9617ed96431f17edc26dd3508c/.go-version",
+      "title": "/blob/c814df9fe5393c9617ed96431f17edc26dd3508c/.go-version",
       "count": 3,
-      "uniques": 3
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-intersight/issues/337",
+      "title": "/issues/337",
+      "count": 3,
+      "uniques": 2
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 7,
+      "count": 6,
       "uniques": 4
     },
     {
@@ -539,28 +549,28 @@
     }
   ],
   "totals": {
-    "clones": 1229,
-    "uniqueClonerDays": 340,
+    "clones": 1253,
+    "uniqueClonerDays": 351,
     "peakDailyClones": 152,
     "peakDailyUniqueCloners": 22,
-    "views": 574,
-    "uniqueVisitorDays": 276,
+    "views": 578,
+    "uniqueVisitorDays": 280,
     "peakDailyViews": 36,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 45,
+    "daysTracked": 46,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-24T00:00:00Z"
+    "lastDay": "2026-12-25T00:00:00Z"
   },
-  "lastUpdated": "2026-12-25T09:11:22.746Z",
+  "lastUpdated": "2026-12-26T08:47:31.543Z",
   "snapshot14d": {
-    "polled_at": "2026-12-25T09:11:22.746Z",
+    "polled_at": "2026-12-26T08:47:31.543Z",
     "views": {
-      "count": 182,
-      "uniques": 95
+      "count": 175,
+      "uniques": 92
     },
     "clones": {
-      "count": 246,
-      "uniques": 60
+      "count": 253,
+      "uniques": 62
     }
   }
 }

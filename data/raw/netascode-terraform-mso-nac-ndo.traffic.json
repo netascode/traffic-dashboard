@@ -280,6 +280,11 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 62,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 13,
+      "uniques": 4
     }
   ],
   "views": [
@@ -562,13 +567,18 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-mso-nac-ndo/pulls",
       "title": "/pulls",
-      "count": 36,
+      "count": 33,
       "uniques": 3
     },
     {
@@ -598,7 +608,7 @@
     {
       "path": "/netascode/terraform-mso-nac-ndo/pull/101/changes",
       "title": "/pull/101/changes",
-      "count": 8,
+      "count": 7,
       "uniques": 2
     },
     {
@@ -608,22 +618,22 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/terraform-mso-nac-ndo/tags",
-      "title": "/tags",
-      "count": 5,
-      "uniques": 2
-    },
-    {
       "path": "/netascode/terraform-mso-nac-ndo/issues/48",
       "title": "/issues/48",
       "count": 4,
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-mso-nac-ndo/pull/103",
-      "title": "/pull/103",
+      "path": "/netascode/terraform-mso-nac-ndo/pull/102",
+      "title": "/pull/102",
       "count": 4,
-      "uniques": 2
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-mso-nac-ndo/tags",
+      "title": "/tags",
+      "count": 4,
+      "uniques": 1
     }
   ],
   "referrers": [
@@ -636,36 +646,31 @@
       "referrer": "github.com",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "referrer": "teams.public.onecdn.static.microsoft",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 3728,
-    "uniqueClonerDays": 676,
+    "clones": 3741,
+    "uniqueClonerDays": 680,
     "peakDailyClones": 290,
     "peakDailyUniqueCloners": 48,
-    "views": 578,
-    "uniqueVisitorDays": 154,
+    "views": 579,
+    "uniqueVisitorDays": 155,
     "peakDailyViews": 45,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 56,
+    "daysTracked": 57,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-24T00:00:00Z"
+    "lastDay": "2026-12-25T00:00:00Z"
   },
-  "lastUpdated": "2026-12-25T09:11:18.459Z",
+  "lastUpdated": "2026-12-26T08:47:28.102Z",
   "snapshot14d": {
-    "polled_at": "2026-12-25T09:11:18.458Z",
+    "polled_at": "2026-12-26T08:47:28.102Z",
     "views": {
-      "count": 169,
-      "uniques": 20
+      "count": 159,
+      "uniques": 19
     },
     "clones": {
-      "count": 879,
-      "uniques": 146
+      "count": 850,
+      "uniques": 134
     }
   }
 }

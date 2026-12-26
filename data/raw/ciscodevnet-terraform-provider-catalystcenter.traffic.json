@@ -230,6 +230,11 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 30,
       "uniques": 19
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 60,
+      "uniques": 20
     }
   ],
   "views": [
@@ -462,20 +467,25 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 6,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 8,
+      "uniques": 8
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-catalystcenter",
       "title": "Overview",
-      "count": 63,
+      "count": 47,
       "uniques": 17
     },
     {
       "path": "/CiscoDevNet/terraform-provider-catalystcenter/pulls",
       "title": "/pulls",
-      "count": 28,
-      "uniques": 11
+      "count": 25,
+      "uniques": 10
     },
     {
       "path": "/CiscoDevNet/terraform-provider-catalystcenter/issues",
@@ -486,14 +496,8 @@
     {
       "path": "/CiscoDevNet/terraform-provider-catalystcenter/pull/572",
       "title": "/pull/572",
-      "count": 11,
+      "count": 12,
       "uniques": 4
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-catalystcenter/commits/main",
-      "title": "/commits/main",
-      "count": 8,
-      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-catalystcenter/graphs/contributors",
@@ -508,38 +512,44 @@
       "uniques": 5
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-catalystcenter/releases/tag/v0.6.11",
-      "title": "/releases/tag/v0.6.11",
-      "count": 5,
-      "uniques": 4
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-catalystcenter/pull/564",
-      "title": "/pull/564",
+      "path": "/CiscoDevNet/terraform-provider-catalystcenter/tree/main/docs",
+      "title": "/tree/main/docs",
       "count": 4,
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-catalystcenter/pull/568",
-      "title": "/pull/568",
+      "path": "/CiscoDevNet/terraform-provider-catalystcenter/commits/main",
+      "title": "/commits/main",
       "count": 4,
       "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-catalystcenter/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-catalystcenter/issues/571",
+      "title": "/issues/571",
+      "count": 3,
+      "uniques": 2
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
       "count": 17,
-      "uniques": 4
+      "uniques": 5
     },
     {
       "referrer": "Google",
-      "count": 8,
+      "count": 6,
       "uniques": 3
     },
     {
       "referrer": "wwwin-github.cisco.com",
-      "count": 5,
+      "count": 3,
       "uniques": 1
     },
     {
@@ -549,28 +559,28 @@
     }
   ],
   "totals": {
-    "clones": 29104,
-    "uniqueClonerDays": 852,
+    "clones": 29164,
+    "uniqueClonerDays": 872,
     "peakDailyClones": 2396,
     "peakDailyUniqueCloners": 48,
-    "views": 1685,
-    "uniqueVisitorDays": 264,
+    "views": 1693,
+    "uniqueVisitorDays": 272,
     "peakDailyViews": 308,
     "peakDailyUniqueVisitors": 19,
-    "daysTracked": 46,
+    "daysTracked": 47,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-24T00:00:00Z"
+    "lastDay": "2026-12-25T00:00:00Z"
   },
-  "lastUpdated": "2026-12-25T09:11:21.573Z",
+  "lastUpdated": "2026-12-26T08:47:30.603Z",
   "snapshot14d": {
-    "polled_at": "2026-12-25T09:11:21.573Z",
+    "polled_at": "2026-12-26T08:47:30.603Z",
     "views": {
-      "count": 274,
-      "uniques": 61
+      "count": 224,
+      "uniques": 63
     },
     "clones": {
-      "count": 430,
-      "uniques": 218
+      "count": 431,
+      "uniques": 197
     }
   }
 }
