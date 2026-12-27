@@ -235,6 +235,11 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 104,
       "uniques": 64
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 66,
+      "uniques": 58
     }
   ],
   "views": [
@@ -472,19 +477,24 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 19,
       "uniques": 12
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 11,
+      "uniques": 11
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan",
       "title": "Overview",
-      "count": 66,
-      "uniques": 30
+      "count": 67,
+      "uniques": 31
     },
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/pulls",
       "title": "/pulls",
-      "count": 25,
+      "count": 24,
       "uniques": 9
     },
     {
@@ -544,7 +554,7 @@
     },
     {
       "referrer": "github.com",
-      "count": 24,
+      "count": 23,
       "uniques": 11
     },
     {
@@ -564,28 +574,28 @@
     }
   ],
   "totals": {
-    "clones": 72045,
-    "uniqueClonerDays": 3130,
+    "clones": 72111,
+    "uniqueClonerDays": 3188,
     "peakDailyClones": 5602,
     "peakDailyUniqueCloners": 936,
-    "views": 1779,
-    "uniqueVisitorDays": 474,
+    "views": 1790,
+    "uniqueVisitorDays": 485,
     "peakDailyViews": 160,
     "peakDailyUniqueVisitors": 29,
-    "daysTracked": 47,
+    "daysTracked": 48,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-25T00:00:00Z"
+    "lastDay": "2026-12-26T00:00:00Z"
   },
-  "lastUpdated": "2026-12-26T08:47:31.093Z",
+  "lastUpdated": "2026-12-27T08:59:10.113Z",
   "snapshot14d": {
-    "polled_at": "2026-12-26T08:47:31.093Z",
+    "polled_at": "2026-12-27T08:59:10.113Z",
     "views": {
-      "count": 682,
-      "uniques": 161
+      "count": 689,
+      "uniques": 168
     },
     "clones": {
-      "count": 1277,
-      "uniques": 792
+      "count": 1285,
+      "uniques": 791
     }
   }
 }

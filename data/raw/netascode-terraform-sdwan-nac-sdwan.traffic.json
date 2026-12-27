@@ -285,6 +285,11 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 15,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 8,
+      "uniques": 7
     }
   ],
   "views": [
@@ -572,13 +577,18 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 6,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 2,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan",
       "title": "Overview",
-      "count": 58,
+      "count": 59,
       "uniques": 30
     },
     {
@@ -624,16 +634,16 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/blob/main/sdwan_configuration_groups.tf",
-      "title": "/blob/main/sdwan_configuration_groups.tf",
-      "count": 7,
-      "uniques": 2
-    },
-    {
       "path": "/netascode/terraform-sdwan-nac-sdwan/commit/f497cc773f268b2205aa80946200caac04cb9039",
       "title": "/commit/f497cc773f268b2205aa80946200caac04cb9039",
       "count": 6,
       "uniques": 2
+    },
+    {
+      "path": "/netascode/terraform-sdwan-nac-sdwan/blob/main/sdwan_configuration_groups.tf",
+      "title": "/blob/main/sdwan_configuration_groups.tf",
+      "count": 6,
+      "uniques": 1
     }
   ],
   "referrers": [
@@ -644,8 +654,8 @@
     },
     {
       "referrer": "Google",
-      "count": 8,
-      "uniques": 6
+      "count": 7,
+      "uniques": 5
     },
     {
       "referrer": "netascode.cisco.com",
@@ -664,28 +674,28 @@
     }
   ],
   "totals": {
-    "clones": 5128,
-    "uniqueClonerDays": 1305,
+    "clones": 5136,
+    "uniqueClonerDays": 1312,
     "peakDailyClones": 341,
     "peakDailyUniqueCloners": 113,
-    "views": 1419,
-    "uniqueVisitorDays": 361,
+    "views": 1421,
+    "uniqueVisitorDays": 362,
     "peakDailyViews": 108,
     "peakDailyUniqueVisitors": 17,
-    "daysTracked": 57,
+    "daysTracked": 58,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-25T00:00:00Z"
+    "lastDay": "2026-12-26T00:00:00Z"
   },
-  "lastUpdated": "2026-12-26T08:47:28.250Z",
+  "lastUpdated": "2026-12-27T08:59:06.915Z",
   "snapshot14d": {
-    "polled_at": "2026-12-26T08:47:28.250Z",
+    "polled_at": "2026-12-27T08:59:06.915Z",
     "views": {
       "count": 249,
       "uniques": 43
     },
     "clones": {
-      "count": 994,
-      "uniques": 123
+      "count": 976,
+      "uniques": 122
     }
   }
 }

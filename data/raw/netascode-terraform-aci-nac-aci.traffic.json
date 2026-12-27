@@ -344,6 +344,16 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 209,
       "uniques": 129
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 138,
+      "uniques": 112
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 132,
+      "uniques": 114
     }
   ],
   "views": [
@@ -691,33 +701,43 @@
       "timestamp": "2026-12-24T00:00:00Z",
       "count": 18,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-25T00:00:00Z",
+      "count": 6,
+      "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 27,
+      "uniques": 7
     }
   ],
   "totals": {
-    "clones": 27968,
-    "uniqueClonerDays": 4338,
+    "clones": 28238,
+    "uniqueClonerDays": 4564,
     "peakDailyClones": 1741,
     "peakDailyUniqueCloners": 161,
-    "views": 3502,
-    "uniqueVisitorDays": 901,
+    "views": 3535,
+    "uniqueVisitorDays": 914,
     "peakDailyViews": 192,
     "peakDailyUniqueVisitors": 29,
-    "daysTracked": 69,
+    "daysTracked": 71,
     "firstDay": "2026-07-14T00:00:00Z",
-    "lastDay": "2026-12-24T00:00:00Z"
+    "lastDay": "2026-12-26T00:00:00Z"
   },
-  "lastUpdated": "2026-12-25T09:11:17.263Z",
+  "lastUpdated": "2026-12-27T08:59:05.598Z",
   "popularPaths": [
     {
       "path": "/netascode/terraform-aci-nac-aci",
       "title": "Overview",
-      "count": 140,
-      "uniques": 54
+      "count": 132,
+      "uniques": 47
     },
     {
       "path": "/netascode/terraform-aci-nac-aci/issues",
       "title": "/issues",
-      "count": 61,
+      "count": 60,
       "uniques": 10
     },
     {
@@ -729,25 +749,25 @@
     {
       "path": "/netascode/terraform-aci-nac-aci/pulls",
       "title": "/pulls",
-      "count": 44,
-      "uniques": 13
+      "count": 40,
+      "uniques": 10
     },
     {
       "path": "/netascode/terraform-aci-nac-aci/issues/468",
       "title": "/issues/468",
-      "count": 24,
-      "uniques": 6
-    },
-    {
-      "path": "/netascode/terraform-aci-nac-aci/blob/main/defaults/defaults.yaml",
-      "title": "/blob/main/defaults/defaults.yaml",
-      "count": 23,
+      "count": 25,
       "uniques": 7
     },
     {
       "path": "/netascode/terraform-aci-nac-aci/issues/451",
       "title": "/issues/451",
       "count": 20,
+      "uniques": 5
+    },
+    {
+      "path": "/netascode/terraform-aci-nac-aci/blob/main/defaults/defaults.yaml",
+      "title": "/blob/main/defaults/defaults.yaml",
+      "count": 19,
       "uniques": 5
     },
     {
@@ -759,29 +779,24 @@
     {
       "path": "/netascode/terraform-aci-nac-aci/blob/main/nac/schema.yaml",
       "title": "/blob/main/nac/schema.yaml",
-      "count": 14,
-      "uniques": 8
+      "count": 15,
+      "uniques": 9
     },
     {
       "path": "/netascode/terraform-aci-nac-aci/tree/main/nac",
       "title": "/tree/main/nac",
-      "count": 14,
-      "uniques": 6
+      "count": 11,
+      "uniques": 4
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 40,
-      "uniques": 18
+      "count": 35,
+      "uniques": 17
     },
     {
       "referrer": "Google",
-      "count": 5,
-      "uniques": 4
-    },
-    {
-      "referrer": "netascode.cisco.com",
       "count": 4,
       "uniques": 3
     },
@@ -794,6 +809,11 @@
       "referrer": "teams.public.onecdn.static.microsoft",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "referrer": "netascode.cisco.com",
+      "count": 3,
+      "uniques": 2
     },
     {
       "referrer": "ciscolive.com",
@@ -816,21 +836,21 @@
       "uniques": 1
     },
     {
-      "referrer": "ecosia.org",
+      "referrer": "wwwin-github.cisco.com",
       "count": 1,
       "uniques": 1
     }
   ],
   "repo": "netascode/terraform-aci-nac-aci",
   "snapshot14d": {
-    "polled_at": "2026-12-25T09:11:17.262Z",
+    "polled_at": "2026-12-27T08:59:05.598Z",
     "views": {
-      "count": 763,
-      "uniques": 144
+      "count": 730,
+      "uniques": 145
     },
     "clones": {
-      "count": 5712,
-      "uniques": 1262
+      "count": 4629,
+      "uniques": 1266
     }
   }
 }

@@ -235,6 +235,11 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 82,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 15,
+      "uniques": 9
     }
   ],
   "views": [
@@ -472,14 +477,19 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 11,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 13,
+      "uniques": 13
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-mso",
       "title": "Overview",
-      "count": 13,
-      "uniques": 9
+      "count": 12,
+      "uniques": 8
     },
     {
       "path": "/CiscoDevNet/terraform-provider-mso/issues",
@@ -518,37 +528,32 @@
       "uniques": 2
     },
     {
+      "path": "/CiscoDevNet/terraform-provider-mso/issues/10",
+      "title": "/issues/10",
+      "count": 2,
+      "uniques": 2
+    },
+    {
       "path": "/CiscoDevNet/terraform-provider-mso/issues/358",
       "title": "/issues/358",
       "count": 2,
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-mso/issues/597",
-      "title": "/issues/597",
-      "count": 2,
-      "uniques": 2
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-mso/labels/new_datasource",
-      "title": "/labels/new_datasource",
+      "path": "/CiscoDevNet/terraform-provider-mso/issues/59",
+      "title": "/issues/59",
       "count": 2,
       "uniques": 2
     }
   ],
   "referrers": [
     {
-      "referrer": "github.com",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "referrer": "developer.cisco.com",
       "count": 2,
       "uniques": 1
     },
     {
-      "referrer": "Google",
+      "referrer": "github.com",
       "count": 1,
       "uniques": 1
     },
@@ -559,28 +564,28 @@
     }
   ],
   "totals": {
-    "clones": 1865,
-    "uniqueClonerDays": 645,
+    "clones": 1880,
+    "uniqueClonerDays": 654,
     "peakDailyClones": 271,
     "peakDailyUniqueCloners": 40,
-    "views": 1114,
-    "uniqueVisitorDays": 301,
+    "views": 1127,
+    "uniqueVisitorDays": 314,
     "peakDailyViews": 212,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 47,
+    "daysTracked": 48,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-25T00:00:00Z"
+    "lastDay": "2026-12-26T00:00:00Z"
   },
-  "lastUpdated": "2026-12-26T08:47:30.944Z",
+  "lastUpdated": "2026-12-27T08:59:09.950Z",
   "snapshot14d": {
-    "polled_at": "2026-12-26T08:47:30.944Z",
+    "polled_at": "2026-12-27T08:59:09.950Z",
     "views": {
-      "count": 128,
-      "uniques": 85
+      "count": 135,
+      "uniques": 91
     },
     "clones": {
-      "count": 403,
-      "uniques": 130
+      "count": 374,
+      "uniques": 121
     }
   }
 }

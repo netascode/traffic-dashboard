@@ -230,6 +230,11 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 23,
       "uniques": 16
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 12,
+      "uniques": 10
     }
   ],
   "views": [
@@ -462,6 +467,11 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 14,
       "uniques": 14
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 8,
+      "uniques": 8
     }
   ],
   "popularPaths": [
@@ -508,12 +518,6 @@
       "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/SECURITY.md",
-      "title": "/blob/main/SECURITY.md",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pull/10",
       "title": "/pull/10",
       "count": 2,
@@ -524,13 +528,19 @@
       "title": "/pull/323/changes",
       "count": 2,
       "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/actions/caches",
+      "title": "/actions/caches",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 7,
-      "uniques": 5
+      "count": 6,
+      "uniques": 4
     },
     {
       "referrer": "Google",
@@ -544,28 +554,28 @@
     }
   ],
   "totals": {
-    "clones": 1055,
-    "uniqueClonerDays": 465,
+    "clones": 1067,
+    "uniqueClonerDays": 475,
     "peakDailyClones": 122,
     "peakDailyUniqueCloners": 30,
-    "views": 931,
-    "uniqueVisitorDays": 220,
+    "views": 939,
+    "uniqueVisitorDays": 228,
     "peakDailyViews": 133,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 46,
+    "daysTracked": 47,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-25T00:00:00Z"
+    "lastDay": "2026-12-26T00:00:00Z"
   },
-  "lastUpdated": "2026-12-26T08:47:31.392Z",
+  "lastUpdated": "2026-12-27T08:59:10.517Z",
   "snapshot14d": {
-    "polled_at": "2026-12-26T08:47:31.392Z",
+    "polled_at": "2026-12-27T08:59:10.517Z",
     "views": {
-      "count": 117,
-      "uniques": 95
+      "count": 122,
+      "uniques": 100
     },
     "clones": {
-      "count": 154,
-      "uniques": 93
+      "count": 147,
+      "uniques": 92
     }
   }
 }

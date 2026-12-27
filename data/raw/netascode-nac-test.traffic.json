@@ -275,6 +275,11 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 48,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 12,
+      "uniques": 9
     }
   ],
   "views": [
@@ -552,6 +557,11 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 5,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 14,
+      "uniques": 14
     }
   ],
   "popularPaths": [
@@ -580,21 +590,15 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/nac-test/blob/main/pyproject.toml",
-      "title": "/blob/main/pyproject.toml",
-      "count": 2,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/nac-test/issues/407",
-      "title": "/issues/407",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "path": "/netascode/nac-test/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
       "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-test/blob/main/pyproject.toml",
+      "title": "/blob/main/pyproject.toml",
+      "count": 1,
       "uniques": 1
     },
     {
@@ -614,6 +618,12 @@
       "title": "/issues",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-test/issues/405",
+      "title": "/issues/405",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "referrers": [
@@ -624,13 +634,13 @@
     },
     {
       "referrer": "Google",
-      "count": 4,
-      "uniques": 4
+      "count": 3,
+      "uniques": 3
     },
     {
       "referrer": "Bing",
-      "count": 1,
-      "uniques": 1
+      "count": 2,
+      "uniques": 2
     },
     {
       "referrer": "DuckDuckGo",
@@ -639,28 +649,28 @@
     }
   ],
   "totals": {
-    "clones": 3387,
-    "uniqueClonerDays": 795,
+    "clones": 3399,
+    "uniqueClonerDays": 804,
     "peakDailyClones": 371,
     "peakDailyUniqueCloners": 130,
-    "views": 805,
-    "uniqueVisitorDays": 287,
+    "views": 819,
+    "uniqueVisitorDays": 301,
     "peakDailyViews": 85,
-    "peakDailyUniqueVisitors": 13,
-    "daysTracked": 55,
+    "peakDailyUniqueVisitors": 14,
+    "daysTracked": 56,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-25T00:00:00Z"
+    "lastDay": "2026-12-26T00:00:00Z"
   },
-  "lastUpdated": "2026-12-26T08:47:29.169Z",
+  "lastUpdated": "2026-12-27T08:59:07.963Z",
   "snapshot14d": {
-    "polled_at": "2026-12-26T08:47:29.169Z",
+    "polled_at": "2026-12-27T08:59:07.963Z",
     "views": {
-      "count": 94,
-      "uniques": 59
+      "count": 105,
+      "uniques": 71
     },
     "clones": {
-      "count": 326,
-      "uniques": 131
+      "count": 321,
+      "uniques": 122
     }
   }
 }

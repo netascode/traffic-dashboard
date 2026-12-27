@@ -275,6 +275,11 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 11,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 10,
+      "uniques": 9
     }
   ],
   "views": [
@@ -552,14 +557,19 @@
       "timestamp": "2026-12-25T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-26T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-validate",
       "title": "Overview",
-      "count": 40,
-      "uniques": 33
+      "count": 38,
+      "uniques": 32
     },
     {
       "path": "/netascode/nac-validate/releases",
@@ -576,19 +586,13 @@
     {
       "path": "/netascode/nac-validate/blob/main/pyproject.toml",
       "title": "/blob/main/pyproject.toml",
-      "count": 4,
-      "uniques": 4
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/netascode/nac-validate/blob/main/README.md",
       "title": "/blob/main/README.md",
-      "count": 4,
-      "uniques": 3
-    },
-    {
-      "path": "/netascode/nac-validate/blob/main/tests/unit/test_cli.py",
-      "title": "/blob/main/tests/unit/test_cli.py",
-      "count": 2,
+      "count": 3,
       "uniques": 2
     },
     {
@@ -614,18 +618,24 @@
       "title": "/blob/main/.github/workflows/release.yml",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-validate/blob/main/.github/workflows/test.yml",
+      "title": "/blob/main/.github/workflows/test.yml",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 9,
-      "uniques": 9
+      "count": 8,
+      "uniques": 8
     },
     {
       "referrer": "Google",
-      "count": 6,
-      "uniques": 6
+      "count": 5,
+      "uniques": 5
     },
     {
       "referrer": "DuckDuckGo",
@@ -654,28 +664,28 @@
     }
   ],
   "totals": {
-    "clones": 1811,
-    "uniqueClonerDays": 627,
+    "clones": 1821,
+    "uniqueClonerDays": 636,
     "peakDailyClones": 564,
     "peakDailyUniqueCloners": 89,
-    "views": 658,
-    "uniqueVisitorDays": 291,
+    "views": 659,
+    "uniqueVisitorDays": 292,
     "peakDailyViews": 66,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 55,
+    "daysTracked": 56,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-25T00:00:00Z"
+    "lastDay": "2026-12-26T00:00:00Z"
   },
-  "lastUpdated": "2026-12-26T08:47:29.314Z",
+  "lastUpdated": "2026-12-27T08:59:08.158Z",
   "snapshot14d": {
-    "polled_at": "2026-12-26T08:47:29.314Z",
+    "polled_at": "2026-12-27T08:59:08.158Z",
     "views": {
-      "count": 86,
-      "uniques": 44
+      "count": 79,
+      "uniques": 43
     },
     "clones": {
-      "count": 254,
-      "uniques": 148
+      "count": 247,
+      "uniques": 145
     }
   }
 }
