@@ -280,6 +280,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 10,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 40,
+      "uniques": 34
     }
   ],
   "views": [
@@ -562,6 +567,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
@@ -572,16 +582,16 @@
       "uniques": 32
     },
     {
+      "path": "/netascode/nac-validate/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 7,
+      "uniques": 5
+    },
+    {
       "path": "/netascode/nac-validate/releases",
       "title": "/releases",
       "count": 7,
       "uniques": 3
-    },
-    {
-      "path": "/netascode/nac-validate/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 6,
-      "uniques": 4
     },
     {
       "path": "/netascode/nac-validate/blob/main/pyproject.toml",
@@ -664,28 +674,28 @@
     }
   ],
   "totals": {
-    "clones": 1821,
-    "uniqueClonerDays": 636,
+    "clones": 1861,
+    "uniqueClonerDays": 670,
     "peakDailyClones": 564,
     "peakDailyUniqueCloners": 89,
-    "views": 659,
-    "uniqueVisitorDays": 292,
+    "views": 660,
+    "uniqueVisitorDays": 293,
     "peakDailyViews": 66,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 56,
+    "daysTracked": 57,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-26T00:00:00Z"
+    "lastDay": "2026-12-27T00:00:00Z"
   },
-  "lastUpdated": "2026-12-27T08:59:08.158Z",
+  "lastUpdated": "2026-12-28T09:57:33.940Z",
   "snapshot14d": {
-    "polled_at": "2026-12-27T08:59:08.158Z",
+    "polled_at": "2026-12-28T09:57:33.940Z",
     "views": {
-      "count": 79,
-      "uniques": 43
+      "count": 78,
+      "uniques": 42
     },
     "clones": {
-      "count": 247,
-      "uniques": 145
+      "count": 277,
+      "uniques": 171
     }
   }
 }

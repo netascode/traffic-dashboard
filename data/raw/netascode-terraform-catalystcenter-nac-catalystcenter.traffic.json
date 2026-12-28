@@ -349,6 +349,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 66,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 60,
+      "uniques": 5
     }
   ],
   "views": [
@@ -701,37 +706,36 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pulls",
       "title": "/pulls",
-      "count": 81,
+      "count": 71,
       "uniques": 5
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter",
       "title": "Overview",
-      "count": 73,
+      "count": 66,
       "uniques": 15
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/224",
       "title": "/pull/224",
-      "count": 42,
+      "count": 34,
       "uniques": 3
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/224/changes",
       "title": "/pull/224/changes",
-      "count": 33,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/222",
-      "title": "/pull/222",
-      "count": 19,
+      "count": 26,
       "uniques": 2
     },
     {
@@ -739,6 +743,12 @@
       "title": "/commits/main",
       "count": 18,
       "uniques": 3
+    },
+    {
+      "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/222",
+      "title": "/pull/222",
+      "count": 18,
+      "uniques": 2
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/pull/225",
@@ -756,7 +766,7 @@
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
       "count": 9,
-      "uniques": 3
+      "uniques": 4
     },
     {
       "path": "/netascode/terraform-catalystcenter-nac-catalystcenter/tree/main/nac",
@@ -768,17 +778,17 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 19,
+      "count": 18,
       "uniques": 9
     },
     {
       "referrer": "wwwin-github.cisco.com",
-      "count": 18,
+      "count": 16,
       "uniques": 3
     },
     {
       "referrer": "Google",
-      "count": 13,
+      "count": 12,
       "uniques": 1
     },
     {
@@ -793,29 +803,29 @@
     }
   ],
   "totals": {
-    "clones": 7754,
-    "uniqueClonerDays": 1311,
+    "clones": 7814,
+    "uniqueClonerDays": 1316,
     "peakDailyClones": 404,
     "peakDailyUniqueCloners": 60,
-    "views": 2290,
-    "uniqueVisitorDays": 379,
+    "views": 2291,
+    "uniqueVisitorDays": 380,
     "peakDailyViews": 127,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 70,
+    "daysTracked": 71,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-26T00:00:00Z"
+    "lastDay": "2026-12-27T00:00:00Z"
   },
-  "lastUpdated": "2026-12-27T08:59:06.320Z",
+  "lastUpdated": "2026-12-28T09:57:31.166Z",
   "repo": "netascode/terraform-catalystcenter-nac-catalystcenter",
   "snapshot14d": {
-    "polled_at": "2026-12-27T08:59:06.320Z",
+    "polled_at": "2026-12-28T09:57:31.166Z",
     "views": {
-      "count": 445,
-      "uniques": 22
+      "count": 403,
+      "uniques": 23
     },
     "clones": {
-      "count": 1706,
-      "uniques": 170
+      "count": 1649,
+      "uniques": 164
     }
   }
 }

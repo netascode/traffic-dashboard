@@ -379,6 +379,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 5,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "views": [
@@ -761,27 +766,32 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "totals": {
-    "clones": 154,
-    "uniqueClonerDays": 109,
+    "clones": 155,
+    "uniqueClonerDays": 110,
     "peakDailyClones": 23,
     "peakDailyUniqueCloners": 7,
     "views": 387,
     "uniqueVisitorDays": 177,
     "peakDailyViews": 43,
     "peakDailyUniqueVisitors": 15,
-    "daysTracked": 76,
+    "daysTracked": 77,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-26T00:00:00Z"
+    "lastDay": "2026-12-27T00:00:00Z"
   },
-  "lastUpdated": "2026-12-27T08:59:05.418Z",
+  "lastUpdated": "2026-12-28T09:57:29.890Z",
   "popularPaths": [
     {
       "path": "/netascode/nac-branch",
       "title": "Overview",
-      "count": 42,
+      "count": 41,
       "uniques": 37
     },
     {
@@ -842,7 +852,7 @@
   "referrers": [
     {
       "referrer": "cisco.com",
-      "count": 5,
+      "count": 4,
       "uniques": 4
     },
     {
@@ -858,14 +868,14 @@
   ],
   "repo": "netascode/nac-branch",
   "snapshot14d": {
-    "polled_at": "2026-12-27T08:59:05.417Z",
+    "polled_at": "2026-12-28T09:57:29.889Z",
     "views": {
-      "count": 59,
+      "count": 58,
       "uniques": 42
     },
     "clones": {
-      "count": 38,
-      "uniques": 30
+      "count": 35,
+      "uniques": 27
     }
   }
 }

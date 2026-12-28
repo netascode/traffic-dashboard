@@ -379,6 +379,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 36,
       "uniques": 33
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 51,
+      "uniques": 49
     }
   ],
   "views": [
@@ -761,28 +766,33 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 3,
+      "uniques": 3
     }
   ],
   "totals": {
-    "clones": 14204,
-    "uniqueClonerDays": 4212,
+    "clones": 14255,
+    "uniqueClonerDays": 4261,
     "peakDailyClones": 1851,
     "peakDailyUniqueCloners": 441,
-    "views": 1112,
-    "uniqueVisitorDays": 274,
+    "views": 1115,
+    "uniqueVisitorDays": 277,
     "peakDailyViews": 109,
     "peakDailyUniqueVisitors": 11,
-    "daysTracked": 76,
+    "daysTracked": 77,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-26T00:00:00Z"
+    "lastDay": "2026-12-27T00:00:00Z"
   },
-  "lastUpdated": "2026-12-27T08:59:05.937Z",
+  "lastUpdated": "2026-12-28T09:57:30.686Z",
   "popularPaths": [
     {
       "path": "/netascode/terraform-meraki-nac-meraki",
       "title": "Overview",
-      "count": 38,
-      "uniques": 16
+      "count": 39,
+      "uniques": 17
     },
     {
       "path": "/netascode/terraform-meraki-nac-meraki/pulls",
@@ -858,14 +868,14 @@
   ],
   "repo": "netascode/terraform-meraki-nac-meraki",
   "snapshot14d": {
-    "polled_at": "2026-12-27T08:59:05.936Z",
+    "polled_at": "2026-12-28T09:57:30.686Z",
     "views": {
-      "count": 212,
-      "uniques": 46
+      "count": 215,
+      "uniques": 49
     },
     "clones": {
-      "count": 2150,
-      "uniques": 589
+      "count": 1973,
+      "uniques": 596
     }
   }
 }

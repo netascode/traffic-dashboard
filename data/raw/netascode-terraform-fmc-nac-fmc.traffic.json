@@ -349,6 +349,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 18,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 17,
+      "uniques": 5
     }
   ],
   "views": [
@@ -701,22 +706,27 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "totals": {
-    "clones": 2180,
-    "uniqueClonerDays": 527,
+    "clones": 2197,
+    "uniqueClonerDays": 532,
     "peakDailyClones": 133,
     "peakDailyUniqueCloners": 26,
-    "views": 293,
-    "uniqueVisitorDays": 102,
+    "views": 295,
+    "uniqueVisitorDays": 104,
     "peakDailyViews": 29,
     "peakDailyUniqueVisitors": 6,
-    "daysTracked": 70,
+    "daysTracked": 71,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-26T00:00:00Z"
+    "lastDay": "2026-12-27T00:00:00Z"
   },
-  "lastUpdated": "2026-12-27T08:59:05.763Z",
+  "lastUpdated": "2026-12-28T09:57:30.421Z",
   "popularPaths": [
     {
       "path": "/netascode/terraform-fmc-nac-fmc",
@@ -737,16 +747,16 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-fmc-nac-fmc/tree/v0.0.2",
-      "title": "/tree/v0.0.2",
+      "path": "/netascode/terraform-fmc-nac-fmc/issues",
+      "title": "/issues",
       "count": 3,
       "uniques": 3
     },
     {
-      "path": "/netascode/terraform-fmc-nac-fmc/issues",
-      "title": "/issues",
-      "count": 2,
-      "uniques": 2
+      "path": "/netascode/terraform-fmc-nac-fmc/tree/v0.0.2",
+      "title": "/tree/v0.0.2",
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/netascode/terraform-fmc-nac-fmc/issues/33",
@@ -786,6 +796,11 @@
       "uniques": 1
     },
     {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
+    },
+    {
       "referrer": "netascode.cisco.com",
       "count": 1,
       "uniques": 1
@@ -793,14 +808,14 @@
   ],
   "repo": "netascode/terraform-fmc-nac-fmc",
   "snapshot14d": {
-    "polled_at": "2026-12-27T08:59:05.763Z",
+    "polled_at": "2026-12-28T09:57:30.421Z",
     "views": {
       "count": 46,
       "uniques": 15
     },
     "clones": {
-      "count": 362,
-      "uniques": 67
+      "count": 366,
+      "uniques": 64
     }
   }
 }

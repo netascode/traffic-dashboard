@@ -280,6 +280,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 6,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 7,
+      "uniques": 4
     }
   ],
   "views": [
@@ -562,14 +567,19 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-intersight-nac-compute",
       "title": "Overview",
-      "count": 18,
-      "uniques": 5
+      "count": 19,
+      "uniques": 6
     },
     {
       "path": "/netascode/terraform-intersight-nac-compute/issues",
@@ -639,28 +649,28 @@
     }
   ],
   "totals": {
-    "clones": 964,
-    "uniqueClonerDays": 407,
+    "clones": 971,
+    "uniqueClonerDays": 411,
     "peakDailyClones": 104,
     "peakDailyUniqueCloners": 34,
-    "views": 597,
-    "uniqueVisitorDays": 51,
+    "views": 598,
+    "uniqueVisitorDays": 52,
     "peakDailyViews": 119,
     "peakDailyUniqueVisitors": 4,
-    "daysTracked": 56,
+    "daysTracked": 57,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-26T00:00:00Z"
+    "lastDay": "2026-12-27T00:00:00Z"
   },
-  "lastUpdated": "2026-12-27T08:59:07.272Z",
+  "lastUpdated": "2026-12-28T09:57:32.654Z",
   "snapshot14d": {
-    "polled_at": "2026-12-27T08:59:07.271Z",
+    "polled_at": "2026-12-28T09:57:32.654Z",
     "views": {
-      "count": 77,
-      "uniques": 7
+      "count": 78,
+      "uniques": 8
     },
     "clones": {
-      "count": 199,
-      "uniques": 59
+      "count": 197,
+      "uniques": 58
     }
   }
 }

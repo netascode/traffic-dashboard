@@ -235,6 +235,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 13,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 21,
+      "uniques": 9
     }
   ],
   "views": [
@@ -472,6 +477,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 9,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 7,
+      "uniques": 7
     }
   ],
   "popularPaths": [
@@ -484,8 +494,8 @@
     {
       "path": "/CiscoDevNet/terraform-provider-intersight",
       "title": "Overview",
-      "count": 12,
-      "uniques": 10
+      "count": 10,
+      "uniques": 8
     },
     {
       "path": "/CiscoDevNet/terraform-provider-intersight/pulls",
@@ -524,14 +534,14 @@
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-intersight/blob/c814df9fe5393c9617ed96431f17edc26dd3508c/go.mod",
-      "title": "/blob/c814df9fe5393c9617ed96431f17edc26dd3508c/go.mod",
+      "path": "/CiscoDevNet/terraform-provider-intersight/blob/5336e96c2ae120262e3e529fb05c18cb35085049/intersight/flatten_functions.go",
+      "title": "/blob/5336e96c2ae120262e3e529fb05c18cb35085049/intersight/flatten_functions.go",
       "count": 2,
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-intersight/blob/main/.go-version",
-      "title": "/blob/main/.go-version",
+      "path": "/CiscoDevNet/terraform-provider-intersight/blob/c814df9fe5393c9617ed96431f17edc26dd3508c/go.mod",
+      "title": "/blob/c814df9fe5393c9617ed96431f17edc26dd3508c/go.mod",
       "count": 2,
       "uniques": 2
     }
@@ -539,8 +549,8 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 6,
-      "uniques": 4
+      "count": 5,
+      "uniques": 3
     },
     {
       "referrer": "intersight.com",
@@ -559,28 +569,28 @@
     }
   ],
   "totals": {
-    "clones": 1266,
-    "uniqueClonerDays": 356,
+    "clones": 1287,
+    "uniqueClonerDays": 365,
     "peakDailyClones": 152,
     "peakDailyUniqueCloners": 22,
-    "views": 587,
-    "uniqueVisitorDays": 289,
+    "views": 594,
+    "uniqueVisitorDays": 296,
     "peakDailyViews": 36,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 47,
+    "daysTracked": 48,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-26T00:00:00Z"
+    "lastDay": "2026-12-27T00:00:00Z"
   },
-  "lastUpdated": "2026-12-27T08:59:10.698Z",
+  "lastUpdated": "2026-12-28T09:57:37.447Z",
   "snapshot14d": {
-    "polled_at": "2026-12-27T08:59:10.698Z",
+    "polled_at": "2026-12-28T09:57:37.447Z",
     "views": {
-      "count": 149,
-      "uniques": 97
+      "count": 152,
+      "uniques": 101
     },
     "clones": {
-      "count": 240,
-      "uniques": 60
+      "count": 238,
+      "uniques": 61
     }
   }
 }

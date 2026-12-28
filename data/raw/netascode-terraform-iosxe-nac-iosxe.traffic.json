@@ -349,6 +349,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 31,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 24,
+      "uniques": 7
     }
   ],
   "views": [
@@ -701,14 +706,19 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 2,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe",
       "title": "Overview",
-      "count": 63,
-      "uniques": 33
+      "count": 56,
+      "uniques": 30
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/pulls",
@@ -719,8 +729,8 @@
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/issues",
       "title": "/issues",
-      "count": 16,
-      "uniques": 11
+      "count": 14,
+      "uniques": 9
     },
     {
       "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main",
@@ -753,14 +763,14 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/terraform-iosxe-nac-iosxe/tree/main/defaults",
-      "title": "/tree/main/defaults",
-      "count": 3,
+      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/LICENSE",
+      "title": "/blob/main/LICENSE",
+      "count": 2,
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/LICENSE",
-      "title": "/blob/main/LICENSE",
+      "path": "/netascode/terraform-iosxe-nac-iosxe/blob/main/README.md",
+      "title": "/blob/main/README.md",
       "count": 2,
       "uniques": 2
     }
@@ -768,18 +778,18 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 17,
-      "uniques": 12
+      "count": 13,
+      "uniques": 9
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 9,
-      "uniques": 6
+      "count": 11,
+      "uniques": 7
     },
     {
       "referrer": "Google",
-      "count": 7,
-      "uniques": 5
+      "count": 6,
+      "uniques": 4
     },
     {
       "referrer": "teams.public.onecdn.static.microsoft",
@@ -788,29 +798,29 @@
     }
   ],
   "totals": {
-    "clones": 10789,
-    "uniqueClonerDays": 1619,
+    "clones": 10813,
+    "uniqueClonerDays": 1626,
     "peakDailyClones": 2516,
     "peakDailyUniqueCloners": 98,
-    "views": 1724,
-    "uniqueVisitorDays": 409,
+    "views": 1726,
+    "uniqueVisitorDays": 410,
     "peakDailyViews": 148,
     "peakDailyUniqueVisitors": 18,
-    "daysTracked": 70,
+    "daysTracked": 71,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-26T00:00:00Z"
+    "lastDay": "2026-12-27T00:00:00Z"
   },
-  "lastUpdated": "2026-12-27T08:59:06.140Z",
+  "lastUpdated": "2026-12-28T09:57:30.918Z",
   "repo": "netascode/terraform-iosxe-nac-iosxe",
   "snapshot14d": {
-    "polled_at": "2026-12-27T08:59:06.140Z",
+    "polled_at": "2026-12-28T09:57:30.918Z",
     "views": {
-      "count": 193,
-      "uniques": 47
+      "count": 181,
+      "uniques": 44
     },
     "clones": {
-      "count": 5810,
-      "uniques": 441
+      "count": 5672,
+      "uniques": 403
     }
   }
 }

@@ -280,6 +280,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 7,
+      "uniques": 4
     }
   ],
   "views": [
@@ -562,6 +567,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
@@ -578,12 +588,6 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/README.md",
-      "title": "/blob/main/README.md",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "path": "/netascode/terraform-iosxr-nac-iosxr/commits",
       "title": "/commits",
       "count": 2,
@@ -592,6 +596,12 @@
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr/pull/215",
       "title": "/pull/215",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/218",
+      "title": "/pull/218",
       "count": 2,
       "uniques": 1
     },
@@ -608,20 +618,14 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/commits/main/README.md",
-      "title": "/commits/main/README.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/218",
-      "title": "/pull/218",
-      "count": 1,
-      "uniques": 1
-    },
-    {
       "path": "/netascode/terraform-iosxr-nac-iosxr/pull/218/changes",
       "title": "/pull/218/changes",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-iosxr-nac-iosxr/releases/tag/v0.1.1",
+      "title": "/releases/tag/v0.1.1",
       "count": 1,
       "uniques": 1
     }
@@ -649,28 +653,28 @@
     }
   ],
   "totals": {
-    "clones": 995,
-    "uniqueClonerDays": 540,
+    "clones": 1002,
+    "uniqueClonerDays": 544,
     "peakDailyClones": 97,
     "peakDailyUniqueCloners": 39,
-    "views": 946,
-    "uniqueVisitorDays": 186,
+    "views": 947,
+    "uniqueVisitorDays": 187,
     "peakDailyViews": 95,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 56,
+    "daysTracked": 57,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-26T00:00:00Z"
+    "lastDay": "2026-12-27T00:00:00Z"
   },
-  "lastUpdated": "2026-12-27T08:59:07.773Z",
+  "lastUpdated": "2026-12-28T09:57:33.425Z",
   "snapshot14d": {
-    "polled_at": "2026-12-27T08:59:07.773Z",
+    "polled_at": "2026-12-28T09:57:33.425Z",
     "views": {
-      "count": 52,
-      "uniques": 14
+      "count": 50,
+      "uniques": 12
     },
     "clones": {
-      "count": 110,
-      "uniques": 41
+      "count": 112,
+      "uniques": 40
     }
   }
 }

@@ -280,6 +280,11 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 11,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "views": [
@@ -562,20 +567,19 @@
       "timestamp": "2026-12-26T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-27T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-collector",
       "title": "Overview",
-      "count": 45,
-      "uniques": 32
-    },
-    {
-      "path": "/netascode/nac-collector/pull/344",
-      "title": "/pull/344",
-      "count": 8,
-      "uniques": 2
+      "count": 44,
+      "uniques": 31
     },
     {
       "path": "/netascode/nac-collector/issues",
@@ -588,6 +592,12 @@
       "title": "/pulls",
       "count": 7,
       "uniques": 3
+    },
+    {
+      "path": "/netascode/nac-collector/pull/344",
+      "title": "/pull/344",
+      "count": 7,
+      "uniques": 2
     },
     {
       "path": "/netascode/nac-collector/pull/347",
@@ -610,8 +620,8 @@
     {
       "path": "/netascode/nac-collector/blob/main/README.md",
       "title": "/blob/main/README.md",
-      "count": 4,
-      "uniques": 4
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/netascode/nac-collector/pull/347/changes",
@@ -620,22 +630,22 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/nac-collector/tree/main/nac_collector",
-      "title": "/tree/main/nac_collector",
-      "count": 3,
+      "path": "/netascode/nac-collector/blob/main/LICENSE",
+      "title": "/blob/main/LICENSE",
+      "count": 2,
       "uniques": 2
     }
   ],
   "referrers": [
     {
-      "referrer": "Google",
-      "count": 12,
-      "uniques": 8
-    },
-    {
       "referrer": "github.com",
       "count": 11,
       "uniques": 8
+    },
+    {
+      "referrer": "Google",
+      "count": 10,
+      "uniques": 7
     },
     {
       "referrer": "netascode.cisco.com",
@@ -644,28 +654,28 @@
     }
   ],
   "totals": {
-    "clones": 1874,
-    "uniqueClonerDays": 588,
+    "clones": 1876,
+    "uniqueClonerDays": 590,
     "peakDailyClones": 395,
     "peakDailyUniqueCloners": 39,
-    "views": 1280,
-    "uniqueVisitorDays": 387,
+    "views": 1282,
+    "uniqueVisitorDays": 389,
     "peakDailyViews": 124,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 56,
+    "daysTracked": 57,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-26T00:00:00Z"
+    "lastDay": "2026-12-27T00:00:00Z"
   },
-  "lastUpdated": "2026-12-27T08:59:07.442Z",
+  "lastUpdated": "2026-12-28T09:57:32.889Z",
   "snapshot14d": {
-    "polled_at": "2026-12-27T08:59:07.442Z",
+    "polled_at": "2026-12-28T09:57:32.889Z",
     "views": {
-      "count": 116,
+      "count": 113,
       "uniques": 47
     },
     "clones": {
-      "count": 250,
-      "uniques": 108
+      "count": 238,
+      "uniques": 102
     }
   }
 }
