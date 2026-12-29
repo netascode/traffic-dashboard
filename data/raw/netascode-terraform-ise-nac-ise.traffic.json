@@ -295,6 +295,11 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 24,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 13,
+      "uniques": 6
     }
   ],
   "views": [
@@ -592,6 +597,11 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
@@ -610,8 +620,8 @@
     {
       "path": "/netascode/terraform-ise-nac-ise/issues",
       "title": "/issues",
-      "count": 3,
-      "uniques": 3
+      "count": 4,
+      "uniques": 4
     },
     {
       "path": "/netascode/terraform-ise-nac-ise/commits/main/ise_network_access.tf",
@@ -644,14 +654,14 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-ise-nac-ise/blob/main/ise_network_access.tf",
-      "title": "/blob/main/ise_network_access.tf",
+      "path": "/netascode/terraform-ise-nac-ise/blob/main/nac/manifest.yaml",
+      "title": "/blob/main/nac/manifest.yaml",
       "count": 1,
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-ise-nac-ise/blob/main/nac/manifest.yaml",
-      "title": "/blob/main/nac/manifest.yaml",
+      "path": "/netascode/terraform-ise-nac-ise/blob/main/nac/schema.yaml",
+      "title": "/blob/main/nac/schema.yaml",
       "count": 1,
       "uniques": 1
     }
@@ -669,28 +679,28 @@
     }
   ],
   "totals": {
-    "clones": 2239,
-    "uniqueClonerDays": 695,
+    "clones": 2252,
+    "uniqueClonerDays": 701,
     "peakDailyClones": 194,
     "peakDailyUniqueCloners": 35,
-    "views": 374,
-    "uniqueVisitorDays": 143,
+    "views": 375,
+    "uniqueVisitorDays": 144,
     "peakDailyViews": 39,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 59,
+    "daysTracked": 60,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-27T00:00:00Z"
+    "lastDay": "2026-12-28T00:00:00Z"
   },
-  "lastUpdated": "2026-12-28T09:57:32.394Z",
+  "lastUpdated": "2026-12-29T09:44:12.131Z",
   "snapshot14d": {
-    "polled_at": "2026-12-28T09:57:32.394Z",
+    "polled_at": "2026-12-29T09:44:12.131Z",
     "views": {
-      "count": 33,
+      "count": 32,
       "uniques": 14
     },
     "clones": {
-      "count": 595,
-      "uniques": 107
+      "count": 563,
+      "uniques": 106
     }
   }
 }

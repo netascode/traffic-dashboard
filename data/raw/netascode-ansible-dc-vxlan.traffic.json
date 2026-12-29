@@ -285,6 +285,11 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 17,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 19,
+      "uniques": 14
     }
   ],
   "views": [
@@ -572,31 +577,36 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 37,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 57,
+      "uniques": 13
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/ansible-dc-vxlan",
       "title": "Overview",
-      "count": 118,
-      "uniques": 40
+      "count": 107,
+      "uniques": 39
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pulls",
       "title": "/pulls",
-      "count": 85,
-      "uniques": 11
+      "count": 80,
+      "uniques": 12
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pull/901",
       "title": "/pull/901",
-      "count": 60,
+      "count": 58,
       "uniques": 8
     },
     {
       "path": "/netascode/ansible-dc-vxlan/issues",
       "title": "/issues",
-      "count": 48,
+      "count": 42,
       "uniques": 11
     },
     {
@@ -612,10 +622,10 @@
       "uniques": 5
     },
     {
-      "path": "/netascode/ansible-dc-vxlan/issues/808",
-      "title": "/issues/808",
-      "count": 13,
-      "uniques": 11
+      "path": "/netascode/ansible-dc-vxlan/pull/941",
+      "title": "/pull/941",
+      "count": 12,
+      "uniques": 4
     },
     {
       "path": "/netascode/ansible-dc-vxlan/tree/develop",
@@ -626,7 +636,7 @@
     {
       "path": "/netascode/ansible-dc-vxlan/pull/918",
       "title": "/pull/918",
-      "count": 11,
+      "count": 10,
       "uniques": 3
     },
     {
@@ -639,33 +649,28 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 26,
-      "uniques": 15
+      "count": 27,
+      "uniques": 14
     },
     {
       "referrer": "wwwin-github.cisco.com",
-      "count": 24,
+      "count": 23,
       "uniques": 4
     },
     {
       "referrer": "Google",
-      "count": 20,
-      "uniques": 9
+      "count": 16,
+      "uniques": 7
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 14,
+      "count": 13,
       "uniques": 10
     },
     {
       "referrer": "developer.cisco.com",
-      "count": 3,
-      "uniques": 2
-    },
-    {
-      "referrer": "DuckDuckGo",
-      "count": 1,
-      "uniques": 1
+      "count": 4,
+      "uniques": 3
     },
     {
       "referrer": "enterprise-confluence.onefiserv.net",
@@ -679,28 +684,28 @@
     }
   ],
   "totals": {
-    "clones": 4615,
-    "uniqueClonerDays": 1141,
+    "clones": 4634,
+    "uniqueClonerDays": 1155,
     "peakDailyClones": 414,
     "peakDailyUniqueCloners": 142,
-    "views": 4908,
-    "uniqueVisitorDays": 959,
+    "views": 4965,
+    "uniqueVisitorDays": 972,
     "peakDailyViews": 341,
     "peakDailyUniqueVisitors": 40,
-    "daysTracked": 57,
+    "daysTracked": 58,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-27T00:00:00Z"
+    "lastDay": "2026-12-28T00:00:00Z"
   },
-  "lastUpdated": "2026-12-28T09:57:33.139Z",
+  "lastUpdated": "2026-12-29T09:44:12.637Z",
   "snapshot14d": {
-    "polled_at": "2026-12-28T09:57:33.139Z",
+    "polled_at": "2026-12-29T09:44:12.637Z",
     "views": {
-      "count": 840,
-      "uniques": 141
+      "count": 787,
+      "uniques": 131
     },
     "clones": {
-      "count": 826,
-      "uniques": 199
+      "count": 809,
+      "uniques": 205
     }
   }
 }

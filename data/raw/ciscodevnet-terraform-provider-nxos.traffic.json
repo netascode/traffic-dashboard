@@ -245,6 +245,11 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 75,
       "uniques": 32
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 92,
+      "uniques": 25
     }
   ],
   "views": [
@@ -492,14 +497,19 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 46,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 4,
+      "uniques": 4
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-nxos",
       "title": "Overview",
-      "count": 50,
-      "uniques": 26
+      "count": 48,
+      "uniques": 24
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/pulls",
@@ -510,8 +520,8 @@
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/issues",
       "title": "/issues",
-      "count": 18,
-      "uniques": 6
+      "count": 14,
+      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/pull/567",
@@ -526,12 +536,6 @@
       "uniques": 5
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 7,
-      "uniques": 6
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-nxos/releases/tag/v0.24.2",
       "title": "/releases/tag/v0.24.2",
       "count": 7,
@@ -542,6 +546,12 @@
       "title": "/issues/562",
       "count": 7,
       "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 6,
+      "uniques": 5
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/actions",
@@ -559,18 +569,18 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 6,
+      "count": 5,
       "uniques": 4
-    },
-    {
-      "referrer": "teams.public.onecdn.static.microsoft",
-      "count": 4,
-      "uniques": 2
     },
     {
       "referrer": "github.com",
       "count": 3,
       "uniques": 2
+    },
+    {
+      "referrer": "teams.public.onecdn.static.microsoft",
+      "count": 2,
+      "uniques": 1
     },
     {
       "referrer": "netascode.cisco.com",
@@ -579,28 +589,28 @@
     }
   ],
   "totals": {
-    "clones": 2249,
-    "uniqueClonerDays": 870,
+    "clones": 2341,
+    "uniqueClonerDays": 895,
     "peakDailyClones": 273,
     "peakDailyUniqueCloners": 80,
-    "views": 903,
-    "uniqueVisitorDays": 354,
+    "views": 907,
+    "uniqueVisitorDays": 358,
     "peakDailyViews": 85,
     "peakDailyUniqueVisitors": 20,
-    "daysTracked": 49,
+    "daysTracked": 50,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-27T00:00:00Z"
+    "lastDay": "2026-12-28T00:00:00Z"
   },
-  "lastUpdated": "2026-12-28T09:57:36.199Z",
+  "lastUpdated": "2026-12-29T09:44:14.903Z",
   "snapshot14d": {
-    "polled_at": "2026-12-28T09:57:36.199Z",
+    "polled_at": "2026-12-29T09:44:14.903Z",
     "views": {
-      "count": 343,
-      "uniques": 143
+      "count": 327,
+      "uniques": 133
     },
     "clones": {
-      "count": 1077,
-      "uniques": 294
+      "count": 1126,
+      "uniques": 301
     }
   }
 }

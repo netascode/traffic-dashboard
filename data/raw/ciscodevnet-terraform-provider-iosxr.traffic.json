@@ -240,6 +240,11 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 12,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 7,
+      "uniques": 5
     }
   ],
   "views": [
@@ -482,14 +487,19 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 9,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 11,
+      "uniques": 11
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr",
       "title": "Overview",
-      "count": 14,
-      "uniques": 13
+      "count": 12,
+      "uniques": 11
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/issues",
@@ -500,8 +510,8 @@
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pulls",
       "title": "/pulls",
-      "count": 8,
-      "uniques": 4
+      "count": 7,
+      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323",
@@ -512,18 +522,12 @@
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pull/374",
       "title": "/pull/374",
-      "count": 5,
+      "count": 4,
       "uniques": 1
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pull/379",
       "title": "/pull/379",
-      "count": 3,
-      "uniques": 1
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/tree/main",
-      "title": "/tree/main",
       "count": 3,
       "uniques": 1
     },
@@ -540,8 +544,14 @@
       "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/actions/caches",
-      "title": "/actions/caches",
+      "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/blob/main/SECURITY.md",
+      "title": "/blob/main/SECURITY.md",
       "count": 1,
       "uniques": 1
     }
@@ -549,7 +559,7 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 7,
+      "count": 6,
       "uniques": 4
     },
     {
@@ -564,28 +574,28 @@
     }
   ],
   "totals": {
-    "clones": 1079,
-    "uniqueClonerDays": 486,
+    "clones": 1086,
+    "uniqueClonerDays": 491,
     "peakDailyClones": 122,
     "peakDailyUniqueCloners": 30,
-    "views": 948,
-    "uniqueVisitorDays": 235,
+    "views": 959,
+    "uniqueVisitorDays": 246,
     "peakDailyViews": 133,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 48,
+    "daysTracked": 49,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-27T00:00:00Z"
+    "lastDay": "2026-12-28T00:00:00Z"
   },
-  "lastUpdated": "2026-12-28T09:57:37.219Z",
+  "lastUpdated": "2026-12-29T09:44:15.696Z",
   "snapshot14d": {
-    "polled_at": "2026-12-28T09:57:37.219Z",
+    "polled_at": "2026-12-29T09:44:15.696Z",
     "views": {
-      "count": 131,
-      "uniques": 106
+      "count": 135,
+      "uniques": 113
     },
     "clones": {
-      "count": 146,
-      "uniques": 96
+      "count": 141,
+      "uniques": 91
     }
   }
 }

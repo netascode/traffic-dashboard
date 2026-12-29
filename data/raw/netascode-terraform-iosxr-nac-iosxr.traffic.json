@@ -285,6 +285,11 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 7,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 3,
+      "uniques": 3
     }
   ],
   "views": [
@@ -572,26 +577,25 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr",
       "title": "Overview",
-      "count": 36,
-      "uniques": 11
+      "count": 30,
+      "uniques": 10
     },
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr/pulls",
       "title": "/pulls",
       "count": 4,
       "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/commits",
-      "title": "/commits",
-      "count": 2,
-      "uniques": 1
     },
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr/pull/215",
@@ -612,12 +616,6 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/branches",
-      "title": "/branches",
-      "count": 1,
-      "uniques": 1
-    },
-    {
       "path": "/netascode/terraform-iosxr-nac-iosxr/pull/218/changes",
       "title": "/pull/218/changes",
       "count": 1,
@@ -632,14 +630,14 @@
   ],
   "referrers": [
     {
-      "referrer": "wwwin-github.cisco.com",
-      "count": 4,
-      "uniques": 1
+      "referrer": "netascode.cisco.com",
+      "count": 2,
+      "uniques": 2
     },
     {
-      "referrer": "netascode.cisco.com",
-      "count": 3,
-      "uniques": 3
+      "referrer": "wwwin-github.cisco.com",
+      "count": 2,
+      "uniques": 1
     },
     {
       "referrer": "Google",
@@ -653,28 +651,28 @@
     }
   ],
   "totals": {
-    "clones": 1002,
-    "uniqueClonerDays": 544,
+    "clones": 1005,
+    "uniqueClonerDays": 547,
     "peakDailyClones": 97,
     "peakDailyUniqueCloners": 39,
     "views": 947,
     "uniqueVisitorDays": 187,
     "peakDailyViews": 95,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 57,
+    "daysTracked": 58,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-27T00:00:00Z"
+    "lastDay": "2026-12-28T00:00:00Z"
   },
-  "lastUpdated": "2026-12-28T09:57:33.425Z",
+  "lastUpdated": "2026-12-29T09:44:12.813Z",
   "snapshot14d": {
-    "polled_at": "2026-12-28T09:57:33.425Z",
+    "polled_at": "2026-12-29T09:44:12.813Z",
     "views": {
-      "count": 50,
-      "uniques": 12
+      "count": 41,
+      "uniques": 11
     },
     "clones": {
-      "count": 112,
-      "uniques": 40
+      "count": 98,
+      "uniques": 38
     }
   }
 }

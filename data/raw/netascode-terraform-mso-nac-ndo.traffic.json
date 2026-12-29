@@ -295,6 +295,11 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 48,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 46,
+      "uniques": 11
     }
   ],
   "views": [
@@ -592,25 +597,24 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
-      "path": "/netascode/terraform-mso-nac-ndo/pulls",
-      "title": "/pulls",
-      "count": 33,
-      "uniques": 3
-    },
-    {
       "path": "/netascode/terraform-mso-nac-ndo",
       "title": "Overview",
-      "count": 31,
+      "count": 28,
       "uniques": 6
     },
     {
-      "path": "/netascode/terraform-mso-nac-ndo/pull/98",
-      "title": "/pull/98",
-      "count": 12,
+      "path": "/netascode/terraform-mso-nac-ndo/pulls",
+      "title": "/pulls",
+      "count": 26,
       "uniques": 3
     },
     {
@@ -622,8 +626,8 @@
     {
       "path": "/netascode/terraform-mso-nac-ndo/issues",
       "title": "/issues",
-      "count": 8,
-      "uniques": 6
+      "count": 7,
+      "uniques": 5
     },
     {
       "path": "/netascode/terraform-mso-nac-ndo/pull/101/changes",
@@ -654,12 +658,18 @@
       "title": "/tags",
       "count": 4,
       "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-mso-nac-ndo/pull/98",
+      "title": "/pull/98",
+      "count": 3,
+      "uniques": 3
     }
   ],
   "referrers": [
     {
       "referrer": "Google",
-      "count": 2,
+      "count": 1,
       "uniques": 1
     },
     {
@@ -669,28 +679,28 @@
     }
   ],
   "totals": {
-    "clones": 3800,
-    "uniqueClonerDays": 687,
+    "clones": 3846,
+    "uniqueClonerDays": 698,
     "peakDailyClones": 290,
     "peakDailyUniqueCloners": 48,
-    "views": 581,
-    "uniqueVisitorDays": 157,
+    "views": 582,
+    "uniqueVisitorDays": 158,
     "peakDailyViews": 45,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 59,
+    "daysTracked": 60,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-27T00:00:00Z"
+    "lastDay": "2026-12-28T00:00:00Z"
   },
-  "lastUpdated": "2026-12-28T09:57:31.676Z",
+  "lastUpdated": "2026-12-29T09:44:11.732Z",
   "snapshot14d": {
-    "polled_at": "2026-12-28T09:57:31.675Z",
+    "polled_at": "2026-12-29T09:44:11.732Z",
     "views": {
-      "count": 159,
+      "count": 132,
       "uniques": 20
     },
     "clones": {
-      "count": 873,
-      "uniques": 125
+      "count": 865,
+      "uniques": 124
     }
   }
 }

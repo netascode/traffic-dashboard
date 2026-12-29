@@ -285,6 +285,11 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 40,
       "uniques": 34
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 16,
+      "uniques": 13
     }
   ],
   "views": [
@@ -572,26 +577,31 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 14,
+      "uniques": 6
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-validate",
       "title": "Overview",
-      "count": 38,
-      "uniques": 32
+      "count": 43,
+      "uniques": 35
     },
     {
       "path": "/netascode/nac-validate/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
-      "count": 7,
-      "uniques": 5
+      "count": 9,
+      "uniques": 7
     },
     {
       "path": "/netascode/nac-validate/releases",
       "title": "/releases",
-      "count": 7,
-      "uniques": 3
+      "count": 6,
+      "uniques": 5
     },
     {
       "path": "/netascode/nac-validate/blob/main/pyproject.toml",
@@ -600,16 +610,22 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/nac-validate/blob/main/README.md",
-      "title": "/blob/main/README.md",
-      "count": 3,
-      "uniques": 2
-    },
-    {
       "path": "/netascode/nac-validate/commits",
       "title": "/commits",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-validate/releases/tag/v2.3.1",
+      "title": "/releases/tag/v2.3.1",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-validate/blob/main/README.md",
+      "title": "/blob/main/README.md",
+      "count": 2,
+      "uniques": 1
     },
     {
       "path": "/netascode/nac-validate/pull/419",
@@ -628,24 +644,18 @@
       "title": "/blob/main/.github/workflows/release.yml",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-validate/blob/main/.github/workflows/test.yml",
-      "title": "/blob/main/.github/workflows/test.yml",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 8,
-      "uniques": 8
+      "count": 9,
+      "uniques": 9
     },
     {
       "referrer": "Google",
-      "count": 5,
-      "uniques": 5
+      "count": 7,
+      "uniques": 7
     },
     {
       "referrer": "DuckDuckGo",
@@ -674,28 +684,28 @@
     }
   ],
   "totals": {
-    "clones": 1861,
-    "uniqueClonerDays": 670,
+    "clones": 1877,
+    "uniqueClonerDays": 683,
     "peakDailyClones": 564,
     "peakDailyUniqueCloners": 89,
-    "views": 660,
-    "uniqueVisitorDays": 293,
+    "views": 674,
+    "uniqueVisitorDays": 299,
     "peakDailyViews": 66,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 57,
+    "daysTracked": 58,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-27T00:00:00Z"
+    "lastDay": "2026-12-28T00:00:00Z"
   },
-  "lastUpdated": "2026-12-28T09:57:33.940Z",
+  "lastUpdated": "2026-12-29T09:44:13.167Z",
   "snapshot14d": {
-    "polled_at": "2026-12-28T09:57:33.940Z",
+    "polled_at": "2026-12-29T09:44:13.167Z",
     "views": {
-      "count": 78,
-      "uniques": 42
+      "count": 87,
+      "uniques": 46
     },
     "clones": {
-      "count": 277,
-      "uniques": 171
+      "count": 265,
+      "uniques": 168
     }
   }
 }

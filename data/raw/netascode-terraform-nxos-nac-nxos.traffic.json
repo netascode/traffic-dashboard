@@ -295,6 +295,11 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 15,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 25,
+      "uniques": 13
     }
   ],
   "views": [
@@ -592,14 +597,25 @@
       "timestamp": "2026-12-27T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-28T00:00:00Z",
+      "count": 5,
+      "uniques": 3
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-nxos-nac-nxos",
       "title": "Overview",
-      "count": 45,
-      "uniques": 24
+      "count": 40,
+      "uniques": 23
+    },
+    {
+      "path": "/netascode/terraform-nxos-nac-nxos/issues",
+      "title": "/issues",
+      "count": 9,
+      "uniques": 6
     },
     {
       "path": "/netascode/terraform-nxos-nac-nxos/blob/main/nac/schema.yaml",
@@ -614,26 +630,20 @@
       "uniques": 5
     },
     {
-      "path": "/netascode/terraform-nxos-nac-nxos/issues",
-      "title": "/issues",
-      "count": 8,
-      "uniques": 5
-    },
-    {
       "path": "/netascode/terraform-nxos-nac-nxos/issues/193",
       "title": "/issues/193",
       "count": 6,
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-nxos-nac-nxos/issues/192",
-      "title": "/issues/192",
-      "count": 4,
-      "uniques": 4
-    },
-    {
       "path": "/netascode/terraform-nxos-nac-nxos/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "path": "/netascode/terraform-nxos-nac-nxos/issues/192",
+      "title": "/issues/192",
       "count": 3,
       "uniques": 3
     },
@@ -644,14 +654,14 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/terraform-nxos-nac-nxos/blob/main/nac/defaults.yaml",
-      "title": "/blob/main/nac/defaults.yaml",
-      "count": 2,
+      "path": "/netascode/terraform-nxos-nac-nxos/tags",
+      "title": "/tags",
+      "count": 3,
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-nxos-nac-nxos/blob/main/nac/manifest.yaml",
-      "title": "/blob/main/nac/manifest.yaml",
+      "path": "/netascode/terraform-nxos-nac-nxos/blob/main/nac/defaults.yaml",
+      "title": "/blob/main/nac/defaults.yaml",
       "count": 2,
       "uniques": 2
     }
@@ -674,28 +684,28 @@
     }
   ],
   "totals": {
-    "clones": 2792,
-    "uniqueClonerDays": 914,
+    "clones": 2817,
+    "uniqueClonerDays": 927,
     "peakDailyClones": 262,
     "peakDailyUniqueCloners": 50,
-    "views": 743,
-    "uniqueVisitorDays": 230,
+    "views": 748,
+    "uniqueVisitorDays": 233,
     "peakDailyViews": 55,
     "peakDailyUniqueVisitors": 12,
-    "daysTracked": 59,
+    "daysTracked": 60,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-27T00:00:00Z"
+    "lastDay": "2026-12-28T00:00:00Z"
   },
-  "lastUpdated": "2026-12-28T09:57:31.410Z",
+  "lastUpdated": "2026-12-29T09:44:11.561Z",
   "snapshot14d": {
-    "polled_at": "2026-12-28T09:57:31.410Z",
+    "polled_at": "2026-12-29T09:44:11.561Z",
     "views": {
-      "count": 120,
-      "uniques": 35
+      "count": 118,
+      "uniques": 36
     },
     "clones": {
-      "count": 742,
-      "uniques": 173
+      "count": 667,
+      "uniques": 172
     }
   }
 }
