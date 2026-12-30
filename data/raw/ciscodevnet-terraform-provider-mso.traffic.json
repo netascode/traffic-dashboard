@@ -250,6 +250,11 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 21,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 15,
+      "uniques": 9
     }
   ],
   "views": [
@@ -502,37 +507,30 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 5,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 6,
+      "uniques": 6
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-mso",
       "title": "Overview",
-      "count": 14,
-      "uniques": 9
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-mso/issues",
-      "title": "/issues",
       "count": 12,
-      "uniques": 6
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-mso/tree/develop/mso",
-      "title": "/tree/develop/mso",
-      "count": 6,
-      "uniques": 1
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-mso/pulls",
-      "title": "/pulls",
-      "count": 5,
-      "uniques": 3
+      "uniques": 9
     },
     {
       "path": "/CiscoDevNet/terraform-provider-mso/pull/598",
       "title": "/pull/598",
-      "count": 4,
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-mso/tree/develop/mso",
+      "title": "/tree/develop/mso",
+      "count": 3,
       "uniques": 1
     },
     {
@@ -542,8 +540,20 @@
       "uniques": 2
     },
     {
+      "path": "/CiscoDevNet/terraform-provider-mso/blob/develop/main.go",
+      "title": "/blob/develop/main.go",
+      "count": 2,
+      "uniques": 2
+    },
+    {
       "path": "/CiscoDevNet/terraform-provider-mso/compare/v1.4.0...master",
       "title": "/compare/v1.4.0...master",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-mso/issues",
+      "title": "/issues",
       "count": 2,
       "uniques": 2
     },
@@ -573,39 +583,34 @@
       "uniques": 1
     },
     {
-      "referrer": "github.com",
-      "count": 1,
-      "uniques": 1
-    },
-    {
       "referrer": "registry.terraform.io",
       "count": 1,
       "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1915,
-    "uniqueClonerDays": 673,
+    "clones": 1930,
+    "uniqueClonerDays": 682,
     "peakDailyClones": 271,
     "peakDailyUniqueCloners": 40,
-    "views": 1144,
-    "uniqueVisitorDays": 330,
+    "views": 1150,
+    "uniqueVisitorDays": 336,
     "peakDailyViews": 212,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 50,
+    "daysTracked": 51,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-28T00:00:00Z"
+    "lastDay": "2026-12-29T00:00:00Z"
   },
-  "lastUpdated": "2026-12-29T09:44:15.071Z",
+  "lastUpdated": "2026-12-30T09:32:34.101Z",
   "snapshot14d": {
-    "polled_at": "2026-12-29T09:44:15.071Z",
+    "polled_at": "2026-12-30T09:32:34.101Z",
     "views": {
-      "count": 139,
-      "uniques": 95
+      "count": 111,
+      "uniques": 94
     },
     "clones": {
-      "count": 363,
-      "uniques": 114
+      "count": 353,
+      "uniques": 112
     }
   }
 }

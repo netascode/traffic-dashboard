@@ -389,6 +389,11 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 3,
+      "uniques": 3
     }
   ],
   "views": [
@@ -781,33 +786,38 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "totals": {
-    "clones": 157,
-    "uniqueClonerDays": 112,
+    "clones": 160,
+    "uniqueClonerDays": 115,
     "peakDailyClones": 23,
     "peakDailyUniqueCloners": 7,
     "views": 388,
     "uniqueVisitorDays": 178,
     "peakDailyViews": 43,
     "peakDailyUniqueVisitors": 15,
-    "daysTracked": 78,
+    "daysTracked": 79,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-28T00:00:00Z"
+    "lastDay": "2026-12-29T00:00:00Z"
   },
-  "lastUpdated": "2026-12-29T09:44:10.483Z",
+  "lastUpdated": "2026-12-30T09:32:27.656Z",
   "popularPaths": [
     {
       "path": "/netascode/nac-branch",
       "title": "Overview",
-      "count": 42,
-      "uniques": 38
+      "count": 36,
+      "uniques": 32
     },
     {
       "path": "/netascode/nac-branch/blob/main/data/pods_variables.nac.yaml",
       "title": "/blob/main/data/pods_variables.nac.yaml",
-      "count": 4,
+      "count": 3,
       "uniques": 2
     },
     {
@@ -841,12 +851,6 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-branch/blob/main/docs/Device_Onboarding_Flow.md",
-      "title": "/blob/main/docs/Device_Onboarding_Flow.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
       "path": "/netascode/nac-branch/blob/main/docs/Readme.md",
       "title": "/blob/main/docs/Readme.md",
       "count": 1,
@@ -855,6 +859,12 @@
     {
       "path": "/netascode/nac-branch/blob/main/docs/as_code_defintions.md",
       "title": "/blob/main/docs/as_code_defintions.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-branch/issues/new/choose",
+      "title": "/issues/new/choose",
       "count": 1,
       "uniques": 1
     }
@@ -878,14 +888,14 @@
   ],
   "repo": "netascode/nac-branch",
   "snapshot14d": {
-    "polled_at": "2026-12-29T09:44:10.482Z",
+    "polled_at": "2026-12-30T09:32:27.654Z",
     "views": {
-      "count": 58,
-      "uniques": 41
+      "count": 50,
+      "uniques": 34
     },
     "clones": {
-      "count": 35,
-      "uniques": 27
+      "count": 36,
+      "uniques": 29
     }
   }
 }

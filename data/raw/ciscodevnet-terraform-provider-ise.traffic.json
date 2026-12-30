@@ -250,6 +250,11 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 26,
       "uniques": 15
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 80,
+      "uniques": 67
     }
   ],
   "views": [
@@ -502,13 +507,18 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 19,
+      "uniques": 5
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-ise",
       "title": "Overview",
-      "count": 7,
+      "count": 8,
       "uniques": 7
     },
     {
@@ -530,8 +540,8 @@
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-ise/blob/main/CONTRIBUTING.md",
-      "title": "/blob/main/CONTRIBUTING.md",
+      "path": "/CiscoDevNet/terraform-provider-ise/blob/main/docs/resources/network_device.md",
+      "title": "/blob/main/docs/resources/network_device.md",
       "count": 2,
       "uniques": 2
     },
@@ -569,38 +579,38 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 2,
-      "uniques": 2
+      "count": 4,
+      "uniques": 3
     },
     {
       "referrer": "github.com",
-      "count": 1,
-      "uniques": 1
+      "count": 2,
+      "uniques": 2
     }
   ],
   "totals": {
-    "clones": 3315,
-    "uniqueClonerDays": 2079,
+    "clones": 3395,
+    "uniqueClonerDays": 2146,
     "peakDailyClones": 389,
     "peakDailyUniqueCloners": 130,
-    "views": 756,
-    "uniqueVisitorDays": 194,
+    "views": 775,
+    "uniqueVisitorDays": 199,
     "peakDailyViews": 171,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 50,
+    "daysTracked": 51,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-28T00:00:00Z"
+    "lastDay": "2026-12-29T00:00:00Z"
   },
-  "lastUpdated": "2026-12-29T09:44:15.543Z",
+  "lastUpdated": "2026-12-30T09:32:34.597Z",
   "snapshot14d": {
-    "polled_at": "2026-12-29T09:44:15.543Z",
+    "polled_at": "2026-12-30T09:32:34.597Z",
     "views": {
-      "count": 71,
-      "uniques": 60
+      "count": 82,
+      "uniques": 56
     },
     "clones": {
-      "count": 1170,
-      "uniques": 727
+      "count": 874,
+      "uniques": 733
     }
   }
 }

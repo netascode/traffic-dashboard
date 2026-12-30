@@ -359,6 +359,11 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 24,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 19,
+      "uniques": 7
     }
   ],
   "views": [
@@ -721,22 +726,27 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "totals": {
-    "clones": 2221,
-    "uniqueClonerDays": 541,
+    "clones": 2240,
+    "uniqueClonerDays": 548,
     "peakDailyClones": 133,
     "peakDailyUniqueCloners": 26,
     "views": 295,
     "uniqueVisitorDays": 104,
     "peakDailyViews": 29,
     "peakDailyUniqueVisitors": 6,
-    "daysTracked": 72,
+    "daysTracked": 73,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-28T00:00:00Z"
+    "lastDay": "2026-12-29T00:00:00Z"
   },
-  "lastUpdated": "2026-12-29T09:44:10.869Z",
+  "lastUpdated": "2026-12-30T09:32:28.180Z",
   "popularPaths": [
     {
       "path": "/netascode/terraform-fmc-nac-fmc",
@@ -813,14 +823,14 @@
   ],
   "repo": "netascode/terraform-fmc-nac-fmc",
   "snapshot14d": {
-    "polled_at": "2026-12-29T09:44:10.869Z",
+    "polled_at": "2026-12-30T09:32:28.180Z",
     "views": {
-      "count": 38,
-      "uniques": 11
+      "count": 37,
+      "uniques": 10
     },
     "clones": {
-      "count": 364,
-      "uniques": 63
+      "count": 338,
+      "uniques": 65
     }
   }
 }

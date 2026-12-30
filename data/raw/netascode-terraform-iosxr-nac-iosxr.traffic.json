@@ -290,6 +290,11 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 7,
+      "uniques": 5
     }
   ],
   "views": [
@@ -582,14 +587,19 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr",
       "title": "Overview",
-      "count": 30,
-      "uniques": 10
+      "count": 31,
+      "uniques": 11
     },
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr/pulls",
@@ -630,14 +640,14 @@
   ],
   "referrers": [
     {
-      "referrer": "netascode.cisco.com",
-      "count": 2,
+      "referrer": "wwwin-github.cisco.com",
+      "count": 3,
       "uniques": 2
     },
     {
-      "referrer": "wwwin-github.cisco.com",
+      "referrer": "netascode.cisco.com",
       "count": 2,
-      "uniques": 1
+      "uniques": 2
     },
     {
       "referrer": "Google",
@@ -651,28 +661,28 @@
     }
   ],
   "totals": {
-    "clones": 1005,
-    "uniqueClonerDays": 547,
+    "clones": 1012,
+    "uniqueClonerDays": 552,
     "peakDailyClones": 97,
     "peakDailyUniqueCloners": 39,
-    "views": 947,
-    "uniqueVisitorDays": 187,
+    "views": 948,
+    "uniqueVisitorDays": 188,
     "peakDailyViews": 95,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 58,
+    "daysTracked": 59,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-28T00:00:00Z"
+    "lastDay": "2026-12-29T00:00:00Z"
   },
-  "lastUpdated": "2026-12-29T09:44:12.813Z",
+  "lastUpdated": "2026-12-30T09:32:30.988Z",
   "snapshot14d": {
-    "polled_at": "2026-12-29T09:44:12.813Z",
+    "polled_at": "2026-12-30T09:32:30.988Z",
     "views": {
-      "count": 41,
-      "uniques": 11
+      "count": 42,
+      "uniques": 12
     },
     "clones": {
-      "count": 98,
-      "uniques": 38
+      "count": 94,
+      "uniques": 39
     }
   }
 }

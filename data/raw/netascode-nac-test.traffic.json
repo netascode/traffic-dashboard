@@ -290,6 +290,11 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 19,
       "uniques": 16
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 11,
+      "uniques": 9
     }
   ],
   "views": [
@@ -582,14 +587,19 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 8,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 34,
+      "uniques": 9
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-test",
       "title": "Overview",
-      "count": 29,
-      "uniques": 22
+      "count": 31,
+      "uniques": 25
     },
     {
       "path": "/netascode/nac-test/pulls",
@@ -600,7 +610,13 @@
     {
       "path": "/netascode/nac-test/pull/951",
       "title": "/pull/951",
-      "count": 5,
+      "count": 6,
+      "uniques": 3
+    },
+    {
+      "path": "/netascode/nac-test/tree/main/nac_test",
+      "title": "/tree/main/nac_test",
+      "count": 6,
       "uniques": 2
     },
     {
@@ -608,6 +624,12 @@
       "title": "/tags",
       "count": 4,
       "uniques": 3
+    },
+    {
+      "path": "/netascode/nac-test/blob/main/pyproject.toml",
+      "title": "/blob/main/pyproject.toml",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/netascode/nac-test/issues",
@@ -622,35 +644,23 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-test/blob/main/README.md",
-      "title": "/blob/main/README.md",
-      "count": 1,
+      "path": "/netascode/nac-test/pull/606/files",
+      "title": "/pull/606/files",
+      "count": 2,
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-test/blob/main/pyproject.toml",
-      "title": "/blob/main/pyproject.toml",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-test/commits/main",
-      "title": "/commits/main",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/nac-test/forks",
-      "title": "/forks",
-      "count": 1,
+      "path": "/netascode/nac-test/tree/main",
+      "title": "/tree/main",
+      "count": 2,
       "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 11,
-      "uniques": 7
+      "count": 14,
+      "uniques": 11
     },
     {
       "referrer": "Bing",
@@ -669,28 +679,28 @@
     }
   ],
   "totals": {
-    "clones": 3438,
-    "uniqueClonerDays": 835,
+    "clones": 3449,
+    "uniqueClonerDays": 844,
     "peakDailyClones": 371,
     "peakDailyUniqueCloners": 130,
-    "views": 839,
-    "uniqueVisitorDays": 321,
+    "views": 873,
+    "uniqueVisitorDays": 330,
     "peakDailyViews": 85,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 58,
+    "daysTracked": 59,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-28T00:00:00Z"
+    "lastDay": "2026-12-29T00:00:00Z"
   },
-  "lastUpdated": "2026-12-29T09:44:12.990Z",
+  "lastUpdated": "2026-12-30T09:32:31.247Z",
   "snapshot14d": {
-    "polled_at": "2026-12-29T09:44:12.990Z",
+    "polled_at": "2026-12-30T09:32:31.247Z",
     "views": {
-      "count": 117,
-      "uniques": 84
+      "count": 141,
+      "uniques": 86
     },
     "clones": {
-      "count": 328,
-      "uniques": 137
+      "count": 329,
+      "uniques": 140
     }
   }
 }

@@ -250,6 +250,11 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 92,
       "uniques": 25
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 28,
+      "uniques": 15
     }
   ],
   "views": [
@@ -502,25 +507,30 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 3,
+      "uniques": 3
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-nxos",
       "title": "Overview",
-      "count": 48,
-      "uniques": 24
+      "count": 44,
+      "uniques": 23
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/pulls",
       "title": "/pulls",
-      "count": 28,
+      "count": 22,
       "uniques": 1
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/issues",
       "title": "/issues",
-      "count": 14,
+      "count": 13,
       "uniques": 3
     },
     {
@@ -548,12 +558,6 @@
       "uniques": 3
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 6,
-      "uniques": 5
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-nxos/actions",
       "title": "/actions",
       "count": 5,
@@ -564,23 +568,24 @@
       "title": "/pull/568",
       "count": 5,
       "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 4,
+      "uniques": 4
     }
   ],
   "referrers": [
     {
       "referrer": "Google",
-      "count": 5,
-      "uniques": 4
+      "count": 3,
+      "uniques": 3
     },
     {
       "referrer": "github.com",
       "count": 3,
       "uniques": 2
-    },
-    {
-      "referrer": "teams.public.onecdn.static.microsoft",
-      "count": 2,
-      "uniques": 1
     },
     {
       "referrer": "netascode.cisco.com",
@@ -589,28 +594,28 @@
     }
   ],
   "totals": {
-    "clones": 2341,
-    "uniqueClonerDays": 895,
+    "clones": 2369,
+    "uniqueClonerDays": 910,
     "peakDailyClones": 273,
     "peakDailyUniqueCloners": 80,
-    "views": 907,
-    "uniqueVisitorDays": 358,
+    "views": 910,
+    "uniqueVisitorDays": 361,
     "peakDailyViews": 85,
     "peakDailyUniqueVisitors": 20,
-    "daysTracked": 50,
+    "daysTracked": 51,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-28T00:00:00Z"
+    "lastDay": "2026-12-29T00:00:00Z"
   },
-  "lastUpdated": "2026-12-29T09:44:14.903Z",
+  "lastUpdated": "2026-12-30T09:32:33.846Z",
   "snapshot14d": {
-    "polled_at": "2026-12-29T09:44:14.903Z",
+    "polled_at": "2026-12-30T09:32:33.846Z",
     "views": {
-      "count": 327,
-      "uniques": 133
+      "count": 299,
+      "uniques": 129
     },
     "clones": {
-      "count": 1126,
-      "uniques": 301
+      "count": 1069,
+      "uniques": 285
     }
   }
 }

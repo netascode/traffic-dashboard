@@ -250,6 +250,11 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 28,
       "uniques": 22
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 34,
+      "uniques": 24
     }
   ],
   "views": [
@@ -502,44 +507,37 @@
       "timestamp": "2026-12-28T00:00:00Z",
       "count": 27,
       "uniques": 12
+    },
+    {
+      "timestamp": "2026-12-29T00:00:00Z",
+      "count": 10,
+      "uniques": 9
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe",
       "title": "Overview",
-      "count": 91,
-      "uniques": 43
+      "count": 72,
+      "uniques": 38
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/issues",
       "title": "/issues",
-      "count": 46,
-      "uniques": 22
+      "count": 33,
+      "uniques": 20
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/pulls",
       "title": "/pulls",
-      "count": 27,
-      "uniques": 6
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-iosxe/commits/main",
-      "title": "/commits/main",
-      "count": 16,
-      "uniques": 2
+      "count": 17,
+      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/tree/main/templates",
       "title": "/tree/main/templates",
-      "count": 15,
+      "count": 14,
       "uniques": 5
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-iosxe/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 11,
-      "uniques": 7
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/compare/main...hordenengineering:terraform-provider-iosxe:fix/write-only",
@@ -548,34 +546,46 @@
       "uniques": 3
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxe/releases",
-      "title": "/releases",
+      "path": "/CiscoDevNet/terraform-provider-iosxe/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
       "count": 8,
       "uniques": 5
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/blob/main/LICENSE",
       "title": "/blob/main/LICENSE",
-      "count": 7,
+      "count": 8,
       "uniques": 4
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxe/issues/755",
-      "title": "/issues/755",
-      "count": 6,
-      "uniques": 2
+      "path": "/CiscoDevNet/terraform-provider-iosxe/commits/main",
+      "title": "/commits/main",
+      "count": 8,
+      "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-iosxe/releases",
+      "title": "/releases",
+      "count": 7,
+      "uniques": 5
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-iosxe/blob/main/CONTRIBUTING.md",
+      "title": "/blob/main/CONTRIBUTING.md",
+      "count": 4,
+      "uniques": 3
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 43,
+      "count": 41,
       "uniques": 16
     },
     {
       "referrer": "Google",
-      "count": 13,
-      "uniques": 12
+      "count": 9,
+      "uniques": 8
     },
     {
       "referrer": "netascode.cisco.com",
@@ -594,28 +604,28 @@
     }
   ],
   "totals": {
-    "clones": 9145,
-    "uniqueClonerDays": 2098,
+    "clones": 9179,
+    "uniqueClonerDays": 2122,
     "peakDailyClones": 1884,
     "peakDailyUniqueCloners": 789,
-    "views": 2017,
-    "uniqueVisitorDays": 663,
+    "views": 2027,
+    "uniqueVisitorDays": 672,
     "peakDailyViews": 128,
     "peakDailyUniqueVisitors": 83,
-    "daysTracked": 50,
+    "daysTracked": 51,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-28T00:00:00Z"
+    "lastDay": "2026-12-29T00:00:00Z"
   },
-  "lastUpdated": "2026-12-29T09:44:14.549Z",
+  "lastUpdated": "2026-12-30T09:32:33.345Z",
   "snapshot14d": {
-    "polled_at": "2026-12-29T09:44:14.549Z",
+    "polled_at": "2026-12-30T09:32:33.345Z",
     "views": {
-      "count": 544,
-      "uniques": 237
+      "count": 463,
+      "uniques": 229
     },
     "clones": {
-      "count": 1146,
-      "uniques": 255
+      "count": 957,
+      "uniques": 240
     }
   }
 }
