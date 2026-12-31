@@ -295,6 +295,11 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 7,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 5,
+      "uniques": 4
     }
   ],
   "views": [
@@ -592,26 +597,25 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr",
       "title": "Overview",
-      "count": 31,
-      "uniques": 11
+      "count": 26,
+      "uniques": 10
     },
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr/pulls",
       "title": "/pulls",
       "count": 4,
       "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/215",
-      "title": "/pull/215",
-      "count": 2,
-      "uniques": 1
     },
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr/pull/218",
@@ -622,6 +626,12 @@
     {
       "path": "/netascode/terraform-iosxr-nac-iosxr/blob/main/iosxr_router_bgp_address_family.tf",
       "title": "/blob/main/iosxr_router_bgp_address_family.tf",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-iosxr-nac-iosxr/pull/215",
+      "title": "/pull/215",
       "count": 1,
       "uniques": 1
     },
@@ -653,35 +663,30 @@
       "referrer": "Google",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "referrer": "github.com",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1012,
-    "uniqueClonerDays": 552,
+    "clones": 1017,
+    "uniqueClonerDays": 556,
     "peakDailyClones": 97,
     "peakDailyUniqueCloners": 39,
     "views": 948,
     "uniqueVisitorDays": 188,
     "peakDailyViews": 95,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 59,
+    "daysTracked": 60,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-29T00:00:00Z"
+    "lastDay": "2026-12-30T00:00:00Z"
   },
-  "lastUpdated": "2026-12-30T09:32:30.988Z",
+  "lastUpdated": "2026-12-31T09:35:25.855Z",
   "snapshot14d": {
-    "polled_at": "2026-12-30T09:32:30.988Z",
+    "polled_at": "2026-12-31T09:35:25.855Z",
     "views": {
-      "count": 42,
+      "count": 36,
       "uniques": 12
     },
     "clones": {
-      "count": 94,
+      "count": 88,
       "uniques": 39
     }
   }

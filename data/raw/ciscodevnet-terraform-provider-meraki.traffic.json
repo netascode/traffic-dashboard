@@ -255,6 +255,11 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 27,
       "uniques": 19
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 34,
+      "uniques": 26
     }
   ],
   "views": [
@@ -512,19 +517,24 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 12,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 9,
+      "uniques": 7
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-meraki",
       "title": "Overview",
-      "count": 29,
-      "uniques": 21
+      "count": 23,
+      "uniques": 18
     },
     {
       "path": "/CiscoDevNet/terraform-provider-meraki/pulls",
       "title": "/pulls",
-      "count": 13,
+      "count": 7,
       "uniques": 3
     },
     {
@@ -537,31 +547,13 @@
       "path": "/CiscoDevNet/terraform-provider-meraki/issues",
       "title": "/issues",
       "count": 5,
-      "uniques": 4
+      "uniques": 5
     },
     {
       "path": "/CiscoDevNet/terraform-provider-meraki/releases",
       "title": "/releases",
       "count": 4,
       "uniques": 3
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-meraki/tags",
-      "title": "/tags",
-      "count": 4,
-      "uniques": 3
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-meraki/pull/345",
-      "title": "/pull/345",
-      "count": 4,
-      "uniques": 2
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-meraki/pull/344",
-      "title": "/pull/344",
-      "count": 4,
-      "uniques": 1
     },
     {
       "path": "/CiscoDevNet/terraform-provider-meraki/blob/main/CHANGELOG.md",
@@ -574,13 +566,31 @@
       "title": "/issues/291",
       "count": 3,
       "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-meraki/tags",
+      "title": "/tags",
+      "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-meraki/pull/345",
+      "title": "/pull/345",
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-meraki/pull/346",
+      "title": "/pull/346",
+      "count": 3,
+      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 5,
-      "uniques": 5
+      "count": 3,
+      "uniques": 3
     },
     {
       "referrer": "Google",
@@ -604,28 +614,28 @@
     }
   ],
   "totals": {
-    "clones": 2641,
-    "uniqueClonerDays": 1024,
+    "clones": 2675,
+    "uniqueClonerDays": 1050,
     "peakDailyClones": 284,
     "peakDailyUniqueCloners": 62,
-    "views": 1093,
-    "uniqueVisitorDays": 272,
+    "views": 1102,
+    "uniqueVisitorDays": 279,
     "peakDailyViews": 95,
     "peakDailyUniqueVisitors": 13,
-    "daysTracked": 51,
+    "daysTracked": 52,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-29T00:00:00Z"
+    "lastDay": "2026-12-30T00:00:00Z"
   },
-  "lastUpdated": "2026-12-30T09:32:33.084Z",
+  "lastUpdated": "2026-12-31T09:35:27.627Z",
   "snapshot14d": {
-    "polled_at": "2026-12-30T09:32:33.084Z",
+    "polled_at": "2026-12-31T09:35:27.627Z",
     "views": {
-      "count": 131,
+      "count": 114,
       "uniques": 57
     },
     "clones": {
-      "count": 655,
-      "uniques": 262
+      "count": 615,
+      "uniques": 261
     }
   }
 }

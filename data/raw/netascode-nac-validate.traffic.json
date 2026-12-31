@@ -295,6 +295,11 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 12,
       "uniques": 11
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 16,
+      "uniques": 11
     }
   ],
   "views": [
@@ -592,38 +597,37 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-validate",
       "title": "Overview",
-      "count": 40,
-      "uniques": 34
+      "count": 35,
+      "uniques": 29
     },
     {
       "path": "/netascode/nac-validate/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
-      "count": 8,
-      "uniques": 7
+      "count": 7,
+      "uniques": 6
     },
     {
       "path": "/netascode/nac-validate/releases",
       "title": "/releases",
-      "count": 5,
-      "uniques": 5
+      "count": 4,
+      "uniques": 4
     },
     {
       "path": "/netascode/nac-validate/blob/main/pyproject.toml",
       "title": "/blob/main/pyproject.toml",
       "count": 3,
       "uniques": 3
-    },
-    {
-      "path": "/netascode/nac-validate/commits",
-      "title": "/commits",
-      "count": 2,
-      "uniques": 2
     },
     {
       "path": "/netascode/nac-validate/releases/tag/v2.3.1",
@@ -644,26 +648,32 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-validate/blob/main/.github/workflows/release.yml",
-      "title": "/blob/main/.github/workflows/release.yml",
+      "path": "/netascode/nac-validate/blob/main/nac_validate/validator.py",
+      "title": "/blob/main/nac_validate/validator.py",
       "count": 1,
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-validate/blob/main/.github/workflows/test.yml",
-      "title": "/blob/main/.github/workflows/test.yml",
+      "path": "/netascode/nac-validate/blob/main/uv.lock",
+      "title": "/blob/main/uv.lock",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-validate/commits",
+      "title": "/commits",
       "count": 1,
       "uniques": 1
     }
   ],
   "referrers": [
     {
-      "referrer": "github.com",
-      "count": 9,
-      "uniques": 9
+      "referrer": "Google",
+      "count": 7,
+      "uniques": 7
     },
     {
-      "referrer": "Google",
+      "referrer": "github.com",
       "count": 6,
       "uniques": 6
     },
@@ -694,28 +704,28 @@
     }
   ],
   "totals": {
-    "clones": 1889,
-    "uniqueClonerDays": 694,
+    "clones": 1905,
+    "uniqueClonerDays": 705,
     "peakDailyClones": 564,
     "peakDailyUniqueCloners": 89,
-    "views": 675,
-    "uniqueVisitorDays": 300,
+    "views": 676,
+    "uniqueVisitorDays": 301,
     "peakDailyViews": 66,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 59,
+    "daysTracked": 60,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-29T00:00:00Z"
+    "lastDay": "2026-12-30T00:00:00Z"
   },
-  "lastUpdated": "2026-12-30T09:32:31.481Z",
+  "lastUpdated": "2026-12-31T09:35:26.286Z",
   "snapshot14d": {
-    "polled_at": "2026-12-30T09:32:31.481Z",
+    "polled_at": "2026-12-31T09:35:26.286Z",
     "views": {
-      "count": 82,
-      "uniques": 46
+      "count": 65,
+      "uniques": 40
     },
     "clones": {
-      "count": 216,
-      "uniques": 149
+      "count": 223,
+      "uniques": 153
     }
   }
 }

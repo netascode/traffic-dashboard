@@ -295,6 +295,11 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 10,
       "uniques": 4
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 9,
+      "uniques": 7
     }
   ],
   "views": [
@@ -592,6 +597,11 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 3,
+      "uniques": 2
     }
   ],
   "popularPaths": [
@@ -599,7 +609,7 @@
       "path": "/netascode/nac-collector",
       "title": "Overview",
       "count": 26,
-      "uniques": 20
+      "uniques": 19
     },
     {
       "path": "/netascode/nac-collector/pulls",
@@ -632,16 +642,16 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/nac-collector/pull/253",
-      "title": "/pull/253",
-      "count": 4,
-      "uniques": 2
-    },
-    {
       "path": "/netascode/nac-collector/blob/main/README.md",
       "title": "/blob/main/README.md",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "path": "/netascode/nac-collector/pull/253",
+      "title": "/pull/253",
+      "count": 3,
+      "uniques": 2
     },
     {
       "path": "/netascode/nac-collector/pull/347/changes",
@@ -659,13 +669,13 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 8,
+      "count": 9,
       "uniques": 6
     },
     {
       "referrer": "github.com",
-      "count": 7,
-      "uniques": 6
+      "count": 5,
+      "uniques": 4
     },
     {
       "referrer": "netascode.cisco.com",
@@ -674,28 +684,28 @@
     }
   ],
   "totals": {
-    "clones": 1905,
-    "uniqueClonerDays": 601,
+    "clones": 1914,
+    "uniqueClonerDays": 608,
     "peakDailyClones": 395,
     "peakDailyUniqueCloners": 39,
-    "views": 1286,
-    "uniqueVisitorDays": 393,
+    "views": 1289,
+    "uniqueVisitorDays": 395,
     "peakDailyViews": 124,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 59,
+    "daysTracked": 60,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-29T00:00:00Z"
+    "lastDay": "2026-12-30T00:00:00Z"
   },
-  "lastUpdated": "2026-12-30T09:32:30.492Z",
+  "lastUpdated": "2026-12-31T09:35:25.485Z",
   "snapshot14d": {
-    "polled_at": "2026-12-30T09:32:30.492Z",
+    "polled_at": "2026-12-31T09:35:25.484Z",
     "views": {
-      "count": 86,
-      "uniques": 36
+      "count": 84,
+      "uniques": 34
     },
     "clones": {
       "count": 240,
-      "uniques": 94
+      "uniques": 95
     }
   }
 }

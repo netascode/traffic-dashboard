@@ -255,6 +255,11 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 34,
       "uniques": 24
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 39,
+      "uniques": 24
     }
   ],
   "views": [
@@ -512,31 +517,36 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 10,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 42,
+      "uniques": 17
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe",
       "title": "Overview",
-      "count": 72,
-      "uniques": 38
+      "count": 69,
+      "uniques": 39
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/issues",
       "title": "/issues",
-      "count": 33,
-      "uniques": 20
+      "count": 34,
+      "uniques": 19
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/pulls",
       "title": "/pulls",
       "count": 17,
-      "uniques": 3
+      "uniques": 4
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/tree/main/templates",
       "title": "/tree/main/templates",
-      "count": 14,
+      "count": 13,
       "uniques": 5
     },
     {
@@ -546,10 +556,10 @@
       "uniques": 3
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxe/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
+      "path": "/CiscoDevNet/terraform-provider-iosxe/releases",
+      "title": "/releases",
       "count": 8,
-      "uniques": 5
+      "uniques": 6
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/blob/main/LICENSE",
@@ -564,10 +574,10 @@
       "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxe/releases",
-      "title": "/releases",
-      "count": 7,
-      "uniques": 5
+      "path": "/CiscoDevNet/terraform-provider-iosxe/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 6,
+      "uniques": 4
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxe/blob/main/CONTRIBUTING.md",
@@ -579,7 +589,7 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 41,
+      "count": 38,
       "uniques": 16
     },
     {
@@ -604,28 +614,28 @@
     }
   ],
   "totals": {
-    "clones": 9179,
-    "uniqueClonerDays": 2122,
+    "clones": 9218,
+    "uniqueClonerDays": 2146,
     "peakDailyClones": 1884,
     "peakDailyUniqueCloners": 789,
-    "views": 2027,
-    "uniqueVisitorDays": 672,
+    "views": 2069,
+    "uniqueVisitorDays": 689,
     "peakDailyViews": 128,
     "peakDailyUniqueVisitors": 83,
-    "daysTracked": 51,
+    "daysTracked": 52,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-29T00:00:00Z"
+    "lastDay": "2026-12-30T00:00:00Z"
   },
-  "lastUpdated": "2026-12-30T09:32:33.345Z",
+  "lastUpdated": "2026-12-31T09:35:27.845Z",
   "snapshot14d": {
-    "polled_at": "2026-12-30T09:32:33.345Z",
+    "polled_at": "2026-12-31T09:35:27.845Z",
     "views": {
-      "count": 463,
-      "uniques": 229
+      "count": 456,
+      "uniques": 235
     },
     "clones": {
-      "count": 957,
-      "uniques": 240
+      "count": 835,
+      "uniques": 226
     }
   }
 }

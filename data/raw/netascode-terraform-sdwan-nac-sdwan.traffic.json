@@ -305,6 +305,11 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 12,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 85,
+      "uniques": 16
     }
   ],
   "views": [
@@ -612,48 +617,41 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan",
       "title": "Overview",
-      "count": 31,
-      "uniques": 19
-    },
-    {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/issues",
-      "title": "/issues",
-      "count": 7,
-      "uniques": 3
+      "count": 28,
+      "uniques": 16
     },
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan/issues/328",
       "title": "/issues/328",
-      "count": 7,
+      "count": 8,
       "uniques": 1
     },
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main/nac",
       "title": "/tree/main/nac",
-      "count": 6,
-      "uniques": 6
+      "count": 5,
+      "uniques": 5
+    },
+    {
+      "path": "/netascode/terraform-sdwan-nac-sdwan/issues",
+      "title": "/issues",
+      "count": 5,
+      "uniques": 2
     },
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main",
       "title": "/tree/main",
-      "count": 5,
-      "uniques": 3
-    },
-    {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/pull/326",
-      "title": "/pull/326",
-      "count": 4,
-      "uniques": 3
-    },
-    {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/pulls",
-      "title": "/pulls",
       "count": 4,
       "uniques": 3
     },
@@ -664,14 +662,26 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/blob/main/sdwan_configuration_groups.tf",
-      "title": "/blob/main/sdwan_configuration_groups.tf",
+      "path": "/netascode/terraform-sdwan-nac-sdwan/pull/326",
+      "title": "/pull/326",
       "count": 3,
-      "uniques": 1
+      "uniques": 2
     },
     {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/blob/main/defaults/defaults.yaml",
-      "title": "/blob/main/defaults/defaults.yaml",
+      "path": "/netascode/terraform-sdwan-nac-sdwan/issues/249",
+      "title": "/issues/249",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/terraform-sdwan-nac-sdwan/pull/326/changes",
+      "title": "/pull/326/changes",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/terraform-sdwan-nac-sdwan/pull/327/changes",
+      "title": "/pull/327/changes",
       "count": 2,
       "uniques": 2
     }
@@ -679,13 +689,8 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 17,
-      "uniques": 7
-    },
-    {
-      "referrer": "Google",
-      "count": 2,
-      "uniques": 2
+      "count": 15,
+      "uniques": 6
     },
     {
       "referrer": "wwwin-github.cisco.com",
@@ -693,39 +698,39 @@
       "uniques": 2
     },
     {
-      "referrer": "developer.cisco.com",
+      "referrer": "Google",
       "count": 1,
       "uniques": 1
     },
     {
-      "referrer": "netascode.cisco.com",
+      "referrer": "developer.cisco.com",
       "count": 1,
       "uniques": 1
     }
   ],
   "totals": {
-    "clones": 5212,
-    "uniqueClonerDays": 1337,
+    "clones": 5297,
+    "uniqueClonerDays": 1353,
     "peakDailyClones": 341,
     "peakDailyUniqueCloners": 113,
-    "views": 1427,
-    "uniqueVisitorDays": 368,
+    "views": 1428,
+    "uniqueVisitorDays": 369,
     "peakDailyViews": 108,
     "peakDailyUniqueVisitors": 17,
-    "daysTracked": 61,
+    "daysTracked": 62,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-29T00:00:00Z"
+    "lastDay": "2026-12-30T00:00:00Z"
   },
-  "lastUpdated": "2026-12-30T09:32:29.726Z",
+  "lastUpdated": "2026-12-31T09:35:24.881Z",
   "snapshot14d": {
-    "polled_at": "2026-12-30T09:32:29.726Z",
+    "polled_at": "2026-12-31T09:35:24.881Z",
     "views": {
-      "count": 122,
-      "uniques": 29
+      "count": 91,
+      "uniques": 26
     },
     "clones": {
-      "count": 753,
-      "uniques": 103
+      "count": 735,
+      "uniques": 102
     }
   }
 }

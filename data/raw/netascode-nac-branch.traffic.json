@@ -394,6 +394,11 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 3,
+      "uniques": 3
     }
   ],
   "views": [
@@ -791,40 +796,45 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 160,
-    "uniqueClonerDays": 115,
+    "clones": 163,
+    "uniqueClonerDays": 118,
     "peakDailyClones": 23,
     "peakDailyUniqueCloners": 7,
-    "views": 388,
-    "uniqueVisitorDays": 178,
+    "views": 389,
+    "uniqueVisitorDays": 179,
     "peakDailyViews": 43,
     "peakDailyUniqueVisitors": 15,
-    "daysTracked": 79,
+    "daysTracked": 80,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-29T00:00:00Z"
+    "lastDay": "2026-12-30T00:00:00Z"
   },
-  "lastUpdated": "2026-12-30T09:32:27.656Z",
+  "lastUpdated": "2026-12-31T09:35:22.881Z",
   "popularPaths": [
     {
       "path": "/netascode/nac-branch",
       "title": "Overview",
-      "count": 36,
-      "uniques": 32
-    },
-    {
-      "path": "/netascode/nac-branch/blob/main/data/pods_variables.nac.yaml",
-      "title": "/blob/main/data/pods_variables.nac.yaml",
-      "count": 3,
-      "uniques": 2
+      "count": 23,
+      "uniques": 22
     },
     {
       "path": "/netascode/nac-branch/blob/main/data/templates-internet-policies.nac.yaml",
       "title": "/blob/main/data/templates-internet-policies.nac.yaml",
       "count": 3,
       "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-branch/blob/main/data/pods_variables.nac.yaml",
+      "title": "/blob/main/data/pods_variables.nac.yaml",
+      "count": 1,
+      "uniques": 1
     },
     {
       "path": "/netascode/nac-branch/blob/main/data/templates-wan-connectivity.nac.yaml",
@@ -876,25 +886,25 @@
       "uniques": 4
     },
     {
-      "referrer": "nelmo-v2.nelmo.ai.netone.co.jp",
-      "count": 4,
-      "uniques": 1
+      "referrer": "Google",
+      "count": 2,
+      "uniques": 2
     },
     {
-      "referrer": "Google",
-      "count": 3,
-      "uniques": 2
+      "referrer": "nelmo-v2.nelmo.ai.netone.co.jp",
+      "count": 2,
+      "uniques": 1
     }
   ],
   "repo": "netascode/nac-branch",
   "snapshot14d": {
-    "polled_at": "2026-12-30T09:32:27.654Z",
+    "polled_at": "2026-12-31T09:35:22.880Z",
     "views": {
-      "count": 50,
-      "uniques": 34
+      "count": 35,
+      "uniques": 24
     },
     "clones": {
-      "count": 36,
+      "count": 35,
       "uniques": 29
     }
   }

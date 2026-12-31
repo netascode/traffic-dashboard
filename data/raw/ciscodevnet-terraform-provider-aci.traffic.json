@@ -260,6 +260,11 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 120,
       "uniques": 22
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 29,
+      "uniques": 18
     }
   ],
   "views": [
@@ -522,20 +527,25 @@
       "timestamp": "2026-12-29T00:00:00Z",
       "count": 28,
       "uniques": 27
+    },
+    {
+      "timestamp": "2026-12-30T00:00:00Z",
+      "count": 33,
+      "uniques": 33
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-aci",
       "title": "Overview",
-      "count": 42,
-      "uniques": 30
+      "count": 37,
+      "uniques": 27
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/issues",
       "title": "/issues",
-      "count": 20,
-      "uniques": 13
+      "count": 19,
+      "uniques": 12
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/issues/1300",
@@ -544,22 +554,10 @@
       "uniques": 14
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-aci/tree/develop/examples",
-      "title": "/tree/develop/examples",
-      "count": 7,
-      "uniques": 1
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-aci/issues/954",
       "title": "/issues/954",
       "count": 5,
       "uniques": 5
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-aci/issues/1512",
-      "title": "/issues/1512",
-      "count": 5,
-      "uniques": 4
     },
     {
       "path": "/CiscoDevNet/terraform-provider-aci/issues/955",
@@ -574,8 +572,20 @@
       "uniques": 3
     },
     {
+      "path": "/CiscoDevNet/terraform-provider-aci/issues/1512",
+      "title": "/issues/1512",
+      "count": 4,
+      "uniques": 3
+    },
+    {
       "path": "/CiscoDevNet/terraform-provider-aci/blob/6bf612de8010d7451805a8022d76d3a898b6aa39/docs/data-sources/annotation.md",
       "title": "/blob/6bf612de8010d7451805a8022d76d3a898b6aa39/docs/data-sources/annotation.md",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-aci/blob/develop/CHANGELOG.md",
+      "title": "/blob/develop/CHANGELOG.md",
       "count": 3,
       "uniques": 3
     },
@@ -589,18 +599,13 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 9,
-      "uniques": 5
-    },
-    {
-      "referrer": "github.com",
-      "count": 4,
+      "count": 8,
       "uniques": 4
     },
     {
-      "referrer": "netascode.cisco.com",
-      "count": 2,
-      "uniques": 2
+      "referrer": "github.com",
+      "count": 5,
+      "uniques": 5
     },
     {
       "referrer": "Bing",
@@ -613,34 +618,39 @@
       "uniques": 1
     },
     {
+      "referrer": "netascode.cisco.com",
+      "count": 1,
+      "uniques": 1
+    },
+    {
       "referrer": "registry.terraform.io",
       "count": 1,
       "uniques": 1
     }
   ],
   "totals": {
-    "clones": 26894,
-    "uniqueClonerDays": 3469,
+    "clones": 26923,
+    "uniqueClonerDays": 3487,
     "peakDailyClones": 7893,
     "peakDailyUniqueCloners": 1138,
-    "views": 2442,
-    "uniqueVisitorDays": 1313,
+    "views": 2475,
+    "uniqueVisitorDays": 1346,
     "peakDailyViews": 425,
     "peakDailyUniqueVisitors": 201,
-    "daysTracked": 52,
+    "daysTracked": 53,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-29T00:00:00Z"
+    "lastDay": "2026-12-30T00:00:00Z"
   },
-  "lastUpdated": "2026-12-30T09:32:32.565Z",
+  "lastUpdated": "2026-12-31T09:35:27.206Z",
   "snapshot14d": {
-    "polled_at": "2026-12-30T09:32:32.565Z",
+    "polled_at": "2026-12-31T09:35:27.206Z",
     "views": {
-      "count": 916,
+      "count": 882,
       "uniques": 568
     },
     "clones": {
-      "count": 2355,
-      "uniques": 352
+      "count": 2328,
+      "uniques": 344
     }
   }
 }
