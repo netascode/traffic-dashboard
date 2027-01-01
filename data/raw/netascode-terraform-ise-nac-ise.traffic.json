@@ -310,6 +310,11 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 9,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 10,
+      "uniques": 6
     }
   ],
   "views": [
@@ -622,6 +627,11 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 3,
       "uniques": 2
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
@@ -632,16 +642,16 @@
       "uniques": 5
     },
     {
+      "path": "/netascode/terraform-ise-nac-ise/pulls",
+      "title": "/pulls",
+      "count": 5,
+      "uniques": 3
+    },
+    {
       "path": "/netascode/terraform-ise-nac-ise/issues",
       "title": "/issues",
       "count": 4,
       "uniques": 4
-    },
-    {
-      "path": "/netascode/terraform-ise-nac-ise/pulls",
-      "title": "/pulls",
-      "count": 4,
-      "uniques": 2
     },
     {
       "path": "/netascode/terraform-ise-nac-ise/blob/main/CHANGELOG.md",
@@ -704,28 +714,28 @@
     }
   ],
   "totals": {
-    "clones": 2269,
-    "uniqueClonerDays": 711,
+    "clones": 2279,
+    "uniqueClonerDays": 717,
     "peakDailyClones": 194,
     "peakDailyUniqueCloners": 35,
-    "views": 379,
-    "uniqueVisitorDays": 147,
+    "views": 380,
+    "uniqueVisitorDays": 148,
     "peakDailyViews": 39,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 62,
+    "daysTracked": 63,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-30T00:00:00Z"
+    "lastDay": "2026-12-31T00:00:00Z"
   },
-  "lastUpdated": "2026-12-31T09:35:25.078Z",
+  "lastUpdated": "2027-01-01T09:55:00.073Z",
   "snapshot14d": {
-    "polled_at": "2026-12-31T09:35:25.078Z",
+    "polled_at": "2027-01-01T09:55:00.073Z",
     "views": {
-      "count": 20,
-      "uniques": 15
+      "count": 21,
+      "uniques": 16
     },
     "clones": {
-      "count": 517,
-      "uniques": 102
+      "count": 462,
+      "uniques": 100
     }
   }
 }

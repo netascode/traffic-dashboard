@@ -300,6 +300,11 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 60,
       "uniques": 27
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 33,
+      "uniques": 13
     }
   ],
   "views": [
@@ -602,25 +607,30 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 52,
       "uniques": 16
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 35,
+      "uniques": 11
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/ansible-dc-vxlan",
       "title": "Overview",
-      "count": 90,
+      "count": 84,
       "uniques": 31
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pulls",
       "title": "/pulls",
-      "count": 70,
+      "count": 65,
       "uniques": 9
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pull/901",
       "title": "/pull/901",
-      "count": 49,
+      "count": 43,
       "uniques": 8
     },
     {
@@ -632,20 +642,20 @@
     {
       "path": "/netascode/ansible-dc-vxlan/pull/920",
       "title": "/pull/920",
-      "count": 20,
+      "count": 18,
       "uniques": 4
-    },
-    {
-      "path": "/netascode/ansible-dc-vxlan/pull/917",
-      "title": "/pull/917",
-      "count": 12,
-      "uniques": 5
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pull/941",
       "title": "/pull/941",
       "count": 12,
       "uniques": 4
+    },
+    {
+      "path": "/netascode/ansible-dc-vxlan/pull/917",
+      "title": "/pull/917",
+      "count": 11,
+      "uniques": 5
     },
     {
       "path": "/netascode/ansible-dc-vxlan/pull/918",
@@ -669,18 +679,18 @@
   "referrers": [
     {
       "referrer": "wwwin-github.cisco.com",
-      "count": 29,
+      "count": 24,
       "uniques": 4
     },
     {
       "referrer": "github.com",
-      "count": 24,
+      "count": 21,
       "uniques": 14
     },
     {
       "referrer": "Google",
-      "count": 14,
-      "uniques": 8
+      "count": 15,
+      "uniques": 7
     },
     {
       "referrer": "netascode.cisco.com",
@@ -704,28 +714,28 @@
     }
   ],
   "totals": {
-    "clones": 4720,
-    "uniqueClonerDays": 1197,
+    "clones": 4753,
+    "uniqueClonerDays": 1210,
     "peakDailyClones": 414,
     "peakDailyUniqueCloners": 142,
-    "views": 5039,
-    "uniqueVisitorDays": 996,
+    "views": 5074,
+    "uniqueVisitorDays": 1007,
     "peakDailyViews": 341,
     "peakDailyUniqueVisitors": 40,
-    "daysTracked": 60,
+    "daysTracked": 61,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-30T00:00:00Z"
+    "lastDay": "2026-12-31T00:00:00Z"
   },
-  "lastUpdated": "2026-12-31T09:35:25.667Z",
+  "lastUpdated": "2027-01-01T09:55:00.512Z",
   "snapshot14d": {
-    "polled_at": "2026-12-31T09:35:25.667Z",
+    "polled_at": "2027-01-01T09:55:00.511Z",
     "views": {
-      "count": 621,
+      "count": 613,
       "uniques": 120
     },
     "clones": {
-      "count": 649,
-      "uniques": 169
+      "count": 671,
+      "uniques": 171
     }
   }
 }

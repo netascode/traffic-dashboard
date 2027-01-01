@@ -260,6 +260,11 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 34,
       "uniques": 26
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 35,
+      "uniques": 22
     }
   ],
   "views": [
@@ -522,32 +527,31 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 9,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-meraki",
       "title": "Overview",
-      "count": 23,
-      "uniques": 18
+      "count": 21,
+      "uniques": 17
     },
     {
       "path": "/CiscoDevNet/terraform-provider-meraki/pulls",
       "title": "/pulls",
-      "count": 7,
-      "uniques": 3
+      "count": 6,
+      "uniques": 2
     },
     {
       "path": "/CiscoDevNet/terraform-provider-meraki/releases/tag/v1.17.1",
       "title": "/releases/tag/v1.17.1",
-      "count": 6,
-      "uniques": 6
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-meraki/issues",
-      "title": "/issues",
-      "count": 5,
-      "uniques": 5
+      "count": 4,
+      "uniques": 4
     },
     {
       "path": "/CiscoDevNet/terraform-provider-meraki/releases",
@@ -558,6 +562,12 @@
     {
       "path": "/CiscoDevNet/terraform-provider-meraki/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-meraki/issues",
+      "title": "/issues",
       "count": 3,
       "uniques": 3
     },
@@ -574,26 +584,26 @@
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-meraki/pull/345",
-      "title": "/pull/345",
-      "count": 3,
-      "uniques": 1
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-meraki/pull/346",
       "title": "/pull/346",
       "count": 3,
       "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-meraki/blob/v1.17.0/gen/definitions/wireless_ssid_l3_firewall_rules.yaml",
+      "title": "/blob/v1.17.0/gen/definitions/wireless_ssid_l3_firewall_rules.yaml",
+      "count": 2,
+      "uniques": 2
     }
   ],
   "referrers": [
     {
-      "referrer": "github.com",
-      "count": 3,
-      "uniques": 3
+      "referrer": "Google",
+      "count": 2,
+      "uniques": 2
     },
     {
-      "referrer": "Google",
+      "referrer": "github.com",
       "count": 2,
       "uniques": 2
     },
@@ -603,39 +613,34 @@
       "uniques": 1
     },
     {
-      "referrer": "developer.cisco.com",
-      "count": 1,
-      "uniques": 1
-    },
-    {
       "referrer": "teams.public.onecdn.static.microsoft",
       "count": 1,
       "uniques": 1
     }
   ],
   "totals": {
-    "clones": 2675,
-    "uniqueClonerDays": 1050,
+    "clones": 2710,
+    "uniqueClonerDays": 1072,
     "peakDailyClones": 284,
     "peakDailyUniqueCloners": 62,
-    "views": 1102,
-    "uniqueVisitorDays": 279,
+    "views": 1104,
+    "uniqueVisitorDays": 281,
     "peakDailyViews": 95,
     "peakDailyUniqueVisitors": 13,
-    "daysTracked": 52,
+    "daysTracked": 53,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-30T00:00:00Z"
+    "lastDay": "2026-12-31T00:00:00Z"
   },
-  "lastUpdated": "2026-12-31T09:35:27.627Z",
+  "lastUpdated": "2027-01-01T09:55:02.048Z",
   "snapshot14d": {
-    "polled_at": "2026-12-31T09:35:27.627Z",
+    "polled_at": "2027-01-01T09:55:02.048Z",
     "views": {
-      "count": 114,
-      "uniques": 57
+      "count": 90,
+      "uniques": 50
     },
     "clones": {
-      "count": 615,
-      "uniques": 261
+      "count": 464,
+      "uniques": 233
     }
   }
 }

@@ -310,6 +310,11 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 70,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 17,
+      "uniques": 7
     }
   ],
   "views": [
@@ -622,14 +627,19 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 18,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-nxos-nac-nxos",
       "title": "Overview",
-      "count": 37,
-      "uniques": 21
+      "count": 33,
+      "uniques": 17
     },
     {
       "path": "/netascode/terraform-nxos-nac-nxos/issues",
@@ -638,20 +648,14 @@
       "uniques": 6
     },
     {
-      "path": "/netascode/terraform-nxos-nac-nxos/tree/main/nac",
-      "title": "/tree/main/nac",
-      "count": 7,
-      "uniques": 3
-    },
-    {
-      "path": "/netascode/terraform-nxos-nac-nxos/blob/main/nac/schema.yaml",
-      "title": "/blob/main/nac/schema.yaml",
-      "count": 6,
-      "uniques": 3
-    },
-    {
       "path": "/netascode/terraform-nxos-nac-nxos/issues/193",
       "title": "/issues/193",
+      "count": 6,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/terraform-nxos-nac-nxos/tree/main/nac",
+      "title": "/tree/main/nac",
       "count": 6,
       "uniques": 2
     },
@@ -662,10 +666,10 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/terraform-nxos-nac-nxos/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 3,
-      "uniques": 3
+      "path": "/netascode/terraform-nxos-nac-nxos/blob/main/nac/schema.yaml",
+      "title": "/blob/main/nac/schema.yaml",
+      "count": 4,
+      "uniques": 2
     },
     {
       "path": "/netascode/terraform-nxos-nac-nxos/blob/v0.4.1/nxos_vrf.tf",
@@ -678,6 +682,12 @@
       "title": "/tree/v0.4.1",
       "count": 3,
       "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-nxos-nac-nxos/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/netascode/terraform-nxos-nac-nxos/blob/main/main.tf",
@@ -694,8 +704,8 @@
     },
     {
       "referrer": "Google",
-      "count": 7,
-      "uniques": 4
+      "count": 5,
+      "uniques": 3
     },
     {
       "referrer": "github.com",
@@ -709,28 +719,28 @@
     }
   ],
   "totals": {
-    "clones": 2911,
-    "uniqueClonerDays": 944,
+    "clones": 2928,
+    "uniqueClonerDays": 951,
     "peakDailyClones": 262,
     "peakDailyUniqueCloners": 50,
     "views": 801,
     "uniqueVisitorDays": 242,
     "peakDailyViews": 55,
     "peakDailyUniqueVisitors": 12,
-    "daysTracked": 62,
+    "daysTracked": 63,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-30T00:00:00Z"
+    "lastDay": "2026-12-31T00:00:00Z"
   },
-  "lastUpdated": "2026-12-31T09:35:24.242Z",
+  "lastUpdated": "2027-01-01T09:54:59.603Z",
   "snapshot14d": {
-    "polled_at": "2026-12-31T09:35:24.242Z",
+    "polled_at": "2027-01-01T09:54:59.603Z",
     "views": {
-      "count": 139,
-      "uniques": 36
+      "count": 126,
+      "uniques": 31
     },
     "clones": {
-      "count": 617,
-      "uniques": 156
+      "count": 471,
+      "uniques": 128
     }
   }
 }

@@ -260,6 +260,11 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 28,
       "uniques": 17
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 78,
+      "uniques": 21
     }
   ],
   "views": [
@@ -522,14 +527,19 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 8,
       "uniques": 5
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 5,
+      "uniques": 5
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-nxos",
       "title": "Overview",
-      "count": 39,
-      "uniques": 20
+      "count": 31,
+      "uniques": 18
     },
     {
       "path": "/CiscoDevNet/terraform-provider-nxos/pulls",
@@ -568,20 +578,20 @@
       "uniques": 3
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 5,
-      "uniques": 5
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-nxos/pull/568",
       "title": "/pull/568",
       "count": 5,
       "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/README.md",
-      "title": "/blob/main/README.md",
+      "path": "/CiscoDevNet/terraform-provider-nxos/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 4,
+      "uniques": 4
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-nxos/blob/7e5bdff5c53acbd74070a6213885d7fb44470a93/.github/workflows/release.yml",
+      "title": "/blob/7e5bdff5c53acbd74070a6213885d7fb44470a93/.github/workflows/release.yml",
       "count": 3,
       "uniques": 3
     }
@@ -609,28 +619,28 @@
     }
   ],
   "totals": {
-    "clones": 2397,
-    "uniqueClonerDays": 927,
+    "clones": 2475,
+    "uniqueClonerDays": 948,
     "peakDailyClones": 273,
     "peakDailyUniqueCloners": 80,
-    "views": 918,
-    "uniqueVisitorDays": 366,
+    "views": 923,
+    "uniqueVisitorDays": 371,
     "peakDailyViews": 85,
     "peakDailyUniqueVisitors": 20,
-    "daysTracked": 52,
+    "daysTracked": 53,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-30T00:00:00Z"
+    "lastDay": "2026-12-31T00:00:00Z"
   },
-  "lastUpdated": "2026-12-31T09:35:28.250Z",
+  "lastUpdated": "2027-01-01T09:55:02.665Z",
   "snapshot14d": {
-    "polled_at": "2026-12-31T09:35:28.250Z",
+    "polled_at": "2027-01-01T09:55:02.665Z",
     "views": {
-      "count": 287,
-      "uniques": 123
+      "count": 264,
+      "uniques": 117
     },
     "clones": {
-      "count": 1046,
-      "uniques": 280
+      "count": 1006,
+      "uniques": 252
     }
   }
 }

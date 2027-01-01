@@ -310,6 +310,11 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 51,
       "uniques": 7
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 26,
+      "uniques": 7
     }
   ],
   "views": [
@@ -622,32 +627,19 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-mso-nac-ndo",
       "title": "Overview",
-      "count": 18,
-      "uniques": 6
-    },
-    {
-      "path": "/netascode/terraform-mso-nac-ndo/pull/101",
-      "title": "/pull/101",
-      "count": 8,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-mso-nac-ndo/pulls",
-      "title": "/pulls",
-      "count": 6,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/terraform-mso-nac-ndo/pull/101/changes",
-      "title": "/pull/101/changes",
-      "count": 5,
-      "uniques": 1
+      "count": 12,
+      "uniques": 4
     },
     {
       "path": "/netascode/terraform-mso-nac-ndo/issues",
@@ -670,12 +662,6 @@
     {
       "path": "/netascode/terraform-mso-nac-ndo/pull/102",
       "title": "/pull/102",
-      "count": 3,
-      "uniques": 1
-    },
-    {
-      "path": "/netascode/terraform-mso-nac-ndo/issues/48",
-      "title": "/issues/48",
       "count": 2,
       "uniques": 1
     },
@@ -684,38 +670,56 @@
       "title": "/actions",
       "count": 1,
       "uniques": 1
-    }
-  ],
-  "referrers": [
+    },
     {
-      "referrer": "Google",
+      "path": "/netascode/terraform-mso-nac-ndo/actions/runs/50311827506/job/155191789311",
+      "title": "/actions/runs/50311827506/job/155191789311",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-mso-nac-ndo/blob/ab-provider/versions.tf",
+      "title": "/blob/ab-provider/versions.tf",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-mso-nac-ndo/commits/main",
+      "title": "/commits/main",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-mso-nac-ndo/compare/main...ogorczow:aci-2.2.0",
+      "title": "/compare/main...ogorczow:aci-2.2.0",
       "count": 1,
       "uniques": 1
     }
   ],
+  "referrers": [],
   "totals": {
-    "clones": 3908,
-    "uniqueClonerDays": 709,
+    "clones": 3934,
+    "uniqueClonerDays": 716,
     "peakDailyClones": 290,
     "peakDailyUniqueCloners": 48,
     "views": 585,
     "uniqueVisitorDays": 161,
     "peakDailyViews": 45,
     "peakDailyUniqueVisitors": 7,
-    "daysTracked": 62,
+    "daysTracked": 63,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-30T00:00:00Z"
+    "lastDay": "2026-12-31T00:00:00Z"
   },
-  "lastUpdated": "2026-12-31T09:35:24.696Z",
+  "lastUpdated": "2027-01-01T09:54:59.769Z",
   "snapshot14d": {
-    "polled_at": "2026-12-31T09:35:24.696Z",
+    "polled_at": "2027-01-01T09:54:59.769Z",
     "views": {
-      "count": 69,
-      "uniques": 19
+      "count": 35,
+      "uniques": 16
     },
     "clones": {
-      "count": 532,
-      "uniques": 101
+      "count": 500,
+      "uniques": 86
     }
   }
 }

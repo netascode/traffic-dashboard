@@ -310,6 +310,11 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 85,
       "uniques": 16
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 56,
+      "uniques": 8
     }
   ],
   "views": [
@@ -622,6 +627,11 @@
       "timestamp": "2026-12-30T00:00:00Z",
       "count": 1,
       "uniques": 1
+    },
+    {
+      "timestamp": "2026-12-31T00:00:00Z",
+      "count": 4,
+      "uniques": 4
     }
   ],
   "popularPaths": [
@@ -629,7 +639,7 @@
       "path": "/netascode/terraform-sdwan-nac-sdwan",
       "title": "Overview",
       "count": 28,
-      "uniques": 16
+      "uniques": 15
     },
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan/issues/328",
@@ -650,12 +660,6 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main",
-      "title": "/tree/main",
-      "count": 4,
-      "uniques": 3
-    },
-    {
       "path": "/netascode/terraform-sdwan-nac-sdwan/blob/main/outputs.tf",
       "title": "/blob/main/outputs.tf",
       "count": 3,
@@ -664,6 +668,12 @@
     {
       "path": "/netascode/terraform-sdwan-nac-sdwan/pull/326",
       "title": "/pull/326",
+      "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/terraform-sdwan-nac-sdwan/tree/main",
+      "title": "/tree/main",
       "count": 3,
       "uniques": 2
     },
@@ -680,8 +690,8 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/terraform-sdwan-nac-sdwan/pull/327/changes",
-      "title": "/pull/327/changes",
+      "path": "/netascode/terraform-sdwan-nac-sdwan/pulls",
+      "title": "/pulls",
       "count": 2,
       "uniques": 2
     }
@@ -689,48 +699,43 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 15,
-      "uniques": 6
+      "count": 14,
+      "uniques": 5
+    },
+    {
+      "referrer": "Google",
+      "count": 2,
+      "uniques": 2
     },
     {
       "referrer": "wwwin-github.cisco.com",
       "count": 2,
       "uniques": 2
-    },
-    {
-      "referrer": "Google",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "referrer": "developer.cisco.com",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 5297,
-    "uniqueClonerDays": 1353,
+    "clones": 5353,
+    "uniqueClonerDays": 1361,
     "peakDailyClones": 341,
     "peakDailyUniqueCloners": 113,
-    "views": 1428,
-    "uniqueVisitorDays": 369,
+    "views": 1432,
+    "uniqueVisitorDays": 373,
     "peakDailyViews": 108,
     "peakDailyUniqueVisitors": 17,
-    "daysTracked": 62,
+    "daysTracked": 63,
     "firstDay": "2026-07-27T00:00:00Z",
-    "lastDay": "2026-12-30T00:00:00Z"
+    "lastDay": "2026-12-31T00:00:00Z"
   },
-  "lastUpdated": "2026-12-31T09:35:24.881Z",
+  "lastUpdated": "2027-01-01T09:54:59.932Z",
   "snapshot14d": {
-    "polled_at": "2026-12-31T09:35:24.881Z",
+    "polled_at": "2027-01-01T09:54:59.932Z",
     "views": {
-      "count": 91,
+      "count": 90,
       "uniques": 26
     },
     "clones": {
-      "count": 735,
-      "uniques": 102
+      "count": 607,
+      "uniques": 99
     }
   }
 }
