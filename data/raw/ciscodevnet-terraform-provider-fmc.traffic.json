@@ -265,6 +265,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 25,
       "uniques": 14
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 95,
+      "uniques": 20
     }
   ],
   "views": [
@@ -532,6 +537,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 15,
       "uniques": 11
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 7,
+      "uniques": 3
     }
   ],
   "popularPaths": [
@@ -544,13 +554,13 @@
     {
       "path": "/CiscoDevNet/terraform-provider-fmc",
       "title": "Overview",
-      "count": 17,
+      "count": 16,
       "uniques": 14
     },
     {
       "path": "/CiscoDevNet/terraform-provider-fmc/pull/433",
       "title": "/pull/433",
-      "count": 10,
+      "count": 9,
       "uniques": 3
     },
     {
@@ -584,14 +594,14 @@
       "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-fmc/issues/2",
-      "title": "/issues/2",
+      "path": "/CiscoDevNet/terraform-provider-fmc/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
       "count": 2,
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-fmc/pull/118",
-      "title": "/pull/118",
+      "path": "/CiscoDevNet/terraform-provider-fmc/issues/2",
+      "title": "/issues/2",
       "count": 2,
       "uniques": 2
     }
@@ -599,8 +609,13 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 5,
-      "uniques": 4
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "referrer": "DuckDuckGo",
+      "count": 1,
+      "uniques": 1
     },
     {
       "referrer": "github.com",
@@ -609,28 +624,28 @@
     }
   ],
   "totals": {
-    "clones": 57011,
-    "uniqueClonerDays": 698,
+    "clones": 57106,
+    "uniqueClonerDays": 718,
     "peakDailyClones": 3856,
     "peakDailyUniqueCloners": 41,
-    "views": 736,
-    "uniqueVisitorDays": 326,
+    "views": 743,
+    "uniqueVisitorDays": 329,
     "peakDailyViews": 50,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 53,
+    "daysTracked": 54,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-31T00:00:00Z"
+    "lastDay": "2027-01-01T00:00:00Z"
   },
-  "lastUpdated": "2027-01-01T09:55:01.865Z",
+  "lastUpdated": "2027-01-02T09:19:33.889Z",
   "snapshot14d": {
-    "polled_at": "2027-01-01T09:55:01.865Z",
+    "polled_at": "2027-01-02T09:19:33.889Z",
     "views": {
-      "count": 150,
-      "uniques": 84
+      "count": 153,
+      "uniques": 86
     },
     "clones": {
-      "count": 2029,
-      "uniques": 196
+      "count": 2117,
+      "uniques": 206
     }
   }
 }

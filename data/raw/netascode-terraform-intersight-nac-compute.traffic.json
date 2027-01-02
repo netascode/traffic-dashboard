@@ -305,6 +305,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 7,
       "uniques": 4
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 15,
+      "uniques": 11
     }
   ],
   "views": [
@@ -612,13 +617,18 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/terraform-intersight-nac-compute",
       "title": "Overview",
-      "count": 23,
+      "count": 21,
       "uniques": 6
     },
     {
@@ -630,7 +640,7 @@
     {
       "path": "/netascode/terraform-intersight-nac-compute/pulls",
       "title": "/pulls",
-      "count": 14,
+      "count": 13,
       "uniques": 4
     },
     {
@@ -658,12 +668,6 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/terraform-intersight-nac-compute/fork",
-      "title": "/fork",
-      "count": 3,
-      "uniques": 1
-    },
-    {
       "path": "/netascode/terraform-intersight-nac-compute/pull/81/commits",
       "title": "/pull/81/commits",
       "count": 2,
@@ -674,12 +678,18 @@
       "title": "/commit/3afce1d9f118616f92497d2eeab9e402188bc9a0",
       "count": 2,
       "uniques": 1
+    },
+    {
+      "path": "/netascode/terraform-intersight-nac-compute/fork",
+      "title": "/fork",
+      "count": 2,
+      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 10,
+      "count": 9,
       "uniques": 3
     },
     {
@@ -689,28 +699,28 @@
     }
   ],
   "totals": {
-    "clones": 1022,
-    "uniqueClonerDays": 443,
+    "clones": 1037,
+    "uniqueClonerDays": 454,
     "peakDailyClones": 104,
     "peakDailyUniqueCloners": 34,
     "views": 626,
     "uniqueVisitorDays": 56,
     "peakDailyViews": 119,
     "peakDailyUniqueVisitors": 4,
-    "daysTracked": 61,
+    "daysTracked": 62,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-31T00:00:00Z"
+    "lastDay": "2027-01-01T00:00:00Z"
   },
-  "lastUpdated": "2027-01-01T09:55:00.218Z",
+  "lastUpdated": "2027-01-02T09:19:32.410Z",
   "snapshot14d": {
-    "polled_at": "2027-01-01T09:55:00.218Z",
+    "polled_at": "2027-01-02T09:19:32.410Z",
     "views": {
-      "count": 98,
-      "uniques": 8
+      "count": 92,
+      "uniques": 7
     },
     "clones": {
-      "count": 177,
-      "uniques": 58
+      "count": 157,
+      "uniques": 53
     }
   }
 }

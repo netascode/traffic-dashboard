@@ -260,6 +260,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 6,
       "uniques": 6
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 86,
+      "uniques": 14
     }
   ],
   "views": [
@@ -522,14 +527,19 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 6,
       "uniques": 5
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr",
       "title": "Overview",
-      "count": 12,
-      "uniques": 11
+      "count": 11,
+      "uniques": 10
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/issues",
@@ -538,22 +548,16 @@
       "uniques": 8
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/pulls",
-      "title": "/pulls",
-      "count": 4,
-      "uniques": 3
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-iosxr/tree/main",
       "title": "/tree/main",
       "count": 4,
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323",
-      "title": "/pull/323",
+      "path": "/CiscoDevNet/terraform-provider-iosxr/pulls",
+      "title": "/pulls",
       "count": 3,
-      "uniques": 2
+      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/pull/379",
@@ -574,14 +578,20 @@
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/374",
-      "title": "/pull/374",
+      "path": "/CiscoDevNet/terraform-provider-iosxr/pull/323",
+      "title": "/pull/323",
       "count": 2,
-      "uniques": 1
+      "uniques": 2
     },
     {
       "path": "/CiscoDevNet/terraform-provider-iosxr/branches",
       "title": "/branches",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-iosxr/commits/main/CHANGELOG.md",
+      "title": "/commits/main/CHANGELOG.md",
       "count": 1,
       "uniques": 1
     }
@@ -589,43 +599,38 @@
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 5,
+      "count": 4,
       "uniques": 3
     },
     {
       "referrer": "Google",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "referrer": "netascode.cisco.com",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1115,
-    "uniqueClonerDays": 513,
+    "clones": 1201,
+    "uniqueClonerDays": 527,
     "peakDailyClones": 122,
     "peakDailyUniqueCloners": 30,
-    "views": 985,
-    "uniqueVisitorDays": 270,
+    "views": 986,
+    "uniqueVisitorDays": 271,
     "peakDailyViews": 133,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 52,
+    "daysTracked": 53,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-31T00:00:00Z"
+    "lastDay": "2027-01-01T00:00:00Z"
   },
-  "lastUpdated": "2027-01-01T09:55:03.379Z",
+  "lastUpdated": "2027-01-02T09:19:35.345Z",
   "snapshot14d": {
-    "polled_at": "2027-01-01T09:55:03.379Z",
+    "polled_at": "2027-01-02T09:19:35.345Z",
     "views": {
-      "count": 148,
-      "uniques": 130
+      "count": 139,
+      "uniques": 126
     },
     "clones": {
-      "count": 137,
-      "uniques": 91
+      "count": 220,
+      "uniques": 101
     }
   }
 }

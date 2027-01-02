@@ -305,6 +305,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 13,
       "uniques": 8
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 11,
+      "uniques": 7
     }
   ],
   "views": [
@@ -612,20 +617,25 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-validate",
       "title": "Overview",
-      "count": 34,
-      "uniques": 28
+      "count": 27,
+      "uniques": 21
     },
     {
       "path": "/netascode/nac-validate/blob/main/CHANGELOG.md",
       "title": "/blob/main/CHANGELOG.md",
-      "count": 8,
-      "uniques": 7
+      "count": 6,
+      "uniques": 5
     },
     {
       "path": "/netascode/nac-validate/blob/main/pyproject.toml",
@@ -679,13 +689,13 @@
   "referrers": [
     {
       "referrer": "Google",
-      "count": 6,
-      "uniques": 6
+      "count": 5,
+      "uniques": 5
     },
     {
       "referrer": "github.com",
-      "count": 5,
-      "uniques": 5
+      "count": 4,
+      "uniques": 4
     },
     {
       "referrer": "DuckDuckGo",
@@ -706,36 +716,31 @@
       "referrer": "vscode.hitsservcode1.houtx.lcl",
       "count": 1,
       "uniques": 1
-    },
-    {
-      "referrer": "wwwin-github.cisco.com",
-      "count": 1,
-      "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1918,
-    "uniqueClonerDays": 713,
+    "clones": 1929,
+    "uniqueClonerDays": 720,
     "peakDailyClones": 564,
     "peakDailyUniqueCloners": 89,
-    "views": 680,
-    "uniqueVisitorDays": 305,
+    "views": 681,
+    "uniqueVisitorDays": 306,
     "peakDailyViews": 66,
     "peakDailyUniqueVisitors": 14,
-    "daysTracked": 61,
+    "daysTracked": 62,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-31T00:00:00Z"
+    "lastDay": "2027-01-01T00:00:00Z"
   },
-  "lastUpdated": "2027-01-01T09:55:01.013Z",
+  "lastUpdated": "2027-01-02T09:19:33.153Z",
   "snapshot14d": {
-    "polled_at": "2027-01-01T09:55:01.013Z",
+    "polled_at": "2027-01-02T09:19:33.153Z",
     "views": {
-      "count": 65,
-      "uniques": 41
+      "count": 54,
+      "uniques": 33
     },
     "clones": {
-      "count": 218,
-      "uniques": 144
+      "count": 220,
+      "uniques": 143
     }
   }
 }

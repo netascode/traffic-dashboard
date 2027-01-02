@@ -265,6 +265,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 22,
       "uniques": 12
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 436,
+      "uniques": 20
     }
   ],
   "views": [
@@ -532,14 +537,19 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 7,
       "uniques": 7
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 8,
+      "uniques": 8
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-mso",
       "title": "Overview",
-      "count": 8,
-      "uniques": 7
+      "count": 7,
+      "uniques": 6
     },
     {
       "path": "/CiscoDevNet/terraform-provider-mso/issues",
@@ -584,15 +594,15 @@
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-mso/issues/9",
-      "title": "/issues/9",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "path": "/CiscoDevNet/terraform-provider-mso/pull/598",
       "title": "/pull/598",
       "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-mso/blob/52d37286c368f082e436554506f1d51def2a6c4f/examples/schema_template_external_epg/main.tf",
+      "title": "/blob/52d37286c368f082e436554506f1d51def2a6c4f/examples/schema_template_external_epg/main.tf",
+      "count": 1,
       "uniques": 1
     }
   ],
@@ -604,27 +614,27 @@
     }
   ],
   "totals": {
-    "clones": 1967,
-    "uniqueClonerDays": 702,
-    "peakDailyClones": 271,
+    "clones": 2403,
+    "uniqueClonerDays": 722,
+    "peakDailyClones": 436,
     "peakDailyUniqueCloners": 40,
-    "views": 1165,
-    "uniqueVisitorDays": 351,
+    "views": 1173,
+    "uniqueVisitorDays": 359,
     "peakDailyViews": 212,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 53,
+    "daysTracked": 54,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-31T00:00:00Z"
+    "lastDay": "2027-01-01T00:00:00Z"
   },
-  "lastUpdated": "2027-01-01T09:55:02.865Z",
+  "lastUpdated": "2027-01-02T09:19:34.828Z",
   "snapshot14d": {
-    "polled_at": "2027-01-01T09:55:02.865Z",
+    "polled_at": "2027-01-02T09:19:34.828Z",
     "views": {
-      "count": 102,
-      "uniques": 97
+      "count": 99,
+      "uniques": 95
     },
     "clones": {
-      "count": 317,
+      "count": 709,
       "uniques": 107
     }
   }

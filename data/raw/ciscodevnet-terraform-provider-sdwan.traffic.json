@@ -265,6 +265,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 646,
       "uniques": 70
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 293,
+      "uniques": 66
     }
   ],
   "views": [
@@ -532,38 +537,31 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 14,
       "uniques": 10
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 10,
+      "uniques": 10
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan",
       "title": "Overview",
-      "count": 39,
-      "uniques": 22
+      "count": 35,
+      "uniques": 21
     },
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/issues",
       "title": "/issues",
       "count": 13,
-      "uniques": 12
+      "uniques": 11
     },
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/pulls",
       "title": "/pulls",
-      "count": 12,
-      "uniques": 6
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-sdwan/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 6,
-      "uniques": 6
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/848",
-      "title": "/pull/848",
-      "count": 6,
-      "uniques": 1
+      "count": 9,
+      "uniques": 4
     },
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/pull/860",
@@ -572,10 +570,10 @@
       "uniques": 1
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/837",
-      "title": "/pull/837",
+      "path": "/CiscoDevNet/terraform-provider-sdwan/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
       "count": 5,
-      "uniques": 1
+      "uniques": 5
     },
     {
       "path": "/CiscoDevNet/terraform-provider-sdwan/pull/859",
@@ -594,53 +592,60 @@
       "title": "/tree/e102cb35b8b24adcda78b0161b7671d5b70b0026",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/834",
+      "title": "/pull/834",
+      "count": 4,
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-sdwan/pull/842",
+      "title": "/pull/842",
+      "count": 4,
+      "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "wwwin-github.cisco.com",
-      "count": 37,
+      "count": 32,
       "uniques": 2
     },
     {
       "referrer": "github.com",
-      "count": 10,
+      "count": 9,
       "uniques": 7
     },
     {
       "referrer": "Google",
-      "count": 3,
-      "uniques": 3
-    },
-    {
-      "referrer": "developer.cisco.com",
-      "count": 1,
-      "uniques": 1
+      "count": 2,
+      "uniques": 2
     }
   ],
   "totals": {
-    "clones": 72931,
-    "uniqueClonerDays": 3395,
+    "clones": 73224,
+    "uniqueClonerDays": 3461,
     "peakDailyClones": 5602,
     "peakDailyUniqueCloners": 936,
-    "views": 1839,
-    "uniqueVisitorDays": 527,
+    "views": 1849,
+    "uniqueVisitorDays": 537,
     "peakDailyViews": 160,
     "peakDailyUniqueVisitors": 29,
-    "daysTracked": 53,
+    "daysTracked": 54,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-31T00:00:00Z"
+    "lastDay": "2027-01-01T00:00:00Z"
   },
-  "lastUpdated": "2027-01-01T09:55:03.049Z",
+  "lastUpdated": "2027-01-02T09:19:35.021Z",
   "snapshot14d": {
-    "polled_at": "2027-01-01T09:55:03.049Z",
+    "polled_at": "2027-01-02T09:19:35.021Z",
     "views": {
-      "count": 276,
-      "uniques": 138
+      "count": 255,
+      "uniques": 132
     },
     "clones": {
-      "count": 1528,
-      "uniques": 675
+      "count": 1711,
+      "uniques": 642
     }
   }
 }

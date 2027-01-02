@@ -265,6 +265,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 35,
       "uniques": 22
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 88,
+      "uniques": 23
     }
   ],
   "views": [
@@ -532,38 +537,25 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 14,
+      "uniques": 2
     }
   ],
   "popularPaths": [
     {
       "path": "/CiscoDevNet/terraform-provider-meraki",
       "title": "Overview",
-      "count": 21,
-      "uniques": 17
+      "count": 14,
+      "uniques": 13
     },
     {
       "path": "/CiscoDevNet/terraform-provider-meraki/pulls",
       "title": "/pulls",
       "count": 6,
       "uniques": 2
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-meraki/releases/tag/v1.17.1",
-      "title": "/releases/tag/v1.17.1",
-      "count": 4,
-      "uniques": 4
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-meraki/releases",
-      "title": "/releases",
-      "count": 4,
-      "uniques": 3
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-meraki/blob/main/CHANGELOG.md",
-      "title": "/blob/main/CHANGELOG.md",
-      "count": 3,
-      "uniques": 3
     },
     {
       "path": "/CiscoDevNet/terraform-provider-meraki/issues",
@@ -578,8 +570,8 @@
       "uniques": 2
     },
     {
-      "path": "/CiscoDevNet/terraform-provider-meraki/tags",
-      "title": "/tags",
+      "path": "/CiscoDevNet/terraform-provider-meraki/releases",
+      "title": "/releases",
       "count": 3,
       "uniques": 2
     },
@@ -590,10 +582,28 @@
       "uniques": 1
     },
     {
+      "path": "/CiscoDevNet/terraform-provider-meraki/blob/main/examples/basic/getting_started/main.tf",
+      "title": "/blob/main/examples/basic/getting_started/main.tf",
+      "count": 2,
+      "uniques": 2
+    },
+    {
       "path": "/CiscoDevNet/terraform-provider-meraki/blob/v1.17.0/gen/definitions/wireless_ssid_l3_firewall_rules.yaml",
       "title": "/blob/v1.17.0/gen/definitions/wireless_ssid_l3_firewall_rules.yaml",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-meraki/releases/tag/v1.17.1",
+      "title": "/releases/tag/v1.17.1",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-meraki/blob/main/CHANGELOG.md",
+      "title": "/blob/main/CHANGELOG.md",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "referrers": [
@@ -603,13 +613,18 @@
       "uniques": 2
     },
     {
-      "referrer": "github.com",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "referrer": "Bing",
       "count": 2,
+      "uniques": 1
+    },
+    {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "referrer": "registry.terraform.io",
+      "count": 1,
       "uniques": 1
     },
     {
@@ -619,28 +634,28 @@
     }
   ],
   "totals": {
-    "clones": 2710,
-    "uniqueClonerDays": 1072,
+    "clones": 2798,
+    "uniqueClonerDays": 1095,
     "peakDailyClones": 284,
     "peakDailyUniqueCloners": 62,
-    "views": 1104,
-    "uniqueVisitorDays": 281,
+    "views": 1118,
+    "uniqueVisitorDays": 283,
     "peakDailyViews": 95,
     "peakDailyUniqueVisitors": 13,
-    "daysTracked": 53,
+    "daysTracked": 54,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-31T00:00:00Z"
+    "lastDay": "2027-01-01T00:00:00Z"
   },
-  "lastUpdated": "2027-01-01T09:55:02.048Z",
+  "lastUpdated": "2027-01-02T09:19:34.142Z",
   "snapshot14d": {
-    "polled_at": "2027-01-01T09:55:02.048Z",
+    "polled_at": "2027-01-02T09:19:34.142Z",
     "views": {
-      "count": 90,
-      "uniques": 50
+      "count": 85,
+      "uniques": 45
     },
     "clones": {
-      "count": 464,
-      "uniques": 233
+      "count": 523,
+      "uniques": 240
     }
   }
 }

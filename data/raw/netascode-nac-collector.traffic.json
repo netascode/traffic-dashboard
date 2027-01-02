@@ -305,6 +305,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 3,
       "uniques": 2
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 19,
+      "uniques": 10
     }
   ],
   "views": [
@@ -612,38 +617,19 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-collector",
       "title": "Overview",
-      "count": 25,
-      "uniques": 19
-    },
-    {
-      "path": "/netascode/nac-collector/pull/347",
-      "title": "/pull/347",
-      "count": 6,
-      "uniques": 2
-    },
-    {
-      "path": "/netascode/nac-collector/pulls",
-      "title": "/pulls",
-      "count": 5,
-      "uniques": 3
-    },
-    {
-      "path": "/netascode/nac-collector/issues",
-      "title": "/issues",
-      "count": 4,
-      "uniques": 3
-    },
-    {
-      "path": "/netascode/nac-collector/pull/344",
-      "title": "/pull/344",
-      "count": 4,
-      "uniques": 2
+      "count": 20,
+      "uniques": 15
     },
     {
       "path": "/netascode/nac-collector/blob/main/README.md",
@@ -652,16 +638,10 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/nac-collector/pull/347/changes",
-      "title": "/pull/347/changes",
+      "path": "/netascode/nac-collector/pulls",
+      "title": "/pulls",
       "count": 3,
       "uniques": 2
-    },
-    {
-      "path": "/netascode/nac-collector/issues/343",
-      "title": "/issues/343",
-      "count": 3,
-      "uniques": 1
     },
     {
       "path": "/netascode/nac-collector/blob/main/LICENSE",
@@ -670,52 +650,82 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/nac-collector/pull/253",
-      "title": "/pull/253",
+      "path": "/netascode/nac-collector/issues",
+      "title": "/issues",
       "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-collector/issues/343",
+      "title": "/issues/343",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-collector/pull/347",
+      "title": "/pull/347",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-collector/pull/347/changes",
+      "title": "/pull/347/changes",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-collector/blob/main/pyproject.toml",
+      "title": "/blob/main/pyproject.toml",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/netascode/nac-collector/commit/abc0f262f8bcf4eadad934a2143e1a850a015f53",
+      "title": "/commit/abc0f262f8bcf4eadad934a2143e1a850a015f53",
+      "count": 1,
       "uniques": 1
     }
   ],
   "referrers": [
     {
       "referrer": "Google",
-      "count": 9,
-      "uniques": 6
+      "count": 8,
+      "uniques": 5
     },
     {
       "referrer": "github.com",
-      "count": 5,
-      "uniques": 4
+      "count": 4,
+      "uniques": 3
     },
     {
       "referrer": "netascode.cisco.com",
-      "count": 2,
+      "count": 1,
       "uniques": 1
     }
   ],
   "totals": {
-    "clones": 1917,
-    "uniqueClonerDays": 610,
+    "clones": 1936,
+    "uniqueClonerDays": 620,
     "peakDailyClones": 395,
     "peakDailyUniqueCloners": 39,
     "views": 1289,
     "uniqueVisitorDays": 395,
     "peakDailyViews": 124,
     "peakDailyUniqueVisitors": 16,
-    "daysTracked": 61,
+    "daysTracked": 62,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-31T00:00:00Z"
+    "lastDay": "2027-01-01T00:00:00Z"
   },
-  "lastUpdated": "2027-01-01T09:55:00.363Z",
+  "lastUpdated": "2027-01-02T09:19:32.553Z",
   "snapshot14d": {
-    "polled_at": "2027-01-01T09:55:00.363Z",
+    "polled_at": "2027-01-02T09:19:32.553Z",
     "views": {
-      "count": 68,
-      "uniques": 32
+      "count": 44,
+      "uniques": 25
     },
     "clones": {
-      "count": 217,
-      "uniques": 88
+      "count": 194,
+      "uniques": 85
     }
   }
 }

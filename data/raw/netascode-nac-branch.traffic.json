@@ -404,6 +404,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 3,
+      "uniques": 2
     }
   ],
   "views": [
@@ -811,28 +816,33 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 4,
+      "uniques": 3
     }
   ],
   "totals": {
-    "clones": 163,
-    "uniqueClonerDays": 118,
+    "clones": 166,
+    "uniqueClonerDays": 120,
     "peakDailyClones": 23,
     "peakDailyUniqueCloners": 7,
-    "views": 391,
-    "uniqueVisitorDays": 181,
+    "views": 395,
+    "uniqueVisitorDays": 184,
     "peakDailyViews": 43,
     "peakDailyUniqueVisitors": 15,
-    "daysTracked": 81,
+    "daysTracked": 82,
     "firstDay": "2026-07-15T00:00:00Z",
-    "lastDay": "2026-12-31T00:00:00Z"
+    "lastDay": "2027-01-01T00:00:00Z"
   },
-  "lastUpdated": "2027-01-01T09:54:58.690Z",
+  "lastUpdated": "2027-01-02T09:19:30.756Z",
   "popularPaths": [
     {
       "path": "/netascode/nac-branch",
       "title": "Overview",
-      "count": 18,
-      "uniques": 17
+      "count": 14,
+      "uniques": 14
     },
     {
       "path": "/netascode/nac-branch/blob/main/data/templates-internet-policies.nac.yaml",
@@ -847,10 +857,10 @@
       "uniques": 2
     },
     {
-      "path": "/netascode/nac-branch/blob/main/data/pods_variables.nac.yaml",
-      "title": "/blob/main/data/pods_variables.nac.yaml",
-      "count": 1,
-      "uniques": 1
+      "path": "/netascode/nac-branch/blob/main/docs/Device_Onboarding_Flow.md",
+      "title": "/blob/main/docs/Device_Onboarding_Flow.md",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/netascode/nac-branch/blob/main/data/templates-wan-connectivity.nac.yaml",
@@ -877,14 +887,14 @@
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-branch/issues/new/choose",
-      "title": "/issues/new/choose",
+      "path": "/netascode/nac-branch/commits/main/docs/Device_Onboarding_Flow.md",
+      "title": "/commits/main/docs/Device_Onboarding_Flow.md",
       "count": 1,
       "uniques": 1
     },
     {
-      "path": "/netascode/nac-branch/tree/main/data",
-      "title": "/tree/main/data",
+      "path": "/netascode/nac-branch/issues/new/choose",
+      "title": "/issues/new/choose",
       "count": 1,
       "uniques": 1
     }
@@ -892,29 +902,29 @@
   "referrers": [
     {
       "referrer": "cisco.com",
-      "count": 3,
-      "uniques": 3
-    },
-    {
-      "referrer": "Google",
       "count": 2,
       "uniques": 2
     },
     {
+      "referrer": "Google",
+      "count": 1,
+      "uniques": 1
+    },
+    {
       "referrer": "nelmo-v2.nelmo.ai.netone.co.jp",
-      "count": 2,
+      "count": 1,
       "uniques": 1
     }
   ],
   "repo": "netascode/nac-branch",
   "snapshot14d": {
-    "polled_at": "2027-01-01T09:54:58.689Z",
+    "polled_at": "2027-01-02T09:19:30.755Z",
     "views": {
-      "count": 30,
-      "uniques": 21
+      "count": 28,
+      "uniques": 19
     },
     "clones": {
-      "count": 35,
+      "count": 36,
       "uniques": 29
     }
   }

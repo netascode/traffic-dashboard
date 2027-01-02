@@ -305,6 +305,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 3,
+      "uniques": 2
     }
   ],
   "views": [
@@ -612,14 +617,19 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 0,
       "uniques": 0
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 0,
+      "uniques": 0
     }
   ],
   "popularPaths": [
     {
       "path": "/netascode/nac-sdwan-example",
       "title": "Overview",
-      "count": 8,
-      "uniques": 7
+      "count": 6,
+      "uniques": 5
     },
     {
       "path": "/netascode/nac-sdwan-example/tree/main/data",
@@ -634,12 +644,6 @@
       "uniques": 3
     },
     {
-      "path": "/netascode/nac-sdwan-example/blob/main/README.md",
-      "title": "/blob/main/README.md",
-      "count": 3,
-      "uniques": 3
-    },
-    {
       "path": "/netascode/nac-sdwan-example/blob/main/data/edge_device_templates.nac.yaml",
       "title": "/blob/main/data/edge_device_templates.nac.yaml",
       "count": 3,
@@ -649,6 +653,12 @@
       "path": "/netascode/nac-sdwan-example/blob/main/data/centralized_policies.nac.yaml",
       "title": "/blob/main/data/centralized_policies.nac.yaml",
       "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/netascode/nac-sdwan-example/blob/main/README.md",
+      "title": "/blob/main/README.md",
+      "count": 2,
       "uniques": 2
     },
     {
@@ -678,38 +688,38 @@
   ],
   "referrers": [
     {
-      "referrer": "netascode.cisco.com",
-      "count": 4,
-      "uniques": 4
+      "referrer": "github.com",
+      "count": 2,
+      "uniques": 2
     },
     {
-      "referrer": "github.com",
+      "referrer": "netascode.cisco.com",
       "count": 2,
       "uniques": 2
     }
   ],
   "totals": {
-    "clones": 53,
-    "uniqueClonerDays": 43,
+    "clones": 56,
+    "uniqueClonerDays": 45,
     "peakDailyClones": 4,
     "peakDailyUniqueCloners": 3,
     "views": 358,
     "uniqueVisitorDays": 100,
     "peakDailyViews": 75,
     "peakDailyUniqueVisitors": 5,
-    "daysTracked": 61,
+    "daysTracked": 62,
     "firstDay": "2026-07-29T00:00:00Z",
-    "lastDay": "2026-12-31T00:00:00Z"
+    "lastDay": "2027-01-01T00:00:00Z"
   },
-  "lastUpdated": "2027-01-01T09:55:01.149Z",
+  "lastUpdated": "2027-01-02T09:19:33.327Z",
   "snapshot14d": {
-    "polled_at": "2027-01-01T09:55:01.149Z",
+    "polled_at": "2027-01-02T09:19:33.327Z",
     "views": {
-      "count": 49,
-      "uniques": 9
+      "count": 46,
+      "uniques": 6
     },
     "clones": {
-      "count": 11,
+      "count": 12,
       "uniques": 8
     }
   }

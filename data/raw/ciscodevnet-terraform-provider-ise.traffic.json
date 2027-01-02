@@ -265,6 +265,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 185,
       "uniques": 58
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 59,
+      "uniques": 55
     }
   ],
   "views": [
@@ -532,6 +537,11 @@
       "timestamp": "2026-12-31T00:00:00Z",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "timestamp": "2027-01-01T00:00:00Z",
+      "count": 1,
+      "uniques": 1
     }
   ],
   "popularPaths": [
@@ -545,12 +555,6 @@
       "path": "/CiscoDevNet/terraform-provider-ise/pull/315",
       "title": "/pull/315",
       "count": 5,
-      "uniques": 2
-    },
-    {
-      "path": "/CiscoDevNet/terraform-provider-ise/pulls",
-      "title": "/pulls",
-      "count": 3,
       "uniques": 2
     },
     {
@@ -594,6 +598,12 @@
       "title": "/releases/tag/v0.3.0",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "path": "/CiscoDevNet/terraform-provider-ise/blob/main/SBOM.md",
+      "title": "/blob/main/SBOM.md",
+      "count": 2,
+      "uniques": 1
     }
   ],
   "referrers": [
@@ -609,28 +619,28 @@
     }
   ],
   "totals": {
-    "clones": 3612,
-    "uniqueClonerDays": 2223,
+    "clones": 3671,
+    "uniqueClonerDays": 2278,
     "peakDailyClones": 389,
     "peakDailyUniqueCloners": 130,
-    "views": 779,
-    "uniqueVisitorDays": 203,
+    "views": 780,
+    "uniqueVisitorDays": 204,
     "peakDailyViews": 171,
     "peakDailyUniqueVisitors": 10,
-    "daysTracked": 53,
+    "daysTracked": 54,
     "firstDay": "2026-07-28T00:00:00Z",
-    "lastDay": "2026-12-31T00:00:00Z"
+    "lastDay": "2027-01-01T00:00:00Z"
   },
-  "lastUpdated": "2027-01-01T09:55:03.205Z",
+  "lastUpdated": "2027-01-02T09:19:35.178Z",
   "snapshot14d": {
-    "polled_at": "2027-01-01T09:55:03.205Z",
+    "polled_at": "2027-01-02T09:19:35.177Z",
     "views": {
-      "count": 72,
-      "uniques": 47
+      "count": 69,
+      "uniques": 46
     },
     "clones": {
-      "count": 976,
-      "uniques": 702
+      "count": 942,
+      "uniques": 675
     }
   }
 }
